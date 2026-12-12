@@ -151,6 +151,93 @@
       .night-row, .price-item, .shop-entry {break-inside:avoid}
       #nightBack, #nightOptions button, #nightDays button, #nightDays button span {color:#10243b!important}
     }
+    /* Meal planner */
+    #meals,#foodLedger,#foodOptions,[id^="food-event-"] { scroll-margin-top:76px }
+    #meals { --ink:#10243b; --sea:#03678e; --muted:#52667b; --border:#dbe5ef; line-height:1.56; font-size:14px; color:var(--ink); word-break:keep-all; overflow-wrap:anywhere }
+    #meals :is(p,h2,h3,h4) {margin:0}
+    #meals :is(button,select) {font:inherit;cursor:pointer}
+    #meals :is(a,button,select):focus-visible,.meal-link:focus-visible {outline:3px solid #ea9b20;outline-offset:2px}
+    #meals :is(button,a):hover,.meal-link:hover {text-decoration:underline;text-underline-offset:3px}
+    #meals :is(a,button) {font-weight:700}
+    .food-heading,.meal-presets,.food-total,.food-foot,.food-select,.food-actions,.food-title,.meal-pick {display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .food-heading {align-items:flex-end;margin-bottom:18px}
+    #meals h2 {font-size:clamp(21px,2.6vw,26px);font-weight:800;letter-spacing:-.04em}
+    #meals h3 {font-size:19px;line-height:1.35;font-weight:800;letter-spacing:-.03em}
+    .food-heading p,.food-note,.food-help,.food-orders,.food-meta {color:var(--muted);font-size:13px}
+    .meal-presets,.food-actions {justify-content:flex-start;gap:6px}
+    #meals .meal-presets button,.food-actions a,#meals .food-foot button {padding:9px 12px;font-size:13px;background:#fff;border:1px solid var(--border);border-radius:10px;color:#324f65}
+    #meals .meal-presets [aria-pressed="true"],#meals .food-foot button {background:#0c5679;color:white;border-color:#0c5679}
+    .food-layout {display:grid;grid-template-columns:minmax(0,0.92fr) minmax(0,1.4fr);align-items:start;gap:16px}
+    .food-layout>.glass-card {border-radius:22px;overflow:hidden}
+    .food-total {background:linear-gradient(120deg,#10243b,#1b4a6d);color:white;padding:18px 21px}
+    .food-total :is(strong,span) {display:block}
+    .food-total span {color:#c8e7ff;font-weight:600;font-size:13px}
+    .food-total strong {font:800 28px/1.38 Inter,'Noto Sans KR',sans-serif;letter-spacing:-.04em}
+    #foodRate {font-size:12px;color:#fff;border:1px solid #ffffff57;padding:7px 10px;border-radius:9px}
+    .food-sub {color:#125375;background:#eaf6fc;padding:11px 20px;font-size:13px;font-weight:700}
+    #meals .food-row {border-left:4px solid transparent;display:grid;width:100%;text-align:left;grid-template-columns:70px 1fr auto;gap:10px;align-items:center;padding:12px 16px;background:#fff;font-size:13px}
+    #meals .food-row+.food-row {border-top:1px solid #e8eef3}
+    #meals .food-row[aria-pressed=true] {background:#edf8ff;border-left-color:#0083b5}
+    #meals .food-row strong {font-size:14px;font-weight:700;letter-spacing:-.022em}
+    .food-row small {display:block;color:var(--muted);font-size:11px;font-weight:500;margin-top:1px}
+    .food-row span:first-child {font-size:12px}
+    .food-row span:last-child {text-align:right;color:var(--sea);font-variant-numeric:tabular-nums}
+    #meals .food-note {padding:12px 19px;border-top:1px solid var(--border);font-size:12px}
+    #foodOptions {padding:20px 22px;outline:none}
+    .food-select {justify-content:flex-start;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:15px}
+    #meals #foodWhich {font-size:14px;color:var(--ink);border:1px solid #c5d7e4;background:white;padding:7px;border-radius:9px;max-width:100%;font-weight:700}
+    .food-select a {margin-left:auto;color:var(--sea);display:none}
+    .food-title span {font:700 14px Inter,sans-serif;color:var(--sea)}
+    #meals #foodContext p {margin:10px 0 14px;padding:10px 13px;border-radius:10px;background:#fff5e1;color:#824308;font-size:13px}
+    .food-place {border:1px solid #d5e1eb;padding:15px 16px;border-radius:15px;background:#fff}
+    .food-place+.food-place {margin-top:10px}
+    .food-place.picked {border-color:#2687a9;box-shadow:0 0 0 1px #2687a9;background:#f5fbff}
+    #meals .meal-pick {width:100%;text-align:left;padding:0;background:transparent;font-size:16px;line-height:1.35;letter-spacing:-.025em;font-weight:800}
+    .meal-pick span {flex:1 1 145px}
+    .meal-pick em {font-size:11px;line-height:1.5;font-style:normal;letter-spacing:0;border-radius:8px;padding:6px 9px;color:#075985;background:#e6f2fa}
+    .picked .meal-pick em {background:#04658c;color:white}
+    .meal-pick b {color:#006083;font-size:15px}
+    .meal-pick small {font-weight:500;display:block;font-size:11px;color:#4b6379;text-align:right}
+    .food-meta {font-size:12px}
+    .food-menu {display:block;margin:9px 0 3px;color:#172f46;letter-spacing:-.02em}
+    .food-place p {font-size:13px;color:#334a60}
+    .food-place p b {color:#046448}
+    #meals .food-orders {margin:10px 0 9px;padding-top:9px;border-top:1px dashed #cddce7;font-size:12px}
+    .food-actions a {font-size:12px;color:var(--sea);padding:7px 10px}
+    .food-actions a:first-child {background:#e6f3fa}
+    .food-foot {margin-top:14px;font-size:13px;color:var(--sea)}
+    .food-help {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:18px;padding:17px 21px;margin-top:15px;border-radius:16px;background:#e4edf5}
+    .food-help strong {color:#152f4b}
+    #meals .food-help [lang=ja] {color:#152f4b;margin:4px 0;font-size:15px;word-break:normal}
+    .food-help a {color:#075c84;text-decoration:underline}
+    .meal-link {display:block;max-width:100%;width:fit-content;background:#fff8e8;border:1px solid #f3dfb6;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.65;color:#793d0a;font-weight:700;word-break:keep-all}
+    .meal-link small {display:block;font-size:12px;font-weight:500}
+    .meal-link b {display:block;color:#075985;font-size:12px}
+    @media(max-width:990px){
+      .food-layout,.food-help {grid-template-columns:1fr}
+      .food-select a {display:block}
+      #meals .food-row {padding:9px 13px}
+    }
+    @media(max-width:639px){
+      nav>div {padding-left:10px!important;padding-right:10px!important}
+      nav a {padding:8px 7px!important}
+      #foodOptions {padding:15px 13px}
+      .food-place {padding:13px 12px}
+      .food-heading {gap:12px}
+      #meals .meal-presets button {font-size:12px;padding:8px 9px}
+      .food-total {padding:15px}
+      .food-row span:first-child {font-size:11px}
+      #meals .food-row {grid-template-columns:59px minmax(0,1fr) auto;gap:5px;padding:10px}
+      #meals .food-row strong {font-size:13px}
+      #meals .meal-pick {font-size:15px;gap:6px}
+      .meal-pick span {flex:1 1 96px}
+      .meal-pick b {font-size:14px}
+      .food-select label {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+      #meals #foodWhich {font-size:16px}
+      .food-sub,.food-help {font-size:12px;padding:12px}
+    }
+    @media(max-width:370px){nav>div>div:first-child {display:none}nav>div>div:last-child {width:100%;justify-content:space-around}nav a{padding:7px 4px!important}.meal-pick span {flex-basis:100%}}
+    @media print{.food-row,.food-place{break-inside:avoid}.food-total,.food-total span{color:#10243b}.food-layout{display:block}}
   </style>
 </head>
 <body class="antialiased selection:bg-sky-200 selection:text-sky-900">
@@ -168,6 +255,7 @@
       <div class="flex items-center gap-1 sm:gap-3 text-xs sm:text-sm font-medium whitespace-nowrap">
         <a href="#simulator" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">여행 비용</a>
         <a href="#itinerary" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">일정표</a>
+        <a href="#meals" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition text-amber-200 font-bold">식당·식비</a>
         <a href="#shopping" class="px-2.5 py-1.5 rounded-lg bg-sky-700 text-white hover:bg-sky-600 transition font-bold">야간 쇼핑</a>
         <a href="#gallery" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">갤러리</a>
         <a href="#checklist" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition hidden sm:inline-block">체크리스트</a>
@@ -279,17 +367,17 @@
             <div class="space-y-2.5 bg-white p-3.5 rounded-2xl border border-slate-200/80">
               <div class="flex items-center justify-between">
                 <label for="mealSlider" class="block text-xs font-bold text-slate-700">
-                  1. 5인 현지 식비 (10끼)
+                  1. 식당 9끼 + 추가 식비
                 </label>
                 <span class="text-xs font-extrabold text-rose-700 bg-rose-50 px-2 py-0.5 rounded-md">
-                  <span id="mealJpyDisplay">100,000</span>엔
+                  <span id="mealJpyDisplay">76,086</span>엔
                 </span>
               </div>
-              <input id="mealSlider" type="range" min="70000" max="150000" step="5000" value="100000" class="w-full accent-rose-600 cursor-pointer" />
-              <div class="flex justify-between text-[10px] text-slate-400 font-medium">
-                <span>7만엔</span>
-                <span>10만엔 (표준)</span>
-                <span>15만엔</span>
+              <a href="#meals" class="block text-xs text-sky-800 font-bold underline underline-offset-2">식당 선택 합계 <span id="diningBase"></span> · 변경하기 →</a>
+              <label for="mealSlider" class="block text-xs font-medium text-slate-700">아침·간식 등 추가 예산 <strong id="extraLabel">0엔</strong></label>
+              <input id="mealSlider" type="range" min="0" max="100000" step="1000" value="0" aria-label="아침과 간식 등 추가 식비" class="w-full accent-rose-600 cursor-pointer" />
+              <div class="flex justify-between text-[10px] text-slate-500 font-medium">
+                <span>0엔</span><span>5만 엔</span><span>10만 엔</span>
               </div>
             </div>
 
@@ -319,15 +407,15 @@
           <div class="lg:col-span-5 space-y-3">
             <div class="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-5 shadow-md">
               <div class="flex items-center justify-between text-xs text-slate-300 mb-1">
-                <span>5인 가족 전체 예상 총경비 (항공+호텔+현지 올인원)</span>
+                <span>5인 가족 예상 총경비 (쇼핑비 제외)</span>
                 <span class="bg-sky-500/30 text-sky-200 px-2 py-0.5 rounded text-[11px] font-semibold">알파드 4WD 확정</span>
               </div>
               <div class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white my-1" id="totalKrwDisplay">
-                6,974,000원
+                6,777,420원
               </div>
               <div class="flex items-center justify-between text-xs text-slate-300 pt-2 border-t border-slate-700/80 mt-2">
-                <span>1인당 평균 경비: <strong class="text-sky-300 text-sm" id="perPersonDisplay">1,394,800원</strong></span>
-                <span>현지 엔화 지출: <strong class="text-amber-300" id="totalJpyDisplay">251,420엔</strong></span>
+                <span>1인당 평균 경비: <strong class="text-sky-300 text-sm" id="perPersonDisplay">1,355,484원</strong></span>
+                <span>현지 엔화 지출: <strong class="text-amber-300" id="totalJpyDisplay">227,566엔</strong></span>
               </div>
             </div>
 
@@ -402,6 +490,50 @@
         <!-- Populated by JS -->
       </div>
     </section>
+
+    <section id="meals" class="scroll-mt-20" aria-labelledby="foodTitle">
+      <div class="food-heading">
+        <div>
+          <span class="night-kicker">HOKKAIDO &nbsp; / &nbsp; FAMILY DINING</span>
+          <h2 id="foodTitle">날짜별 점심·저녁과 예상 식비</h2>
+          <p>성인 4명과 만 6세 아이 1명 기준입니다. 식당을 고르면 일정표와 여행 경비에 바로 반영됩니다.</p>
+        </div>
+        <div class="meal-presets" role="group" aria-label="식당 조합 선택">
+          <button type="button" data-set-meals="default">추천 조합</button>
+          <button type="button" data-set-meals="cooked">회 없는 메뉴 위주</button>
+          <button type="button" data-set-meals="budget">식비 절약</button>
+        </div>
+      </div>
+      <div class="food-layout">
+        <div id="foodLedger" class="glass-card">
+          <div class="food-total" aria-live="polite">
+            <div><span>5인 식비 합계 · 점심 5회 + 저녁 4회</span><strong id="foodTotal"></strong><span id="foodKrw"></span></div>
+            <a href="#simulator" id="foodRate"></a>
+          </div>
+          <div class="food-sub" id="foodSub"></div>
+          <div class="food-rows" id="foodRows" role="group" aria-label="바꿀 끼니 선택"></div>
+          <p class="food-note" id="foodSave"></p>
+        </div>
+        <div id="foodOptions" tabindex="-1" class="glass-card">
+          <div class="food-select">
+            <label for="foodWhich">식사 선택</label>
+            <select id="foodWhich"></select>
+            <a href="#foodLedger">전체 식비 ↑</a>
+          </div>
+          <div id="foodContext"></div>
+          <div id="foodCards" role="group" aria-label="식당 선택"></div>
+          <div class="food-foot"><a id="mealBack" href="#itinerary">일정표에서 보기 ↑</a><button id="mealNext" type="button"></button></div>
+        </div>
+      </div>
+      <div class="food-help">
+        <div><strong>회를 못 드실 때 직원에게 보여 주세요</strong>
+          <p lang="ja">生魚が食べられない人がいます。中までしっかり火の通った料理はどれですか？</p>
+          <p>일행 중 생선을 날로 못 먹는 사람이 있어요. 속까지 완전히 익힌 요리는 어떤 건가요?</p>
+        </div>
+        <p>2026년 12월 12일에 확인한 메뉴와 통상 영업시간입니다. 가격과 휴무는 여행 전에 다시 확인하세요. 합계에서 주류, 별도 음료, 아침·간식, 귀국편 기내식은 제외했습니다. 아침·간식은 <a href="#simulator">여행 비용</a>에서 추가할 수 있어요.</p>
+      </div>
+    </section>
+
 
     <!-- Evening shopping from Sapporo Stream Hotel -->
     <section id="shopping" aria-labelledby="nightTitle" class="scroll-mt-20">
@@ -584,9 +716,9 @@
             route: "시로이코이비토 파크 점심 및 관람",
             distance: "단지 내 도보",
             desc: "유럽풍 고성 건축물과 초콜릿 팩토리 견학, 눈 덮인 야외 정원 산책 및 기념촬영.",
-            meal: "점심 (12:50~13:50): 단지 내 레스토랑 '앙트르포' (오믈렛 라이스 · 홋카이도 카레 등)",
-            costJpy: 13600,
-            costNote: "입장료 3,600엔 + 5인 식비 약 10,000엔"
+            mealId: 0,
+            costJpy: 3600,
+            costNote: "입장료 3,600엔"
           },
           {
             time: "15:15 ~ 16:30",
@@ -602,9 +734,9 @@
             route: "삿포로 스트림 호텔 → 오도리 공원 · TV 타워 → 홋카이도청 구 본청사 · 스스키노 저녁",
             distance: "도보 2.5 km (폴타운 지하상가 직결)",
             desc: "호텔 지하와 연결된 폴타운 지하상가로 추위 걱정 없이 이동해 오도리 공원·TV 타워 야경 관람 후 스스키노 저녁 식사.",
-            meal: "저녁 (18:15~19:30): 스스키노·오도리 인근 '수프카레(가라쿠/스아게+)' 또는 미소라멘",
-            costJpy: 14500,
-            costNote: "TV타워 전망대 4,500엔 + 저녁 식비 약 10,000엔"
+            mealId: 1,
+            costJpy: 4500,
+            costNote: "TV타워 전망대 4,500엔"
           }
         ]
       },
@@ -612,7 +744,7 @@
         day: 2,
         date: "2027.02.23 (화 · 일왕탄생일 공휴일)",
         title: "오타루 텐구산 설산·바다 파노라마 → 오타루 운하 & 오르골당",
-        summary: "주행 79.5 km · 도보 3.5 km · 공휴일 대기 없이 알파드 4WD로 쾌적하게 이동",
+        summary: "주행 79.5 km · 도보 3.5 km · 일본 공휴일 · 식당 대기 시간 확인",
         events: [
           {
             time: "08:40 ~ 09:30",
@@ -637,9 +769,9 @@
             route: "텐구산 → 오타루 운하 인근 평면 주차장 → 사카이마치 거리 산책",
             distance: "주행 3.5 km (15분) + 도보 1.9 km",
             desc: "운하 한 블록 뒤편 평면 코인주차장에 주차 후 점심 식사, 오타루 오르골당·기타이치 가라스관·운하 낮 풍경 산책.",
-            meal: "점심 (11:30~13:00): 오타루 '카이센동(해산물덮밥)' 또는 회전초밥(와라쿠)",
-            costJpy: 13200,
-            costNote: "코인주차(3.5h) 1,200엔 + 5인 점심 약 12,000엔"
+            mealId: 2,
+            costJpy: 1200,
+            costNote: "주차 1,200엔"
           },
           {
             time: "15:30 ~ 16:20",
@@ -655,9 +787,9 @@
             route: "호텔 앞 스스키노 · 다누키코지 아케이드 저녁 및 마트 장보기",
             distance: "도보 1.6 km",
             desc: "호텔 바로 앞 닛카 전광판 기념촬영 및 다누키코지 산책, 지하 마트(다이이치)에서 다음날 아침 간식 구매 후 조기 취침. 삿포로 팩토리나 삿포로역 코스를 고르면 아래 쇼핑 일정의 저녁 시간으로 조정하세요.",
-            meal: "저녁 (17:45~19:00): 스스키노 '징기스칸(양고기 구이)' 또는 이자카야",
-            costJpy: 11000,
-            costNote: "5인 저녁 식비 약 11,000엔"
+            mealId: 3,
+            costJpy: 0,
+            costNote: ""
           }
         ]
       },
@@ -690,10 +822,10 @@
             time: "10:45 ~ 12:00",
             route: "탁신관 → 비에이역 인근 식당 (자차)",
             distance: "8.2 km (15분)",
-            desc: "단체 버스가 비에이 시내에 쏟아지기 직전인 11:00에 이른 점심을 시작해 대기 없이 여유롭게 식사.",
-            meal: "이른 점심 (11:00~12:00): 비에이역 인근 '준페이(에비동)' 또는 비에이 카레우동",
-            costJpy: 9500,
-            costNote: "5인 점심 식비 약 9,500엔"
+            desc: "11시에 맞춰 이른 점심을 먹습니다. 대기 시간이 길면 코에루로 이동해 12시 출발을 지키세요.",
+            mealId: 4,
+            costJpy: 0,
+            costNote: ""
           },
           {
             time: "12:00 ~ 13:05",
@@ -716,12 +848,12 @@
           },
           {
             time: "15:30 ~ 19:15",
-            route: "동물원 → 아사히카와 라멘무라(저녁) → 삿포로 스트림 호텔 복귀",
+            route: "동물원 → 아사히카와 나가야마에서 저녁 → 삿포로 스트림 호텔 복귀",
             distance: "9.5 km + 142.0 km (2시간 20분)",
             desc: "아사히카와에서 따뜻한 저녁 식사 후 도오 고속도로 직통으로 삿포로 호텔 주차장 복귀.",
-            meal: "이른 저녁 (16:00~17:15): '아사히카와 라멘무라(간장라멘)' 또는 이온몰 식당가",
-            costJpy: 15680,
-            costNote: "식비 약 10,000엔 + 톨비 3,880엔 + 호텔 주차(3박째) 1,800엔"
+            mealId: 5,
+            costJpy: 5680,
+            costNote: "톨비 3,880엔 + 주차 1,800엔"
           }
         ]
       },
@@ -744,10 +876,10 @@
             time: "11:45 ~ 14:00",
             route: "모에레누마 공원 → 삿포로 맥주 박물관 · 아리오 (자차)",
             distance: "10.5 km (35분)",
-            desc: "붉은 벽돌 개척 시대 건물 산책 및 인접 쇼핑몰 아리오에서 여유로운 점심 식사.",
-            meal: "점심 (12:20~13:30): 삿포로 비어가든 '징기스칸' 또는 아리오 삿포로 식당가",
-            costJpy: 12000,
-            costNote: "5인 점심 식비 약 12,000엔 · 주차 무료"
+            desc: "삿포로 비어가든 또는 인근 아리오에서 점심을 드세요. 박물관 산책을 마치고 14시에 출발합니다.",
+            mealId: 6,
+            costJpy: 0,
+            costNote: ""
           },
           {
             time: "14:00 ~ 15:45",
@@ -772,9 +904,9 @@
             route: "코코노 스스키노에서 저녁 식사 · 이후 선택 쇼핑",
             distance: "호텔 건물 안에서 식사",
             desc: "코코노에서 식사를 마친 뒤 호텔에서 쉬거나 다누키코지 4초메 메가 돈키호테까지 걸어가세요. 식당 대기가 길어지면 쇼핑 시간을 줄이고 귀국 짐을 먼저 챙기세요.",
-            meal: "저녁 (19:00~20:15): 코코노 스스키노 지하 1층 회전초밥 네무로 하나마루 또는 식당가 부타동",
-            costJpy: 12500,
-            costNote: "5인 저녁 식비 약 12,500엔"
+            mealId: 7,
+            costJpy: 0,
+            costNote: ""
           }
         ]
       },
@@ -789,9 +921,9 @@
             route: "스트림 호텔 체크아웃 → 니조시장 · 삿포로시 시계탑 → 이른 점심",
             distance: "주행 1.8 km (10분)",
             desc: "알파드 트렁크에 캐리어 4개 적재 후 이동. 니조시장 킹크랩·해산물 구경 및 시계탑 기념촬영 후 이른 점심.",
-            meal: "이른 점심 (11:30~12:40): 니조시장 인근 '게살·우니 해산물 덮밥' 또는 부타동",
-            costJpy: 11800,
-            costNote: "코인주차 800엔 + 5인 점심 약 11,000엔"
+            mealId: 8,
+            costJpy: 800,
+            costNote: "주차 800엔"
           },
           {
             time: "12:45 ~ 14:25",
@@ -979,7 +1111,7 @@
     // ==========================================
     // 2. STATE & SIMULATOR LOGIC
     // ==========================================
-    let currentMealsJpy = 100000;
+    let currentMealsJpy = 0; // populated from the nine selected meals before first render
     let currentRate = 825; // KRW per 100 JPY
     let currentDayFilter = "all";
     let currentGalleryFilter = "all";
@@ -1008,6 +1140,8 @@
       const perPersonKrw = totalKrw / 5;
 
       // Update Header KPIs
+      getFood('diningBase').textContent=formatJpy(mealSum());
+      getFood('extraLabel').textContent=formatJpy(foodExtra);
       document.getElementById("mealJpyDisplay").textContent = currentMealsJpy.toLocaleString("ko-KR");
       document.getElementById("rateDisplay").textContent = currentRate;
       document.getElementById("totalKrwDisplay").textContent = formatWon(totalKrw);
@@ -1050,8 +1184,8 @@
           color: "bg-amber-500"
         },
         {
-          label: "⑥ 현지 식비 · 간식 (5일간 총 10끼)",
-          sub: `1끼 평균 ${formatJpy(currentMealsJpy / 10)} 수준 (${formatJpy(currentMealsJpy)})`,
+          label: "⑥ 현지 식비 · 점심 5회와 저녁 4회",
+          sub: `식당 ${formatJpy(mealSum())} + 아침·간식 등 ${formatJpy(foodExtra)}`,
           krw: mealsKrw,
           color: "bg-rose-500"
         }
@@ -1318,7 +1452,7 @@
             "다누키코지",
             "남은 장난감과 선물을 한 번에",
             "20:20–21:45",
-            "코코노 지하 1층 네무로 하나마루 등에서 식사한 뒤 출발합니다. 메가 돈키호테는 호텔 밖 다누키코지 4초메에 있습니다.",
+            "코코노에서 선택한 식당에서 저녁을 먹고 출발합니다. 메가 돈키호테는 호텔 밖 다누키코지 4초메에 있습니다.",
             [
               [
                 "20:20",
@@ -1474,6 +1608,7 @@
         } else if(b.dataset.plan!==undefined) {
           nightSelected[nightDay-1]=Number(b.dataset.plan);
           nightRender();
+          if(nightDay===2) foodSync();
         } else if(b.dataset.shop) nightFilter(b.dataset.shop);
         else elNight('shopList').open=true;
       });
@@ -1488,6 +1623,467 @@
       nightPricesRender();
     }
 
+    // Meal choices only affect meal expenses. Non-food costs stay on each itinerary event.
+    const meals = [
+      {
+        "area": "시로이코이비토 파크",
+        "time": "12:50–13:50",
+        "tip": "저녁에 수프카레를 드실 예정이라면 점심은 오므라이스를 추천해요. 두 곳 모두 파크 안에 있습니다.",
+        "options": [
+          {
+            "name": "카페 버틀러스 워프",
+            "jp": "カフェ・バトラーズワーフ 白い恋人パーク",
+            "where": "무료 구역 · 식사 주문 17시까지",
+            "menu": "오므라이스 · 함박 도리아",
+            "cooked": "크림이나 데미글라스 오므라이스와 오븐에 구운 도리아. 만 6세 아이는 장난감이 딸린 런치박스를 고를 수 있어요.",
+            "price": 5280,
+            "basis": "오므라이스 990엔 × 2 + 함박 도리아 1,300엔 × 2 + 어린이 도시락 700엔",
+            "url": "https://www.shiroikoibitopark.jp/restaurant/butlers-wharf/",
+            "extra": "",
+            "mixed": false
+          },
+          {
+            "name": "카레 레스토랑 앙트르포",
+            "jp": "カレーレストラン あんとるぽー 白い恋人パーク",
+            "where": "파크 내 · 11:00–15:00 · 주문 마감 14:30",
+            "menu": "치킨카레 · 돈가스 카레",
+            "cooked": "바삭한 돈가스나 닭고기를 올린 카레가 주메뉴예요. 어린이 런치에는 음료가 포함됩니다.",
+            "price": 6100,
+            "basis": "치킨카레 1,200엔 × 2 + 돈가스 카레 1,500엔 × 2 + 어린이 런치 700엔",
+            "url": "https://www.shiroikoibitopark.jp/restaurant/entrepot/",
+            "extra": "",
+            "mixed": false
+          }
+        ]
+      },
+      {
+        "area": "오도리에서 스스키노로",
+        "time": "18:15–19:30",
+        "tip": "스아게에 줄이 길면 숙소 건물 4층으로 바로 가세요. 식사 후 2층 다이소로 내려가면 됩니다.",
+        "options": [
+          {
+            "name": "수프카레 스아게 플러스",
+            "jp": "Soup Curry Suage+ 札幌 本店",
+            "where": "노르베사 맞은편 2층 · 월요일 주문 마감 20:30",
+            "menu": "닭다리 수프카레 · 돼지고기 조림 카레",
+            "cooked": "부드러운 닭다리는 조림으로, 바삭한 식감은 튀김으로 주문하세요. 아이는 순한 1단계(甘口)도 매울 수 있어요. 예약 불가, 현금 준비를 권합니다.",
+            "price": 8250,
+            "basis": "닭다리 수프카레 1,650엔 × 5그릇. 아이도 한 그릇 주문하는 경우",
+            "url": "https://suage.info/stores/suage-plus/",
+            "extra": "",
+            "mixed": false
+          },
+          {
+            "name": "삿포로 라멘 에조쇼쿠도",
+            "jp": "札幌ラーメン ゑぞ食堂 COCONO SUSUKINO",
+            "where": "코코노 4층 밍글 · 11:00–24:00",
+            "menu": "미소라멘 · 미니 볶음밥",
+            "cooked": "차슈와 볶은 채소가 들어간 삿포로식 라멘이에요. 국물이 진하면 아이와 볶음밥을 나눠 드세요.",
+            "price": 6000,
+            "basis": "라멘 4그릇과 미니 볶음밥을 곁들이는 5인 예산",
+            "url": "https://cocono-susukino.jp/shop/detail/421010102",
+            "extra": "",
+            "mixed": false
+          }
+        ]
+      },
+      {
+        "area": "오타루 사카이마치·운하",
+        "time": "11:30–13:00",
+        "tip": "일본 공휴일입니다. 해산물과 고기를 한 식당에서 드시려면 기타노료바가 편해요. 식사 후 사카이마치 거리를 따라 산책하세요.",
+        "options": [
+          {
+            "name": "기타노료바 오타루 운하점",
+            "jp": "北の漁場 おたる運河店 小樽市堺町",
+            "where": "사카이마치 · 11:00–17:00 · 주문 마감 16:15",
+            "menu": "해산물 모둠덮밥 · 초밥",
+            "cooked": "미소·소금·간장 라멘, 등심 스테이크, 임연수어구이 중에서 고를 수 있어요. 아이와 회를 못 드시는 어른은 라멘 한 그릇씩을 추천해요.",
+            "price": 12364,
+            "basis": "해산물 모둠덮밥 3,278엔 × 3 + 라멘 1,265엔 × 2",
+            "url": "https://otaru.gr.jp/shop/yanshu",
+            "extra": "https://tabelog.com/hokkaido/A0106/A010601/1039595/dtlmenu/",
+            "mixed": true
+          },
+          {
+            "name": "오타루 창고 No.1",
+            "jp": "小樽倉庫No.1 小樽ビール",
+            "where": "오타루 운하변 · 11시부터",
+            "menu": "수제 소시지 · 피자 · 파스타",
+            "cooked": "운하 풍경을 보고 식사하기 좋은 창고 건물입니다. 피자, 파스타와 소시지를 나눠 먹을 수 있어요.",
+            "price": 8500,
+            "basis": "피자 1판, 파스타 2접시, 소시지와 감자 요리를 나눠 먹는 예산",
+            "url": "https://otarubeer.com/jp/Pcat%3D33.html",
+            "extra": "",
+            "mixed": false
+          }
+        ]
+      },
+      {
+        "area": "스스키노·호텔 주변",
+        "time": "17:45–19:00",
+        "tip": "삿포로 팩토리나 삿포로역에 들르면 18:45에, 원래 일정을 유지하면 17:45에 식사합니다. 다음 날은 오전 6시 출발이라 쇼핑 후에는 호텔 건물에서 우동을 드시는 게 편해요.",
+        "options": [
+          {
+            "name": "야마시타 혼키 우동",
+            "jp": "山下本気うどん COCONO SUSUKINO",
+            "where": "코코노 3층 푸드홀 · 11:00–23:00",
+            "menu": "소고기 우동 · 닭튀김 우동",
+            "cooked": "달짝지근하게 익힌 소고기 우동과 닭튀김이 잘 어울려요. 아이에게는 따뜻한 기본 우동을 권합니다.",
+            "price": 5500,
+            "basis": "어른 우동 4그릇과 아이 기본 우동 1그릇, 튀김 추가를 고려한 예산",
+            "url": "https://cocono-susukino.jp/shop/detail/003304?tenant_cd=003304",
+            "extra": "https://yamashita-honki-udon.com/menu/",
+            "mixed": false
+          },
+          {
+            "name": "마쓰오 징기스칸 스스키노 4·2점",
+            "jp": "松尾ジンギスカン 札幌すすきの4・2店",
+            "where": "스스키노역 1번 출구 도보 3분 · 16:30–23:00",
+            "menu": "양고기와 채소 구이 · 마무리 우동",
+            "cooked": "양념 양고기를 채소와 함께 익혀 드세요. 예약 가능한 곳이라 17시 45분 식사를 지킬 때 잘 맞습니다. 이곳을 고르면 넷째 날은 비스트로 309로 바꿔도 좋아요.",
+            "price": 11500,
+            "basis": "채소 포함 양고기 1,800엔 × 5에 밥·우동·추가 채소를 더한 예산",
+            "url": "https://www.matsuo1956.jp/shop/susukino/",
+            "extra": "https://www.matsuo1956.jp/shop/susukino/menu/genghiskhan.html",
+            "mixed": false
+          }
+        ]
+      },
+      {
+        "area": "비에이역 주변",
+        "time": "11:00–12:00",
+        "tip": "12시에는 흰수염 폭포로 출발해야 합니다. 준페이에서 바로 앉기 어렵다면 대기표를 받기 전에 코에루의 영업 여부를 확인하세요.",
+        "options": [
+          {
+            "name": "양식과 카페 준페이",
+            "jp": "洋食とcafe じゅんぺい 美瑛",
+            "where": "비에이 시내 · 11:00–15:00 · 재료 소진 시 마감",
+            "menu": "새우튀김덮밥 · 닭안심 튀김덮밥",
+            "cooked": "새우를 못 먹는 분은 닭안심 튀김덮밥이나 돈가스 덮밥을 선택하세요. 새우튀김덮밥은 세 마리와 네 마리 중 고를 수 있어요.",
+            "price": 8000,
+            "basis": "새우튀김 3마리 덮밥 1,600엔 × 3 + 닭안심 튀김덮밥 1,600엔 × 2",
+            "url": "https://youshokutocafejyunpei.com/menu.html",
+            "extra": "https://youshokutocafejyunpei.com/access.html",
+            "mixed": false
+          },
+          {
+            "name": "역이 보이는 레스토랑 코에루",
+            "jp": "駅の見えるレストラン KOERU 美瑛",
+            "where": "비에이역 뒤 · 점심 11:00–14:30 · 화요일 및 임시 휴무",
+            "menu": "비에이 카레우동",
+            "cooked": "현지 밀로 만든 카레우동이 대표 메뉴입니다. 매운맛이 부담스러우면 카레를 따로 받을 수 있는지 주문 전에 확인하세요.",
+            "price": 7000,
+            "basis": "한 명당 1,400엔씩 잡은 5인 예산. 임시 휴무나 단체 대관 여부 확인",
+            "url": "https://www.biei-hokkaido.jp/ja/facility/koeru",
+            "extra": "",
+            "mixed": false
+          }
+        ]
+      },
+      {
+        "area": "아사히야마 동물원에서 나오는 길",
+        "time": "16:00–17:15",
+        "tip": "라멘무라 안에도 오후에 쉬는 매장이 있습니다. 수요일 16시에 영업하는 덴킨을 먼저 보고, 여의치 않으면 인근 빗쿠리 돈키로 이동하세요.",
+        "options": [
+          {
+            "name": "라멘야 덴킨 라멘무라점",
+            "jp": "らーめんや天金 あさひかわラーメン村店",
+            "where": "아사히카와 라멘무라 · 11:00–20:30 · 화요일 휴무",
+            "menu": "간장라멘 · 어린이 라멘 · 교자",
+            "cooked": "간장·소금·된장 맛 중에서 고를 수 있습니다. 아이 몫은 어린이 라멘, 양이 적은 분은 반 그릇 메뉴를 주문해 보세요.",
+            "price": 5750,
+            "basis": "간장라멘 1,100엔 × 4 + 어린이 라멘 750엔 + 교자 6개 600엔",
+            "url": "https://www.tenkin-asahikawa.jp/menu.html",
+            "extra": "https://www.tenkin-asahikawa.jp/",
+            "mixed": false
+          },
+          {
+            "name": "빗쿠리 돈키 나가야마점",
+            "jp": "びっくりドンキー 永山店 旭川市永山12条4丁目",
+            "where": "나가야마 12조 4초메 · 08:00–다음 날 03:00",
+            "menu": "함박스테이크 · 밥 · 샐러드",
+            "cooked": "면보다 밥이 편한 가족에게 맞는 곳입니다. 어린이용 함박 메뉴가 있고 16시에도 식사할 수 있어요.",
+            "price": 6500,
+            "basis": "어른 함박 한 접시씩 4인과 어린이 메뉴 1인 예산",
+            "url": "https://www.bikkuri-donkey.com/shop/shop_1661/",
+            "extra": "https://www.bikkuri-donkey.com/menu/",
+            "mixed": false
+          }
+        ]
+      },
+      {
+        "area": "삿포로 맥주 박물관·아리오",
+        "time": "12:20–13:30",
+        "tip": "맥주 박물관과 아리오 사이에서 선택하세요. 양고기를 좋아하시면 라일락, 아이와 빵이나 함박을 드시려면 비스트로가 편합니다.",
+        "options": [
+          {
+            "name": "삿포로 비어가든 라일락",
+            "jp": "サッポロビール園 ライラック",
+            "where": "맥주 박물관 단지 · 점심 11:30–15:00",
+            "menu": "양념 양고기 3종·6종 런치",
+            "cooked": "구운 양고기가 부담스러운 분은 돼지고기덮밥이나 닭고기 수프카레를 드실 수 있어요. 양고기 런치에는 밥과 음료가 포함됩니다.",
+            "price": 8800,
+            "basis": "6종 런치 2,200엔 × 2 + 3종 런치 1,700엔 × 2 + 돼지고기덮밥 1,000엔",
+            "url": "https://sapporobiergarten-lilac.com/lunch-set",
+            "extra": "",
+            "mixed": false
+          },
+          {
+            "name": "비스트로 309 아리오 삿포로점",
+            "jp": "ビストロ309 アリオ札幌店",
+            "where": "아리오 1층 · 11:00–21:00",
+            "menu": "그릴 치킨 · 함박스테이크",
+            "cooked": "치킨과 함박이 함께 나오는 어린이 비행기 접시 메뉴가 있습니다. 둘째 날에 양고기를 드셨다면 이날은 양식으로 바꿔 보세요.",
+            "price": 8000,
+            "basis": "어른 메인 4개와 어린이 비행기 접시 1개를 주문하는 예산",
+            "url": "https://sapporo.ario.jp/shop/1100000074/",
+            "extra": "https://sapporo.ario.jp/mamakids/foodshop/",
+            "mixed": false
+          }
+        ]
+      },
+      {
+        "area": "모이와산에서 돌아온 뒤",
+        "time": "19:00–20:15",
+        "tip": "세 곳 모두 호텔과 같은 코코노 건물에 있어요. 회와 익힌 요리를 함께 드시려면 1층 기타마루를 추천합니다. 회전초밥은 먼저 대기 시간을 확인하세요.",
+        "options": [
+          {
+            "name": "기타마루 코코노 스스키노점",
+            "jp": "北〇 ココノススキノ店",
+            "where": "코코노 1층 · 음식 주문 22시까지 · 어린이 동반 가능",
+            "menu": "오늘의 모둠회 5종 · 임연수어구이",
+            "cooked": "임연수어구이(ほっけの開き), 닭튀김 잔기(大ザンギ), 달걀말이와 구운 주먹밥으로 든든하게 식사할 수 있어요.",
+            "price": 12122,
+            "basis": "모둠회 2접시 3,696엔 + 생선구이 1,628엔 + 잔기 5개 1,980엔 + 달걀말이 528엔 + 주먹밥 6개 1,815엔 + 17시 이후 기본찬 495엔 × 5로 가정. 아동 부과 여부는 현장 확인",
+            "url": "https://kitamaru-coconosusukino.owst.jp/foods",
+            "extra": "https://kitamaru-coconosusukino.owst.jp/",
+            "mixed": true
+          },
+          {
+            "name": "네무로 하나마루 코코노점",
+            "jp": "回転寿司 根室花まる ココノススキノ店",
+            "where": "코코노 지하 1층 · 주문 마감 20:30 · 현장 발권",
+            "menu": "회전초밥 · 제철 생선",
+            "cooked": "달걀찜(茶碗蒸し)을 곁들이고 달걀초밥·유부초밥은 당일 지점 메뉴에서 확인하세요. 익힌 한 끼가 꼭 필요하면 1층 기타마루가 더 확실합니다.",
+            "price": 14500,
+            "basis": "성인 각 6접시와 아이 3접시를 평균 500엔으로 잡고 곁들임에 1,000엔. 접시 종류와 수에 따라 달라져요.",
+            "url": "https://www.sushi-hanamaru.com/store/details/cocono.html",
+            "extra": "",
+            "mixed": true
+          },
+          {
+            "name": "로지우라 카레 사무라이",
+            "jp": "Rojiura Curry SAMURAI. COCONO SUSUKINO",
+            "where": "코코노 3층 푸드홀 · 11:00–23:00",
+            "menu": "닭다리와 채소 수프카레",
+            "cooked": "첫날 수프카레를 못 드셨다면 이곳이 좋아요. 닭고기와 채소가 든 카레를 고르고 아이 몫은 맵지 않게 요청하세요.",
+            "price": 8500,
+            "basis": "닭고기·채소 수프카레 위주로 1인 1,700엔을 잡은 예산",
+            "url": "https://cocono-susukino.jp/shop/detail/003309?tenant_cd=003309",
+            "extra": "https://samurai-curry.com/pdf/cocono_menu.pdf",
+            "mixed": false
+          }
+        ]
+      },
+      {
+        "area": "니조시장·귀국 전 점심",
+        "time": "11:30–12:40",
+        "tip": "12시 45분 공항 출발입니다. 주차장까지 돌아올 시간을 남기고 12시 25분쯤 계산하세요. 저녁은 기내식으로 별도 식비가 없습니다.",
+        "options": [
+          {
+            "name": "니조시장 오이소 본점",
+            "jp": "札幌二条市場 大磯 本店",
+            "where": "니조시장 · 금요일 점심 주문 15시까지",
+            "menu": "오이소 해산물덮밥 · 홍연어구이 정식",
+            "cooked": "홍연어구이(紅鮭焼) 880엔에 380엔을 더하면 밥·된장국·반찬·절임이 나와요. 은대구 된장구이도 가능합니다. 회를 빼 달라고 함께 말씀하세요.",
+            "price": 10020,
+            "basis": "오이소 덮밥 2,500엔 × 3 + 홍연어구이 정식 1,260엔 × 2. 성게 등 추가 재료는 제외",
+            "url": "https://ohiso.jp/menu/",
+            "extra": "https://ohiso.jp/shop/",
+            "mixed": true
+          },
+          {
+            "name": "다루마켄",
+            "jp": "だるま軒 札幌 二条市場",
+            "where": "신니조시장 안 · 목요일 휴무 · 재료 소진 시 마감",
+            "menu": "삿포로식 간장라멘",
+            "cooked": "시장 안에서 따뜻한 국물과 면으로 식사를 마치는 선택지입니다. 좌석이 부족하거나 재료가 소진됐다면 바로 다른 식당으로 이동하세요.",
+            "price": 5000,
+            "basis": "라멘 5그릇에 각 1,000엔을 잡은 예산",
+            "url": "https://sapporo-ramen.com/shop_info/195/",
+            "extra": "",
+            "mixed": false
+          },
+          {
+            "name": "빗쿠리 돈키 다누키코지점",
+            "jp": "びっくりドンキー 狸小路店 札幌",
+            "where": "다누키코지 3초메 2층 · 점심 10:00–17:00",
+            "menu": "함박스테이크 정식 · 어린이 함박",
+            "cooked": "해산물 대신 고기와 밥을 원할 때 좋아요. 시장에서 서쪽으로 이동하는 시간이 필요하니 11시 15분쯤 미리 출발하세요.",
+            "price": 6500,
+            "basis": "어른 함박 한 접시씩 4인과 어린이 메뉴 1인 예산",
+            "url": "https://www.bikkuri-donkey.com/shop/shop_312/",
+            "extra": "https://www.bikkuri-donkey.com/menu/",
+            "mixed": false
+          }
+        ]
+      }
+    ];
+    const foodKey = 'hokkaido_2027_dining_v1';
+    const getFood = id => document.getElementById(id);
+    const foodKind = i => i%2 ? '저녁' : '점심';
+    const foodDay = i => 1+Math.floor(i/2);
+    const foodDate = i => '2/'+(21+foodDay(i))+' '+['월','화','수','목','금'][foodDay(i)-1];
+    const foodTime = i => i===3 && nightSelected[1]!==2 ? '18:45–19:40' : meals[i].time;
+    const foodPresets = {
+      default: meals.map(()=>0),
+      cooked: meals.map(slot=>slot.options.findIndex(o=>!o.mixed)),
+      budget: meals.map(slot=>slot.options.reduce((best,opt,i,items)=>opt.price<items[best].price?i:best,0))
+    };
+    let foodChosen = [...foodPresets.default];
+    let foodActive = 2;
+    let foodStored = true;
+    let foodExtra = 0;
+    const chosenPlace = i => meals[i].options[foodChosen[i]];
+    const mealSum = () => meals.reduce((sum,slot,i)=>sum+chosenPlace(i).price,0);
+    const mealWon = price => formatWon(price*currentRate/100);
+    const shortTime = i => foodTime(i).split('–')[0];
+    function restoreFood() {
+      try {
+        const state = JSON.parse(localStorage.getItem(foodKey) || 'null');
+        if(state && Array.isArray(state.selection) && state.selection.length===meals.length &&
+          state.selection.every((v,i)=>Number.isInteger(v) && !!meals[i].options[v])) {
+          foodChosen = state.selection;
+          if(Number.isInteger(state.extra) && state.extra>=0 && state.extra<=100000) foodExtra=state.extra;
+          if([0,1,2].includes(state.shopping)) nightSelected[1]=state.shopping;
+          if(Number.isInteger(state.active) && meals[state.active]) foodActive=state.active;
+        }
+      } catch(e) { foodStored=false; }
+      getFood('mealSlider').value=String(foodExtra);
+      currentMealsJpy = mealSum()+foodExtra;
+    }
+    function saveFood() {
+      try {
+        localStorage.setItem(foodKey,JSON.stringify({selection:foodChosen,extra:foodExtra,shopping:nightSelected[1],active:foodActive}));
+        foodStored=true;
+      } catch(e) {foodStored=false;}
+      getFood('foodSave').textContent=foodStored?'끼니를 눌러 식당을 바꾸세요. 선택은 이 브라우저에 저장됩니다.':'선택은 현재 화면에만 반영됩니다. 브라우저 저장을 사용할 수 없습니다.';
+    }
+    function foodEvent(ev) {
+      if(ev.mealId===undefined) return ev;
+      const i=ev.mealId, place=chosenPlace(i);
+      const amount=foodKind(i)+' '+formatJpy(place.price);
+      const costNote=[ev.costNote,amount].filter(Boolean).join(' + ');
+      const shifted = i===3 && nightSelected[1]!==2;
+      return {...ev,
+        time:shifted?'16:40 ~ 20:00':ev.time,
+        distance:shifted?(nightSelected[1]===0?'왕복 택시 · 운임 별도':'왕복 지하철 · 운임 별도'):ev.distance,
+        route:shifted?'선택 쇼핑 → 스스키노 저녁 식사 · 아침 장보기':ev.route,
+        desc:shifted?'쇼핑 후 18시 45분에 코코노 주변에서 식사합니다. 19시 40분쯤 지하 2층 마트에서 간식을 사서 객실로 돌아갑니다.':ev.desc,
+        costJpy:ev.costJpy+place.price,costNote};
+    }
+    function foodEventLink(i) {
+      const place=chosenPlace(i);
+      return `<a href="#foodOptions" data-pick-meal="${i}" id="food-event-${i}" class="meal-link">
+        ${foodKind(i)} · ${foodTime(i)}　${place.name}
+        <small>${place.menu} · 5인 ${formatJpy(place.price)} (약 ${mealWon(place.price)})</small>
+        <b>익힌 메뉴와 식당 ${meals[i].options.length}곳 비교 →</b></a>`;
+    }
+    function foodOverview() {
+      const total=mealSum();
+      const lunch=meals.reduce((sum,slot,i)=>sum+(i%2?0:chosenPlace(i).price),0);
+      getFood('foodTotal').textContent=formatJpy(total);
+      getFood('foodKrw').textContent='약 '+mealWon(total)+' · 5인 한 끼 평균 '+formatJpy(total/9);
+      getFood('foodRate').textContent='100엔 = '+currentRate+'원 ↗';
+      getFood('foodSub').textContent='점심 '+formatJpy(lunch)+'　·　저녁 '+formatJpy(total-lunch);
+      document.querySelectorAll('[data-set-meals]').forEach(b=>{
+        b.setAttribute('aria-pressed',String(foodPresets[b.dataset.setMeals].every((v,i)=>v===foodChosen[i])));
+      });
+      const rows=getFood('foodRows');
+      if(!rows.children.length) {
+        rows.innerHTML=meals.map((slot,i)=>`<button type="button" class="food-row" data-slot="${i}" aria-controls="foodOptions"></button>`).join('');
+      }
+      meals.forEach((slot,i)=>{
+        const row=rows.children[i],opt=chosenPlace(i);
+        row.setAttribute('aria-pressed',String(foodActive===i));
+        row.innerHTML=`<span>${foodDate(i)}<small>${shortTime(i)} ${foodKind(i)}</small></span>
+          <strong>${opt.name}<small>${opt.menu}</small></strong>
+          <span>${formatJpy(opt.price)}<small>${mealWon(opt.price)}</small></span>`;
+      });
+    }
+    function foodDetails() {
+      const i=foodActive, slot=meals[i];
+      getFood('foodWhich').value=String(i);
+      getFood('foodContext').innerHTML=`<div class="food-title"><h3>${slot.area}</h3><span>${foodTime(i)}</span></div><p>${slot.tip}</p>`;
+      getFood('foodCards').innerHTML=slot.options.map((o,index)=>{
+        const picked=foodChosen[i]===index;
+        const extraText=o.extra.includes('access.html')||o.extra.includes('ohiso.jp')||o.extra.endsWith('owst.jp/')||o.extra.endsWith('asahikawa.jp/')?'영업 안내':'메뉴 보기';
+        return `<article class="food-place ${picked?'picked':''}">
+          <button type="button" data-place="${index}" class="meal-pick" aria-pressed="${picked}" aria-label="${o.name} 5인 ${formatJpy(o.price)} 선택">
+            <span>${o.name}</span><b>${formatJpy(o.price)}<small>약 ${mealWon(o.price)}</small></b><em>${picked?'✓ 선택됨':'선택'}</em>
+          </button>
+          <div class="food-meta">${o.where}</div>
+          <strong class="food-menu">${o.menu}</strong>
+          <p>${o.mixed?'<b>회를 못 드시면 </b>':''}${o.cooked}</p>
+          <p class="food-orders"><strong>5인 ${o.basis.includes('예산')||o.basis.includes('평균')?'예산':'주문 예시'}</strong>　${o.basis}</p>
+          <div class="food-actions">
+            ${outside(mapUrl(o.jp),'지도 ↗',o.name+' 지도')}
+            ${outside(o.url,'식당 정보 ↗',o.name+' 식당 정보')}
+            ${o.extra?outside(o.extra,extraText+' ↗',o.name+' '+extraText):''}
+          </div></article>`;
+      }).join('');
+      getFood('mealNext').textContent=i===8?'첫날 점심 →':'다음 '+foodKind(i+1)+' →';
+      getFood('mealBack').href='#food-event-'+i;
+    }
+    function foodSync(){
+      currentMealsJpy=mealSum()+foodExtra;
+      updateSimulator();
+      renderTimeline();
+      foodOverview();
+      foodDetails();
+      saveFood();
+    }
+    function showMeal(i,scroll) {
+      foodActive=i;
+      foodOverview();
+      foodDetails();
+      if(scroll) {
+        getFood('foodOptions').scrollIntoView({block:'start'});
+        getFood('foodOptions').focus({preventScroll:true});
+      }
+    }
+    function setupFood(){
+      getFood('foodWhich').innerHTML=meals.map((slot,i)=>`<option value="${i}">${foodDate(i)} · ${foodKind(i)}</option>`).join('');
+      getFood('foodWhich').addEventListener('change',e=>showMeal(Number(e.target.value),false));
+      document.addEventListener('click',e=>{
+        const el=e.target.closest('[data-pick-meal],[data-slot],[data-place],[data-set-meals],#mealNext,#mealBack');
+        if(!el) return;
+        if(el.hasAttribute('data-pick-meal')){
+          e.preventDefault();
+          if(location.hash!=='#foodOptions') history.pushState(null,'','#foodOptions');
+          showMeal(Number(el.dataset.pickMeal),true);
+        }else if(el.hasAttribute('data-slot')){
+          showMeal(Number(el.dataset.slot),window.matchMedia('(max-width:990px)').matches);
+        }else if(el.hasAttribute('data-place')){
+          const index=Number(el.dataset.place);
+          foodChosen[foodActive]=index;
+          foodSync();
+          getFood('foodCards').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+        }else if(el.dataset.setMeals){
+          foodChosen=[...foodPresets[el.dataset.setMeals]];
+          foodSync();
+        }else if(el.id==='mealNext') showMeal((foodActive+1)%meals.length,true);
+        else if(el.id==='mealBack'){
+          if(currentDayFilter!=='all' && currentDayFilter!==String(foodDay(foodActive))){
+            document.querySelector('.day-tab-btn[data-day="'+foodDay(foodActive)+'"]').click();
+          }
+        }
+      });
+      foodOverview();
+      foodDetails();
+      saveFood();
+    }
+
     // 3. RENDER ITINERARY TIMELINE
     // ==========================================
     function renderTimeline() {
@@ -1498,7 +2094,8 @@
         : ITINERARY_DAYS.filter(d => String(d.day) === currentDayFilter);
 
       container.innerHTML = filteredDays.map(dayObj => {
-        const dayTotalJpy = dayObj.events.reduce((sum, ev) => sum + ev.costJpy, 0);
+        const events = dayObj.events.map(foodEvent);
+        const dayTotalJpy = events.reduce((sum, ev) => sum + ev.costJpy, 0);
         return `
           <div class="glass-card rounded-3xl overflow-hidden">
             <!-- Day Header -->
@@ -1518,7 +2115,7 @@
 
             <!-- Events List -->
             <div class="p-5 sm:p-7 divide-y divide-slate-100">
-              ${dayObj.events.map(ev => `
+              ${events.map(ev => `
                 <div class="py-4 first:pt-0 last:pb-0 flex flex-col lg:flex-row lg:items-start justify-between gap-4">
                   <div class="flex-1 space-y-1.5">
                     <div class="flex flex-wrap items-center gap-2">
@@ -1531,7 +2128,7 @@
                     </div>
                     <h4 class="text-sm sm:text-base font-extrabold text-slate-900 pt-0.5">${ev.route}</h4>
                     <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${ev.desc}</p>
-                    ${ev.meal ? `
+                    ${ev.mealId !== undefined ? foodEventLink(ev.mealId) : ev.meal ? `
                       <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200/80 text-xs font-semibold text-amber-900 mt-1">
                         <i data-lucide="utensils" class="w-3.5 h-3.5 text-amber-600 shrink-0"></i>
                         <span>${ev.meal}</span>
@@ -1720,12 +2317,16 @@
     // 6. EVENT LISTENERS & INITIALIZATION
     // ==========================================
     document.getElementById("mealSlider").addEventListener("input", (e) => {
-      currentMealsJpy = Number(e.target.value);
+      foodExtra=Number(e.target.value);
+      currentMealsJpy=mealSum()+foodExtra;
       updateSimulator();
+      saveFood();
     });
 
     document.getElementById("rateSlider").addEventListener("input", (e) => {
       currentRate = Number(e.target.value);
+      foodOverview();
+      foodDetails();
       updateSimulator();
       renderTimeline();
     });
@@ -1761,8 +2362,10 @@
     });
 
     window.addEventListener("DOMContentLoaded", () => {
+      restoreFood();
       updateSimulator();
       renderTimeline();
+      setupFood();
       initNight();
       renderGallery();
       renderChecklist();
