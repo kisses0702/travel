@@ -28,7 +28,6 @@
     .winter-hero {
       background: linear-gradient(135deg, #0b192c 0%, #1e3a5f 55%, #2b5876 100%);
     }
-    /* Custom scrollbar */
     ::-webkit-scrollbar {
       width: 8px;
       height: 8px;
@@ -49,6 +48,109 @@
     .gallery-img-wrapper:hover img {
       transform: scale(1.05);
     }
+    /* Keep the evening guide usable even when the style CDN is slow. */
+    #shopping, #shopping * {box-sizing:border-box}
+    #shopping, #shopList, #priceCheck {scroll-margin-top:76px}
+    #shopping {--ink:#10243b;--sub:#52667b;--sea:#03678e;--line:#dce6ee;line-height:1.6;color:var(--ink);font-size:14px;word-break:keep-all;overflow-wrap:anywhere}
+    #shopping :is(h2,h3,h4,p,ol) {margin:0}
+    #shopping a, .night-jump {text-decoration:none}
+    #shopping button, #shopping input {font:inherit}
+    #shopping button, #shopping summary {cursor:pointer}
+    #shopping :is(a,button,summary,input):focus-visible, .night-jump:focus-visible {outline:3px solid #f59e0b;outline-offset:2px}
+    #shopping :is(a,button):hover {text-decoration:underline;text-underline-offset:3px}
+    #shopping h2 {font-size:clamp(21px,2.6vw,26px);font-weight:800;letter-spacing:-.04em}
+    #shopping h3 {font-size:18px;font-weight:800;letter-spacing:-.03em}
+    #shopping h4 {font-weight:800;font-size:15px}
+    .night-kicker {font:800 11px/1.6 Inter,sans-serif;letter-spacing:.11em;color:var(--sea)}
+    .night-heading, .night-split, #shopList summary, .night-jump {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+    .night-heading {align-items:flex-end;margin-bottom:18px}
+    .night-heading p, .night-muted, .night-note, .night-row p, .shop-entry p {color:var(--sub);font-size:13px}
+    .night-anchors, #nightOptions, #shopFilters, .night-links, .shop-nav {display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+    .night-anchors a, .night-links a, .shop-nav a, #priceRate {padding:7px 11px;border-radius:9px;background:#e6f4fb;color:var(--sea);font-size:12px;font-weight:700}
+    #nightDays {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-bottom:14px}
+    #nightDays button {background:#fff;color:var(--ink);text-align:left;padding:13px 16px;border:1px solid var(--line);border-radius:15px;line-height:1.5}
+    #nightDays button span {display:block;color:var(--sub);font-size:12px;font-weight:700}
+    #nightDays button b {display:block;font-size:15px;font-weight:800;margin-top:2px}
+    #nightDays [aria-pressed=true], #shopFilters [aria-pressed=true] {color:white;background:#10243b;border-color:#10243b}
+    #nightDays [aria-pressed=true] span {color:#8cdbff}
+    .night-layout {display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);align-items:start;gap:16px}
+    .night-plan, #priceCheck, #shopList {border-radius:22px;overflow:hidden}
+    .night-top {padding:19px 23px;background:linear-gradient(108deg,#10243b,#1a4769)}
+    #nightBack {font-weight:700;color:#fff;font-size:14px}
+    #nightOptions, #shopFilters {margin-top:12px}
+    #nightOptions button, #shopFilters button {border:1px solid #ffffff55;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:700;color:#fff;background:transparent}
+    #nightOptions [aria-pressed=true] {background:#e5f6ff;color:#0a4666}
+    #nightDetail, #priceCheck {padding:22px 23px}
+    #nightDetail .night-time {color:var(--sea);font:700 14px Inter,sans-serif}
+    #nightDetail .night-tip {background:#fff6e4;color:#884009;padding:11px 13px;font-size:13px;border-radius:11px;margin:13px 0 20px}
+    #shopping ol {list-style:none;padding:0}
+    .night-row {display:grid;grid-template-columns:49px minmax(0,1fr);gap:19px;position:relative}
+    .night-row time {padding-top:3px;font:800 13px/1.5 Inter,sans-serif;color:#046a90;font-variant-numeric:tabular-nums}
+    .night-row>div {position:relative;padding:0 0 22px 15px;margin-left:-12px;border-left:2px solid #cde6f2}
+    .night-row:last-child>div {border-color:transparent;padding-bottom:4px}
+    .night-row>div:before {content:"";position:absolute;top:7px;left:-6px;width:10px;height:10px;border-radius:50%;background:#0284b4;box-shadow:0 0 0 3px #e0f2fe}
+    #shopping .night-row p, #shopping .shop-entry p {margin-top:4px}
+    .night-stop {margin-top:9px;display:flex;align-items:center;justify-content:space-between;gap:6px 10px;flex-wrap:wrap;background:#f3f7fb;border-radius:12px;padding:10px 12px}
+    .night-stop b {font-size:13px}
+    .night-stop small, .shop-entry small, .price-item small {display:block;font-size:12px;color:var(--sub)}
+    .night-links {gap:5px}
+    .night-links a, .shop-nav a {padding:7px 10px;background:white;border:1px solid #d6e3ee}
+    .night-links a:first-child, .shop-nav a:first-child {background:var(--sea);color:#fff;border-color:var(--sea)}
+    .shop-nav {padding-top:14px;margin-top:14px;border-top:1px solid var(--line)}
+    #shopping .night-muted {margin-top:10px;font-size:12px}
+    .price-item {padding:14px 0;border-bottom:1px solid var(--line)}
+    .price-item:last-child {border:0}
+    .price-item strong {display:block;font-size:15px;letter-spacing:-.035em}
+    .price-item div {margin-top:7px;display:flex;flex-wrap:wrap;gap:2px 6px;font-size:13px}
+    .price-item a, .night-note a {color:var(--sea);text-decoration:underline !important;text-underline-offset:3px}
+    .price-item b, #nightResult {display:block;color:#076651;font-size:13px;margin-top:4px}
+    .night-converter {background:#eaf6f8;border-radius:15px;padding:14px}
+    #shopping #resetPrices {color:#28536b;background:transparent;border:none;font-size:12px;font-weight:700}
+    .night-fields {display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:7px 0}
+    .night-fields label {font-size:12px;font-weight:600;color:#3c536b;min-width:0}
+    #shopping .night-fields input {width:100%;padding:7px;border:1px solid #c6d7e1;border-radius:8px;background:white;font-size:16px;margin-top:5px}
+    #nightResult {font-weight:700}
+    #shopList {margin-top:16px}
+    #shopList summary {list-style:none;padding:17px 23px;font-weight:800;font-size:16px}
+    #shopList summary::-webkit-details-marker {display:none}
+    #shopList summary small {color:var(--sea);margin-left:4px}
+    .night-toggle:before {content:"＋"}
+    #shopList[open] .night-toggle:before {content:"−"}
+    .night-index {padding:0 23px 22px}
+    #shopFilters {margin-top:0;margin-bottom:14px}
+    #shopFilters button:not([aria-pressed=true]) {color:var(--sub);background:white;border-color:var(--line)}
+    #shopResults {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:12px}
+    .shop-entry {background:#f5f8fb;border-radius:14px;padding:15px;display:flex;flex-direction:column;align-items:flex-start}
+    .shop-entry .night-links {margin-top:auto;padding-top:12px}
+    .shop-entry .night-split {width:100%;margin-bottom:4px}
+    .shop-entry .night-split b {color:#076651;font-size:12px}
+    #shopping .night-note {margin:14px 0 0;font-size:12px}
+    .night-jump {padding:14px 24px;font-size:13px;line-height:1.5;color:#075985;font-weight:700;background:#eaf6fd;border-top:1px solid #d6e7f2}
+    .night-jump:hover {background:#dbf1fe}
+    @media(max-width:930px){
+      .night-layout {grid-template-columns:1fr}
+      #nightDays button {padding:11px}
+      #nightDays button b {font-size:14px}
+    }
+    @media(max-width:700px){
+      #nightDays {grid-template-columns:1fr 1fr;gap:7px}
+      #nightDays button {padding:10px 12px;border-radius:12px}
+      #nightDetail, #priceCheck, .night-top, #shopList summary {padding:16px}
+      .night-index {padding:0 16px 16px}
+      #nightOptions button, #shopFilters button {font-size:12px;padding:8px 9px}
+      #shopping h3 {font-size:17px}
+      #shopping h4 {font-size:14px}
+      .night-row {gap:12px;grid-template-columns:44px minmax(0,1fr)}
+      .night-row>div {padding-left:11px;margin-left:-6px}
+      .night-row time {font-size:12px}
+      .night-jump {padding:13px 18px}
+    }
+    @media print{
+      nav, .night-anchors, .shop-nav, .night-links, .night-converter {display:none!important}
+      .night-layout {display:block}
+      .night-row, .price-item, .shop-entry {break-inside:avoid}
+      #nightBack, #nightOptions button, #nightDays button, #nightDays button span {color:#10243b!important}
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-sky-200 selection:text-sky-900">
@@ -60,12 +162,14 @@
         <span class="bg-sky-500 text-white p-1.5 rounded-lg">
           <i data-lucide="snowflake" class="w-4 h-4"></i>
         </span>
-        <span>2027 홋카이도 가족여행 플래너</span>
+        <span class="hidden lg:inline">2027 홋카이도 가족여행 확정 플래너</span>
+        <span class="hidden sm:inline lg:hidden">홋카이도</span>
       </div>
-      <div class="flex items-center gap-1 sm:gap-3 text-xs sm:text-sm font-medium">
-        <a href="#simulator" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">비용 시뮬레이터</a>
-        <a href="#itinerary" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">상세 일정표</a>
-        <a href="#gallery" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">관광지 갤러리</a>
+      <div class="flex items-center gap-1 sm:gap-3 text-xs sm:text-sm font-medium whitespace-nowrap">
+        <a href="#simulator" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">여행 비용</a>
+        <a href="#itinerary" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">일정표</a>
+        <a href="#shopping" class="px-2.5 py-1.5 rounded-lg bg-sky-700 text-white hover:bg-sky-600 transition font-bold">야간 쇼핑</a>
+        <a href="#gallery" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">갤러리</a>
         <a href="#checklist" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition hidden sm:inline-block">체크리스트</a>
       </div>
     </div>
@@ -77,24 +181,24 @@
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-400/20 border border-sky-300/30 text-sky-200 text-xs font-semibold mb-4">
         <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-        <span>삿포로 4연박 고정 · 짐 이동 0회 · 비에이 아침 설원 선점 코스</span>
+        <span>삿포로 스트림 호텔 4연박 · 토요타 알파드 4WD · 비에이 아침 설원 선점 코스</span>
       </div>
       <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-snug mb-2">
         2027 홋카이도 3대 가족 4박 5일 확정 일정 & 비용 시뮬레이터
       </h1>
       <p class="text-slate-300 text-sm sm:text-base max-w-3xl mb-6">
-        60대 부모님과 만 6세 아이를 위한 최적의 동선 설계. 대한항공 직항 스케줄과 중형 4WD 미니밴(캐리어 4개 수납) 기준으로 분 단위 이동 시간과 예상 경비를 시뮬레이션했습니다.
+        60대 부모님과 만 6세 아이를 위한 확정 동선 설계. 대한항공 직항(08:00 출발 / 16:50 귀국), 삿포로 스트림 호텔 4연박, 타임즈카렌탈 토요타 알파드 4WD(7인승) 기준으로 분 단위 이동 시간과 확정 경비를 계산했습니다.
       </p>
 
       <!-- 4 Key Overview Cards -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
         <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4">
           <div class="flex items-center gap-2 text-sky-300 text-xs font-semibold mb-1">
-            <i data-lucide="calendar" class="w-4 h-4"></i>
-            <span>여행 기간 및 숙박 거점</span>
+            <i data-lucide="building-2" class="w-4 h-4"></i>
+            <span>여행 기간 및 확정 숙박</span>
           </div>
           <div class="font-bold text-base sm:text-lg">2027.02.22(월) ~ 02.26(금)</div>
-          <div class="text-xs text-slate-300 mt-1">4박 5일 · 삿포로역 인근 4연박 (트윈 2실)</div>
+          <div class="text-xs text-slate-300 mt-1">삿포로 스트림 호텔 4박 · 객실 2개 (190만)</div>
         </div>
 
         <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4">
@@ -103,7 +207,7 @@
             <span>여행 인원 구성 (총 5명)</span>
           </div>
           <div class="font-bold text-base sm:text-lg">성인 4명 + 만 6세 소아 1명</div>
-          <div class="text-xs text-slate-300 mt-1">2020.12.19생 (만 6세 2개월 · 부스터 시트)</div>
+          <div class="text-xs text-slate-300 mt-1">여행 시 만 6세 · 부스터 시트</div>
         </div>
 
         <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4">
@@ -111,17 +215,17 @@
             <i data-lucide="plane" class="w-4 h-4"></i>
             <span>확정 항공편 (대한항공 직항)</span>
           </div>
-          <div class="font-bold text-sm sm:text-base">KE761 (08:00 ICN → 10:45 CTS)</div>
-          <div class="text-xs text-slate-300 mt-1">KE770 (16:55 CTS → 20:10 ICN) · 5인 296.8만</div>
+          <div class="font-bold text-sm sm:text-base">08:00 ICN 출발 / 16:50 CTS 귀국</div>
+          <div class="text-xs text-slate-300 mt-1">1인당 60만 원 · 5인 합계 300만 원</div>
         </div>
 
         <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4">
           <div class="flex items-center gap-2 text-sky-300 text-xs font-semibold mb-1">
             <i data-lucide="car" class="w-4 h-4"></i>
-            <span>차량 및 수하물 적재 스펙</span>
+            <span>확정 렌터카 (타임즈카렌탈)</span>
           </div>
-          <div class="font-bold text-sm sm:text-base">중형 7~8인승 4WD 미니밴</div>
-          <div class="text-xs text-slate-300 mt-1">노아·복시·세레나급 (캐리어 28"×1 + 24"×3)</div>
+          <div class="font-bold text-sm sm:text-base">토요타 알파드 (7인승 · 4WD)</div>
+          <div class="text-xs text-slate-300 mt-1">스노우타이어·안심보상·ETC 포함 86,830엔</div>
         </div>
       </div>
     </div>
@@ -129,78 +233,70 @@
 
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
 
-    <!-- SECTION 1: INTERACTIVE COST & RENTAL SIMULATOR -->
+    <!-- SECTION 1: INTERACTIVE COST SIMULATOR -->
     <section id="simulator" class="scroll-mt-20">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-sky-600">Interactive Budget & Car Simulator</span>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-0.5">렌터카 플랜 · 환율 실시간 비용 시뮬레이터</h2>
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-600">Confirmed Budget & FX Simulator</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-0.5">확정 견적 · 환율 및 식비 실시간 비용 시뮬레이터</h2>
         </div>
-        <p class="text-xs sm:text-sm text-slate-500">렌터카 기간과 숙박·식비 등급, 환율을 조절하면 5인 총경비가 즉시 재계산됩니다.</p>
+        <p class="text-xs sm:text-sm text-slate-500">확정된 항공·호텔·알파드 렌터카에 현지 식비와 환율을 조절해 5인 총경비를 확인하세요.</p>
       </div>
 
       <div class="glass-card rounded-3xl p-5 sm:p-7">
-        <!-- Controls Grid -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pb-6 border-b border-slate-200">
+        <!-- Confirmed Specs Summary Banner + Controls -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pb-6 border-b border-slate-200 items-center">
           
-          <!-- Rental Plan Selector (7 cols) -->
-          <div class="lg:col-span-7 space-y-2.5">
-            <label class="block text-xs font-bold text-slate-600 uppercase tracking-wide">
-              1. 렌터카 운영 플랜 선택
-            </label>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="rentalPlanButtons">
-              <button type="button" data-plan="airport5" class="plan-btn text-left p-3.5 rounded-2xl border-2 border-sky-600 bg-sky-50/80 transition shadow-sm">
-                <div class="flex items-center justify-between mb-1">
-                  <span class="text-xs font-bold text-sky-700 bg-sky-200/70 px-2 py-0.5 rounded-full">추천 · 짐 이동 0%</span>
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-sky-600 check-icon"></i>
-                </div>
-                <div class="font-extrabold text-slate-900 text-sm">전 일정 공항 렌트 (5일)</div>
-                <div class="text-[11px] text-slate-600 mt-0.5">99시간 · 공항 픽업/샌딩</div>
-              </button>
-
-              <button type="button" data-plan="sapporo3" class="plan-btn text-left p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-slate-300 transition">
-                <div class="flex items-center justify-between mb-1">
-                  <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full">균형 플랜</span>
-                  <i data-lucide="circle" class="w-4 h-4 text-slate-300 check-icon"></i>
-                </div>
-                <div class="font-extrabold text-slate-900 text-sm">삿포로 3일 렌트 (72h)</div>
-                <div class="text-[11px] text-slate-600 mt-0.5">오타루+비에이+외곽 자차</div>
-              </button>
-
-              <button type="button" data-plan="sapporo2" class="plan-btn text-left p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-slate-300 transition">
-                <div class="flex items-center justify-between mb-1">
-                  <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full">최저가 플랜</span>
-                  <i data-lucide="circle" class="w-4 h-4 text-slate-300 check-icon"></i>
-                </div>
-                <div class="font-extrabold text-slate-900 text-sm">삿포로 2일 렌트 (48h)</div>
-                <div class="text-[11px] text-slate-600 mt-0.5">비에이+외곽만 자차 이용</div>
-              </button>
+          <!-- Fixed Confirmed Items Card (7 cols) -->
+          <div class="lg:col-span-7 bg-slate-50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-sky-700 uppercase tracking-wide flex items-center gap-1.5">
+                <i data-lucide="shield-check" class="w-4 h-4"></i> 확정 예약 스펙 (고정 반영 항목)
+              </span>
+              <span class="text-[11px] font-bold bg-sky-100 text-sky-800 px-2.5 py-0.5 rounded-full">타비라이 · 타임즈카렌탈 견적 반영</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+              <div class="bg-white p-3 rounded-xl border border-slate-200/80">
+                <div class="text-slate-400 font-semibold mb-0.5">대한항공 직항 (5인)</div>
+                <div class="font-extrabold text-slate-900 text-sm">3,000,000원</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">60만×5인 (08:00 / 16:50)</div>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-slate-200/80">
+                <div class="text-slate-400 font-semibold mb-0.5">삿포로 스트림 호텔</div>
+                <div class="font-extrabold text-slate-900 text-sm">1,900,000원</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">4박 · 객실 2개 (실당 95만)</div>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-slate-200/80">
+                <div class="text-slate-400 font-semibold mb-0.5">토요타 알파드 4WD</div>
+                <div class="font-extrabold text-sky-700 text-sm">86,830엔</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">안심보상+ETC+스노우타이어</div>
+              </div>
             </div>
           </div>
 
-          <!-- Grade & Exchange Rate (5 cols) -->
+          <!-- Sliders for Meals & Exchange Rate (5 cols) -->
           <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div class="space-y-2.5">
-              <label class="block text-xs font-bold text-slate-600 uppercase tracking-wide">
-                2. 숙박 · 식비 등급
-              </label>
-              <div class="grid grid-cols-2 gap-2 p-1 bg-slate-100 rounded-xl">
-                <button type="button" data-tier="budget" class="tier-btn py-2.5 px-3 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-sm transition">
-                  가성비 플랜
-                </button>
-                <button type="button" data-tier="luxury" class="tier-btn py-2.5 px-3 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 transition">
-                  럭셔리 플랜
-                </button>
+            <div class="space-y-2.5 bg-white p-3.5 rounded-2xl border border-slate-200/80">
+              <div class="flex items-center justify-between">
+                <label for="mealSlider" class="block text-xs font-bold text-slate-700">
+                  1. 5인 현지 식비 (10끼)
+                </label>
+                <span class="text-xs font-extrabold text-rose-700 bg-rose-50 px-2 py-0.5 rounded-md">
+                  <span id="mealJpyDisplay">100,000</span>엔
+                </span>
               </div>
-              <p id="tierDesc" class="text-[11px] text-slate-500 leading-relaxed">
-                에미온 삿포로급(128만) + 담백한 현지 식단(8만엔)
-              </p>
+              <input id="mealSlider" type="range" min="70000" max="150000" step="5000" value="100000" class="w-full accent-rose-600 cursor-pointer" />
+              <div class="flex justify-between text-[10px] text-slate-400 font-medium">
+                <span>7만엔</span>
+                <span>10만엔 (표준)</span>
+                <span>15만엔</span>
+              </div>
             </div>
 
-            <div class="space-y-2.5">
+            <div class="space-y-2.5 bg-white p-3.5 rounded-2xl border border-slate-200/80">
               <div class="flex items-center justify-between">
-                <label for="rateSlider" class="block text-xs font-bold text-slate-600 uppercase tracking-wide">
-                  3. 적용 환율 (100엔당)
+                <label for="rateSlider" class="block text-xs font-bold text-slate-700">
+                  2. 적용 환율 (100엔당)
                 </label>
                 <span class="text-xs font-extrabold text-sky-700 bg-sky-100 px-2 py-0.5 rounded-md">
                   <span id="rateDisplay">825</span>원
@@ -212,6 +308,7 @@
                 <span>825원 (기본)</span>
                 <span>950원</span>
               </div>
+              <a href="#priceCheck" class="block text-xs text-sky-800 font-bold underline underline-offset-2">이 환율로 쇼핑 가격 비교하기 →</a>
             </div>
           </div>
         </div>
@@ -222,28 +319,28 @@
           <div class="lg:col-span-5 space-y-3">
             <div class="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-5 shadow-md">
               <div class="flex items-center justify-between text-xs text-slate-300 mb-1">
-                <span>5인 가족 전체 예상 총경비 (항공+숙박+현지 올인원)</span>
-                <span id="planBadgeText" class="bg-sky-500/30 text-sky-200 px-2 py-0.5 rounded text-[11px] font-semibold">전 일정 공항 렌트</span>
+                <span>5인 가족 전체 예상 총경비 (항공+호텔+현지 올인원)</span>
+                <span class="bg-sky-500/30 text-sky-200 px-2 py-0.5 rounded text-[11px] font-semibold">알파드 4WD 확정</span>
               </div>
               <div class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white my-1" id="totalKrwDisplay">
-                6,193,000원
+                6,974,000원
               </div>
               <div class="flex items-center justify-between text-xs text-slate-300 pt-2 border-t border-slate-700/80 mt-2">
-                <span>1인당 평균 경비: <strong class="text-sky-300 text-sm" id="perPersonDisplay">1,238,600원</strong></span>
-                <span>현지 엔화 지출: <strong class="text-amber-300" id="totalJpyDisplay">235,620엔</strong></span>
+                <span>1인당 평균 경비: <strong class="text-sky-300 text-sm" id="perPersonDisplay">1,394,800원</strong></span>
+                <span>현지 엔화 지출: <strong class="text-amber-300" id="totalJpyDisplay">251,420엔</strong></span>
               </div>
             </div>
 
             <div class="grid grid-cols-2 gap-3">
               <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-3.5">
                 <div class="text-[11px] text-slate-500 font-semibold">총 차량 주행 거리</div>
-                <div class="text-xl font-extrabold text-slate-900 mt-0.5" id="totalKmDisplay">635.6 km</div>
-                <div class="text-[11px] text-slate-500 mt-0.5" id="kmSubText">공항 왕복 포함 전 구간</div>
+                <div class="text-xl font-extrabold text-slate-900 mt-0.5">635.6 km</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">공항 왕복 포함 전 구간 자차</div>
               </div>
               <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-3.5">
-                <div class="text-[11px] text-slate-500 font-semibold">순수 교통·차량비 합계</div>
-                <div class="text-xl font-extrabold text-sky-700 mt-0.5" id="transportKrwDisplay">1,002,000원</div>
-                <div class="text-[11px] text-slate-500 mt-0.5" id="transportSubText">렌트+주유+톨비+주차+JR</div>
+                <div class="text-[11px] text-slate-500 font-semibold">순수 차량·교통비 합계</div>
+                <div class="text-xl font-extrabold text-sky-700 mt-0.5" id="transportKrwDisplay">967,500원</div>
+                <div class="text-[11px] text-slate-500 mt-0.5" id="transportSubText">렌트 86,830엔 + 주유·톨비·주차</div>
               </div>
             </div>
           </div>
@@ -257,8 +354,8 @@
             <div id="breakdownContainer" class="space-y-3">
               <!-- Populated by JS -->
             </div>
-            <div id="planNoteBox" class="mt-3 p-3 rounded-xl bg-sky-50 border border-sky-200/80 text-xs text-sky-900 leading-relaxed">
-              <!-- Populated by JS -->
+            <div class="mt-3 p-3 rounded-xl bg-sky-50 border border-sky-200/80 text-xs text-sky-900 leading-relaxed">
+              <strong>[확정 플랜 핵심 포인트]</strong> 대형 럭셔리 미니밴인 <strong>토요타 알파드(7인승·4WD·스터드리스 타이어·안심보상 포함 86,830엔)</strong>로 60대 부모님 승하차와 캐리어 4개 수납이 한층 여유롭습니다. <strong>삿포로 스트림 호텔</strong>(스스키노역 직결) 4연박으로 도심 저녁 산책과 쇼핑 동선까지 완벽하게 연결됩니다.
             </div>
           </div>
         </div>
@@ -274,7 +371,7 @@
         </div>
         <div class="text-xs text-slate-500 flex items-center gap-1.5">
           <i data-lucide="info" class="w-4 h-4 text-sky-600"></i>
-          <span>일출 06:15 / 일몰 17:10 기준 · 전 일정 공항 렌트 기준 타임라인</span>
+          <span>일출 06:15 / 일몰 17:10 기준 · 토요타 알파드 4WD(2500cc, 12km/L) 기준</span>
         </div>
       </div>
 
@@ -296,7 +393,7 @@
           4일차 (2/25 목) · 모에레누마·모이와산
         </button>
         <button type="button" data-day="5" class="day-tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition">
-          5일차 (2/26 금) · 니조시장·귀국
+          5일차 (2/26 금) · 니조시장·16:50 귀국
         </button>
       </div>
 
@@ -304,6 +401,57 @@
       <div id="timelineContainer" class="space-y-6">
         <!-- Populated by JS -->
       </div>
+    </section>
+
+    <!-- Evening shopping from Sapporo Stream Hotel -->
+    <section id="shopping" aria-labelledby="nightTitle" class="scroll-mt-20">
+      <div class="night-heading">
+        <div>
+          <span class="night-kicker">SAPPORO &nbsp; / &nbsp; AFTER CHECK-IN</span>
+          <h2 id="nightTitle">호텔에서 출발하는 저녁 쇼핑</h2>
+          <p>삿포로 스트림 호텔 4박 · 저녁마다 가족의 체력에 맞춰 한 코스만 고르세요.</p>
+        </div>
+        <div class="night-anchors">
+          <a href="#shopList">매장 18곳 보기 ↓</a>
+          <a href="#priceCheck">한일 가격 비교 ↓</a>
+        </div>
+      </div>
+      <div id="nightDays" aria-label="쇼핑 날짜 선택" role="group"></div>
+      <div class="night-layout">
+        <div class="night-plan glass-card">
+          <div class="night-top">
+            <p id="nightBack"></p>
+            <div id="nightOptions" role="group" aria-label="해당 날짜의 쇼핑 코스 선택"></div>
+          </div>
+          <div id="nightDetail" aria-live="polite"></div>
+        </div>
+        <aside id="priceCheck" class="glass-card" aria-labelledby="priceTitle">
+          <div class="night-split">
+            <h3 id="priceTitle">한국보다 얼마나 저렴할까요?</h3>
+            <a href="#simulator" id="priceRate" title="여행 비용 시뮬레이터에서 환율 변경"></a>
+          </div>
+          <p class="night-muted">2026.12.12에 조사한 온라인 가격입니다. 매장 재고와 판매가는 다를 수 있어요. 금액을 누르면 가격 출처가 열립니다.</p>
+          <div id="priceExamples"></div>
+          <p class="night-muted" style="margin:0 0 14px">몽벨 일본 가격은 공식몰에 앞서 표기된 정가입니다. 현재 상품 페이지가 열리지 않아 매장에서 가격을 다시 확인하세요.</p>
+          <div class="night-converter">
+            <div class="night-split"><h4>매장 가격 직접 비교</h4><button type="button" id="resetPrices">초기화</button></div>
+            <div class="night-fields">
+              <label>일본 세금 포함가 (엔)<input id="inputYen" type="number" min="0" step="1" inputmode="numeric" placeholder="예) 110" /></label>
+              <label>한국 구매가 (원)<input id="inputWon" type="number" min="0" step="1" inputmode="numeric" placeholder="예) 1,000" /></label>
+            </div>
+            <output id="nightResult" for="inputYen inputWon rateSlider" aria-live="polite"></output>
+          </div>
+          <p class="night-muted">시뮬레이터의 설정 환율을 사용합니다. 면세 환급, 카드 수수료와 할인은 반영하지 않았어요. 쇼핑비와 선택 코스 교통비는 여행 총액에 더하지 않습니다.</p>
+        </aside>
+      </div>
+      <details id="shopList" class="glass-card">
+        <summary><span>품목별 매장 찾기 <small>18곳</small></span><span class="night-toggle" aria-hidden="true"></span></summary>
+        <div class="night-index">
+          <div id="shopFilters" role="group" aria-label="품목별 매장 필터"></div>
+          <div id="shopResults" aria-live="polite"></div>
+        </div>
+      </details>
+      <p class="night-note">일본 현지 시각 · 이동 시간은 대기와 눈길에 따라 달라지는 예상치입니다. <a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html" target="_blank" rel="noopener noreferrer">2월 23일은 일본 공휴일</a>입니다. 영업시간은 2026.12.12 확인한 통상 기준이니 방문 당일 매장 안내를 다시 확인하세요. 공식 사이트가 열리지 않으면 옆의 지도에서 지점 정보를 확인할 수 있습니다.</p>
     </section>
 
     <!-- SECTION 3: HIGH-RES ATTRACTION PHOTO GALLERY (MIN 3 PHOTOS EACH) -->
@@ -355,10 +503,10 @@
   <footer class="bg-slate-900 text-slate-400 py-8 px-4 sm:px-6 lg:px-8 mt-12">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
       <div>
-        <strong class="text-white">2027 홋카이도 3대 가족 4박 5일 맞춤형 여행 대시보드</strong> · 성인 4명 + 만 6세 소아 1명 기준
+        <strong class="text-white">2027 홋카이도 3대 가족 4박 5일 확정 여행 대시보드</strong> · 성인 4명 + 만 6세 소아 1명 기준
       </div>
       <div>
-        * 유류비(175엔/L, 14km/L 가정), 고속도로 ETC 통행료, 현지 식비는 현장 상황에 따라 소폭 변동될 수 있습니다.
+        * 유류비(알파드 2500cc 12km/L, 175엔/L 가정), 고속도로 ETC 통행료, 현지 식비는 현장 상황에 따라 소폭 변동될 수 있습니다.
       </div>
     </div>
   </footer>
@@ -392,85 +540,35 @@
 
   <script>
     // ==========================================
-    // 1. DATA & SIMULATION MODEL
+    // 1. CONFIRMED DATA & SIMULATION MODEL
     // ==========================================
-    const FIXED_FLIGHT_KRW = 2967800; // KE761 / KE770 5인 왕복
+    const FIXED_FLIGHT_KRW = 3000000; // 대한항공 1인 60만원 × 5인 (08:00 출발 / 16:50 귀국)
+    const FIXED_HOTEL_KRW = 1900000;  // 삿포로 스트림 호텔 4박 객실 2개 × 객실당 95만원
+
+    // 타임즈카렌탈 토요타 알파드 (Designated ALPHARD 2500cc, 7인승, 4WD, 안심보상+ETC+스터드리스 포함)
+    const CONFIRMED_RENTAL_JPY = 86830;
+    const FIXED_FUEL_JPY = 9270;      // 635.6km / 12km/L * 175엔/L
+    const FIXED_TOLLS_JPY = 12030;    // 고속도로 ETC 통행료
+    const FIXED_PARKING_JPY = 9200;   // 호텔 4박 주차(약 1,800엔×4) + 시내 코인주차(2,000엔)
     const FIXED_ADMISSIONS_JPY = 34150; // 시로이코이비토(3600) + TV타워(4500) + 텐구산(8100) + 아사히야마(4000) + 히츠지가오카(4500) + 모이와산(9450)
 
-    const RENTAL_PLANS = {
-      airport5: {
-        name: "전 일정 공항 렌트 (5일 / 99시간)",
-        badge: "전 일정 공항 렌트 (추천)",
-        km: 635.6,
-        kmDesc: "공항 왕복 포함 전 구간 자차",
-        rentalJpy: 92000,
-        fuelJpy: 8240,
-        tollsJpy: 12030,
-        parkingJpy: 9200,
-        jrJpy: 0,
-        taxiJpy: 0,
-        note: "<strong>[가장 편안한 Door-to-Door 선택]</strong> 입국 직후 신치토세 공항에서 중형 4WD 미니밴에 캐리어 4개(28\"×1, 24\"×3)를 싣고 호텔 지하 주차장까지 바로 이동합니다. 귀국일에도 국제선 로비 앞에 가족과 짐을 먼저 내려드린 뒤 운전자만 반납하고 무료 셔틀로 복귀합니다."
-      },
-      sapporo3: {
-        name: "삿포로 3일 렌트 (72시간)",
-        badge: "삿포로 3일 렌트 (72h)",
-        km: 518.7,
-        kmDesc: "오타루 + 비에이 + 삿포로 외곽 자차",
-        rentalJpy: 64000,
-        fuelJpy: 6720,
-        tollsJpy: 9420,
-        parkingJpy: 6600,
-        jrJpy: 10350, // 공항 왕복 5인(4.5인분)
-        taxiJpy: 0,
-        note: "<strong>[가성비와 편의의 균형]</strong> 공항↔삿포로역만 JR 쾌속 에어포트(37분)로 이동하고, 1일차 19:30~4일차 19:30까지 72시간 동안 오타루·비에이·삿포로 외곽을 모두 자차로 이용합니다. 전 일정 공항 렌트 대비 약 19.7만 원 절약됩니다."
-      },
-      sapporo2: {
-        name: "삿포로 2일 렌트 (48시간)",
-        badge: "삿포로 2일 렌트 (48h)",
-        km: 439.2,
-        kmDesc: "비에이 + 삿포로 외곽만 자차",
-        rentalJpy: 46000,
-        fuelJpy: 5700,
-        tollsJpy: 7760,
-        parkingJpy: 3600,
-        jrJpy: 17100, // 공항 + 오타루 왕복
-        taxiJpy: 2900,  // 오타루 역<->텐구산<->운하
-        note: "<strong>[최저가 실속 플랜]</strong> 2일차 저녁(19:30)에 차를 빌려 3일차 비에이와 4일차 삿포로 외곽만 자차로 다니고 4일차 저녁(19:30) 반납합니다. 오타루는 JR 열차와 현지 택시로 이동하며, 3일 렌트 대비 약 11.5만 원 더 저렴합니다."
-      }
-    };
-
-    const TIERS = {
-      budget: {
-        name: "가성비 플랜",
-        hotelKrw: 1280000, // 4박 2객실 (에미온 삿포로 등)
-        mealsJpy: 80000,   // 10끼 담백한 현지 식단
-        desc: "호텔 에미온 삿포로급(4박 2실 128만) + 담백한 현지 식단(10끼 8만엔)"
-      },
-      luxury: {
-        name: "럭셔리 플랜",
-        hotelKrw: 2880000, // 4박 2객실 (JR 타워 호텔 닛코 삿포로 등)
-        mealsJpy: 138000,  // 10끼 특선 식단
-        desc: "JR 타워 호텔 닛코급(4박 2실 288만) + 특선 해산물·징기스칸 식단(10끼 13.8만엔)"
-      }
-    };
-
-    // Day-by-Day Itinerary Data (Airport 5-Day Door-to-Door Simulation)
+    // Day-by-Day Itinerary Data (Confirmed Alphard + Sapporo Stream Hotel)
     const ITINERARY_DAYS = [
       {
         day: 1,
         date: "2027.02.22 (월)",
-        title: "신치토세 공항 도착 → 시로이코이비토 파크 → 삿포로 도심 일루미네이션",
-        summary: "주행 64.3 km · 도보 2.9 km · 첫날 오전 도착 시간 100% 활용",
+        title: "신치토세 공항 도착 → 시로이코이비토 파크 → 삿포로 스트림 호텔 체크인",
+        summary: "주행 64.3 km · 도보 2.5 km · 대한항공 08:00 인천 출발 → 10:45 도착",
         events: [
           {
             time: "10:45 ~ 11:45",
-            route: "신치토세 공항 입국 → 공항 외부 렌터카 영업소 (무료 셔틀)",
+            route: "신치토세 공항 입국 → 타임즈카렌탈 공항 영업소 (무료 셔틀)",
             distance: "공항 외곽 (15분)",
-            desc: "입국 수속 후 가족·짐은 실내 로비 대기, 운전자 1명만 무료 셔틀로 중형 4WD 미니밴 인수 후 로비 앞에서 탑승 (11:45 대여 시작).",
+            desc: "입국 수속 후 가족·짐은 실내 로비 대기, 운전자 1명만 무료 셔틀로 토요타 알파드(7인승·4WD) 인수 후 로비 앞에서 탑승.",
             meal: null,
-            costJpy: 92000,
-            costNote: "렌터카 5일(99h) 풀커버 대여료",
-            highlight: "캐리어 28\"×1 + 24\"×3 적재 & 만 6세 부스터 시트 장착"
+            costJpy: 86830,
+            costNote: "타임즈카렌탈 알파드 4WD 대여료 (안심보상+ETC 포함)",
+            highlight: "타비라이 확정 견적 86,830엔 반영 · 캐리어 4개 적재 & 2열 캡틴시트 배치"
           },
           {
             time: "11:45 ~ 12:50",
@@ -492,19 +590,19 @@
           },
           {
             time: "15:15 ~ 16:30",
-            route: "시로이코이비토 파크 → 삿포로 4연박 숙소 (자차)",
+            route: "시로이코이비토 파크 → 삿포로 스트림 호텔 (자차)",
             distance: "9.8 km (30분)",
-            desc: "호텔 지하/제휴 주차장 입고 후 엘리베이터로 캐리어 4개를 객실에 한 번에 이동 (이후 4박간 짐 이동 없음).",
+            desc: "코코노 스스키노(COCONO SUSUKINO) 제휴 주차장 입고 후 엘리베이터로 객실 2개 체크인 (이후 4박간 짐 이동 0회).",
             meal: null,
             costJpy: 1800,
             costNote: "호텔 주차비 (1박째)"
           },
           {
             time: "16:45 ~ 19:45",
-            route: "숙소 → 홋카이도청 구 본청사 → 오도리 공원 · TV 타워 → 저녁 식사",
-            distance: "도보 2.9 km",
-            desc: "붉은 벽돌 아카렌가 청사 설경 산책 후 17:10 일몰에 맞춰 오도리 공원과 삿포로 TV 타워 야경 관람.",
-            meal: "저녁 (18:15~19:30): 오도리·삿포로역 인근 '수프카레(가라쿠/스아게+)' 또는 미소라멘",
+            route: "삿포로 스트림 호텔 → 오도리 공원 · TV 타워 → 홋카이도청 구 본청사 · 스스키노 저녁",
+            distance: "도보 2.5 km (폴타운 지하상가 직결)",
+            desc: "호텔 지하와 연결된 폴타운 지하상가로 추위 걱정 없이 이동해 오도리 공원·TV 타워 야경 관람 후 스스키노 저녁 식사.",
+            meal: "저녁 (18:15~19:30): 스스키노·오도리 인근 '수프카레(가라쿠/스아게+)' 또는 미소라멘",
             costJpy: 14500,
             costNote: "TV타워 전망대 4,500엔 + 저녁 식비 약 10,000엔"
           }
@@ -514,13 +612,13 @@
         day: 2,
         date: "2027.02.23 (화 · 일왕탄생일 공휴일)",
         title: "오타루 텐구산 설산·바다 파노라마 → 오타루 운하 & 오르골당",
-        summary: "주행 79.5 km · 도보 3.9 km · 공휴일 택시 대기 없이 자차로 쾌적하게 이동",
+        summary: "주행 79.5 km · 도보 3.5 km · 공휴일 대기 없이 알파드 4WD로 쾌적하게 이동",
         events: [
           {
             time: "08:40 ~ 09:30",
-            route: "삿포로 호텔 → 오타루 텐구산 로프웨이 산로쿠역 (자차)",
+            route: "삿포로 스트림 호텔 → 오타루 텐구산 로프웨이 산로쿠역 (자차)",
             distance: "39.5 km (50분)",
-            desc: "삿손 고속도로 경유(아사리 해안 절경 드라이브). 가파른 눈길 오르막을 자차로 편하게 올라 무료 주차장 이용.",
+            desc: "삿손 고속도로 경유(아사리 해안 절경 드라이브). 가파른 눈길 오르막을 알파드 4WD로 편하게 올라 무료 주차장 이용.",
             meal: null,
             costJpy: 830,
             costNote: "고속도로 톨비(ETC) · 주차 무료"
@@ -545,7 +643,7 @@
           },
           {
             time: "15:30 ~ 16:20",
-            route: "오타루 운하 → 삿포로 호텔 복귀 (자차)",
+            route: "오타루 운하 → 삿포로 스트림 호텔 복귀 (자차)",
             distance: "36.5 km (50분)",
             desc: "삿손 고속도로 경유 삿포로 복귀 후 호텔 주차.",
             meal: null,
@@ -554,9 +652,9 @@
           },
           {
             time: "17:30 ~ 20:00",
-            route: "숙소 → 스스키노 · 다누키코지 아케이드 저녁 및 야경",
-            distance: "도보/지하철 2.0 km",
-            desc: "스스키노 닛카 네온사인 구경 및 실내 아케이드 산책 후 3일차 06:00 기상을 위해 21:00 조기 취침.",
+            route: "호텔 앞 스스키노 · 다누키코지 아케이드 저녁 및 마트 장보기",
+            distance: "도보 1.6 km",
+            desc: "호텔 바로 앞 닛카 전광판 기념촬영 및 다누키코지 산책, 지하 마트(다이이치)에서 다음날 아침 간식 구매 후 조기 취침. 삿포로 팩토리나 삿포로역 코스를 고르면 아래 쇼핑 일정의 저녁 시간으로 조정하세요.",
             meal: "저녁 (17:45~19:00): 스스키노 '징기스칸(양고기 구이)' 또는 이자카야",
             costJpy: 11000,
             costNote: "5인 저녁 식비 약 11,000엔"
@@ -571,7 +669,7 @@
         events: [
           {
             time: "06:00 ~ 08:25",
-            route: "삿포로 호텔 → 비에이 세븐스타 나무 (자차)",
+            route: "삿포로 스트림 호텔 → 비에이 세븐스타 나무 (자차)",
             distance: "148.0 km (2시간 25분)",
             desc: "06:00 정각 출발(06:15 일출). 도오 고속도로(이와미자와 SA 10분 휴식) → 아사히카와 다카스 IC 경유 비에이 진입.",
             meal: null,
@@ -618,7 +716,7 @@
           },
           {
             time: "15:30 ~ 19:15",
-            route: "동물원 → 아사히카와 라멘무라(저녁) → 삿포로 호텔 복귀",
+            route: "동물원 → 아사히카와 라멘무라(저녁) → 삿포로 스트림 호텔 복귀",
             distance: "9.5 km + 142.0 km (2시간 20분)",
             desc: "아사히카와에서 따뜻한 저녁 식사 후 도오 고속도로 직통으로 삿포로 호텔 주차장 복귀.",
             meal: "이른 저녁 (16:00~17:15): '아사히카와 라멘무라(간장라멘)' 또는 이온몰 식당가",
@@ -635,7 +733,7 @@
         events: [
           {
             time: "09:30 ~ 11:45",
-            route: "삿포로 호텔 → 모에레누마 공원 (자차)",
+            route: "삿포로 스트림 호텔 → 모에레누마 공원 (자차)",
             distance: "12.5 km (30분)",
             desc: "전날 새벽 기상 피로를 풀고 출발. 유리 피라미드 관람 및 끝없이 펼쳐진 순백의 모에레산 설원 눈썰매 체험.",
             meal: null,
@@ -671,10 +769,10 @@
           },
           {
             time: "18:45 ~ 20:30",
-            route: "숙소 → 삿포로역 다이마루 · 스텔라 플레이스 저녁 및 쇼핑",
-            distance: "도보 0.5 km",
-            desc: "마지막 밤 특선 저녁 식사 및 백화점 식품관·기념품 쇼핑 후 짐 패킹.",
-            meal: "저녁 (19:00~20:15): 삿포로역 스텔라 플레이스 '부타동/초밥/이자카야'",
+            route: "코코노 스스키노에서 저녁 식사 · 이후 선택 쇼핑",
+            distance: "호텔 건물 안에서 식사",
+            desc: "코코노에서 식사를 마친 뒤 호텔에서 쉬거나 다누키코지 4초메 메가 돈키호테까지 걸어가세요. 식당 대기가 길어지면 쇼핑 시간을 줄이고 귀국 짐을 먼저 챙기세요.",
+            meal: "저녁 (19:00~20:15): 코코노 스스키노 지하 1층 회전초밥 네무로 하나마루 또는 식당가 부타동",
             costJpy: 12500,
             costNote: "5인 저녁 식비 약 12,500엔"
           }
@@ -683,14 +781,14 @@
       {
         day: 5,
         date: "2027.02.26 (금 · 귀국일)",
-        title: "니조시장 · 시계탑 아침 산책 → 공항 로비 가족 하차 후 반납 → 인천 귀국",
-        summary: "주행 53.3 km (5일 누적 635.6 km) · 16:55 대한항공 직항 귀국",
+        title: "니조시장 · 시계탑 아침 산책 → 공항 로비 가족 하차 후 반납 → 16:50 귀국",
+        summary: "주행 53.3 km (5일 누적 635.6 km) · 16:50 신치토세 출발 대한항공 직항 귀국",
         events: [
           {
             time: "09:30 ~ 12:45",
-            route: "호텔 체크아웃 → 니조시장 · 삿포로시 시계탑 → 이른 점심",
+            route: "스트림 호텔 체크아웃 → 니조시장 · 삿포로시 시계탑 → 이른 점심",
             distance: "주행 1.8 km (10분)",
-            desc: "트렁크에 캐리어 4개 적재 후 이동. 니조시장 킹크랩·해산물 구경 및 시계탑 기념촬영 후 이른 점심.",
+            desc: "알파드 트렁크에 캐리어 4개 적재 후 이동. 니조시장 킹크랩·해산물 구경 및 시계탑 기념촬영 후 이른 점심.",
             meal: "이른 점심 (11:30~12:40): 니조시장 인근 '게살·우니 해산물 덮밥' 또는 부타동",
             costJpy: 11800,
             costNote: "코인주차 800엔 + 5인 점심 약 11,000엔"
@@ -699,18 +797,18 @@
             time: "12:45 ~ 14:25",
             route: "삿포로 시내 → 신치토세 공항 주유소 → 국제선 로비 하차 → 반납",
             distance: "51.5 km (75분)",
-            desc: "공항 지정 주유소에서 가득 주유 후 ① 국제선 출발 로비(3F) 앞에 가족 4명+캐리어 4개 먼저 하차 → ② 운전자만 영업소 반납 후 무료 셔틀 복귀.",
+            desc: "공항 지정 주유소에서 가득 주유 후 ① 국제선 출발 로비(3F) 앞에 가족 4명+캐리어 4개 먼저 하차 → ② 운전자만 타임즈카렌탈 반납 후 무료 셔틀 복귀.",
             meal: null,
-            costJpy: 9370,
-            costNote: "톨비(ETC) 1,130엔 + 5일 총 주유비 약 8,240엔 (샌딩 무료)",
+            costJpy: 10400,
+            costNote: "톨비(ETC) 1,130엔 + 5일 총 주유비 약 9,270엔 (샌딩 무료)",
             highlight: "짐 4개를 셔틀버스에 올렸다 내릴 필요 없는 완벽한 공항 로비 직통 하차!"
           },
           {
-            time: "14:30 ~ 20:10",
-            route: "신치토세 공항 출국 수속 → KE770 탑승 (16:55 출발 → 20:10 인천 도착)",
-            distance: "항공 직항 (3시간 15분)",
-            desc: "공항 내 도라에몽 스카이파크·로이스 초콜릿 월드 구경 및 면세점 쇼핑 후 탑승.",
-            meal: "기내식 제공 (대한항공 KE770)",
+            time: "14:30 ~ 20:05",
+            route: "신치토세 공항 출국 수속 → 대한항공 직항 탑승 (16:50 출발 → 인천 귀국)",
+            distance: "항공 직항 (약 3시간 15분)",
+            desc: "공항 내 도라에몽 스카이파크·로이스 초콜릿 월드 구경 및 면세점 쇼핑 후 16:50 출발편 탑승.",
+            meal: "기내식 제공 (대한항공 직항)",
             costJpy: 0,
             costNote: "항공권 기포함"
           }
@@ -868,9 +966,9 @@
     ];
 
     const CHECKLIST_ITEMS = [
-      { id: "c1", title: "대한항공 직항 5인 항공권 예매", desc: "2/22 KE761 (08:00 출발) / 2/26 KE770 (16:55 귀국) · 성인 4 + 소아 1" },
-      { id: "c2", title: "삿포로 4연박 숙소 예약 (트윈 2실)", desc: "만 6세(2020.12.19생) 동반 투숙 조건 확인 및 제휴 주차장 여부 체크" },
-      { id: "c3", title: "중형 4WD 미니밴 렌터카 예약 (5일/99h)", desc: "노아·복시·세레나급 (캐리어 4개 수납) + 풀커버 보험 + ETC 카드 + 부스터 시트" },
+      { id: "c1", title: "대한항공 직항 5인 항공권 확인 (300만 원)", desc: "2/22 08:00 출발 / 2/26 16:50 귀국 · 성인 4 + 소아 1 (1인 60만 원)" },
+      { id: "c2", title: "삿포로 스트림 호텔 4박 객실 2개 확정 (190만 원)", desc: "코코노 스스키노 상층부 · 제휴 주차장 위치 및 만 6세 아동 동반 조건 체크" },
+      { id: "c3", title: "타임즈카렌탈 토요타 알파드 4WD 확정 (86,830엔)", desc: "2500cc 7인승 · 안심 보상 코스 + ETC 카드 + 스터드리스 타이어 포함" },
       { id: "c4", title: "국제운전면허증 및 여권·한국 면허증 지참", desc: "운전자 전원 출국 전 경찰서/도로교통공단에서 국제운전면허증 발급" },
       { id: "c5", title: "비에이 3일차 06:00 출발 알람 및 맵코드 정리", desc: "세븐스타 나무, 크리스마스 나무, 탁신관, 흰수염 폭포, 아사히야마 동물원" },
       { id: "c6", title: "3대 가족 설원 방한용품 준비", desc: "미끄럼 방지 아이젠(탈부착형), 방수 장갑, 핫팩, 목도리, 선글라스(설맹 방지)" },
@@ -881,13 +979,11 @@
     // ==========================================
     // 2. STATE & SIMULATOR LOGIC
     // ==========================================
-    let currentPlan = "airport5";
-    let currentTier = "budget";
+    let currentMealsJpy = 100000;
     let currentRate = 825; // KRW per 100 JPY
     let currentDayFilter = "all";
     let currentGalleryFilter = "all";
 
-    // Lightbox state
     let flatPhotos = [];
     let currentLightboxIdx = 0;
 
@@ -899,30 +995,25 @@
     }
 
     function updateSimulator() {
-      const plan = RENTAL_PLANS[currentPlan];
-      const tier = TIERS[currentTier];
       const jpyToKrw = currentRate / 100;
 
       // Calculations
-      const transportJpy = plan.rentalJpy + plan.fuelJpy + plan.tollsJpy + plan.parkingJpy + plan.jrJpy + plan.taxiJpy;
-      const totalJpy = transportJpy + FIXED_ADMISSIONS_JPY + tier.mealsJpy;
+      const transportJpy = CONFIRMED_RENTAL_JPY + FIXED_FUEL_JPY + FIXED_TOLLS_JPY + FIXED_PARKING_JPY;
+      const totalJpy = transportJpy + FIXED_ADMISSIONS_JPY + currentMealsJpy;
 
       const transportKrw = transportJpy * jpyToKrw;
       const admissionsKrw = FIXED_ADMISSIONS_JPY * jpyToKrw;
-      const mealsKrw = tier.mealsJpy * jpyToKrw;
-      const totalKrw = FIXED_FLIGHT_KRW + tier.hotelKrw + totalJpy * jpyToKrw;
+      const mealsKrw = currentMealsJpy * jpyToKrw;
+      const totalKrw = FIXED_FLIGHT_KRW + FIXED_HOTEL_KRW + totalJpy * jpyToKrw;
       const perPersonKrw = totalKrw / 5;
 
       // Update Header KPIs
+      document.getElementById("mealJpyDisplay").textContent = currentMealsJpy.toLocaleString("ko-KR");
       document.getElementById("rateDisplay").textContent = currentRate;
-      document.getElementById("tierDesc").textContent = tier.desc;
-      document.getElementById("planBadgeText").textContent = plan.badge;
       document.getElementById("totalKrwDisplay").textContent = formatWon(totalKrw);
       document.getElementById("perPersonDisplay").textContent = formatWon(perPersonKrw);
       document.getElementById("totalJpyDisplay").textContent = formatJpy(totalJpy);
 
-      document.getElementById("totalKmDisplay").textContent = plan.km.toFixed(1) + " km";
-      document.getElementById("kmSubText").textContent = plan.kmDesc;
       document.getElementById("transportKrwDisplay").textContent = formatWon(transportKrw);
       document.getElementById("transportSubText").textContent = `현지 ${formatJpy(transportJpy)} 기준`;
 
@@ -930,26 +1021,26 @@
       const items = [
         {
           label: "① 대한항공 왕복 항공권 (5인 확정)",
-          sub: "KE761 / KE770 직항 (어른 4 + 만 6세 1)",
+          sub: "1인 60만 원 × 5인 (08:00 출발 / 16:50 귀국)",
           krw: FIXED_FLIGHT_KRW,
           color: "bg-indigo-500"
         },
         {
-          label: `② 삿포로 숙박비 (4박 · 트윈 2실 · ${tier.name})`,
-          sub: "짐 이동 0회 고정 숙박",
-          krw: tier.hotelKrw,
+          label: "② 삿포로 스트림 호텔 (4박 · 객실 2개 확정)",
+          sub: "객실당 95만 원 × 2실 (스스키노역 직결)",
+          krw: FIXED_HOTEL_KRW,
           color: "bg-sky-500"
         },
         {
-          label: `③ 렌터카 대여료 (${plan.name})`,
-          sub: `중형 4WD 미니밴 + 풀커버 (${formatJpy(plan.rentalJpy)})`,
-          krw: plan.rentalJpy * jpyToKrw,
+          label: "③ 타임즈카렌탈 토요타 알파드 4WD (7인승)",
+          sub: `안심보상 + ETC카드 + 스노우타이어 포함 (${formatJpy(CONFIRMED_RENTAL_JPY)})`,
+          krw: CONFIRMED_RENTAL_JPY * jpyToKrw,
           color: "bg-teal-500"
         },
         {
-          label: "④ 주유비 · 고속도로 톨비 · 주차비 · JR/택시",
-          sub: `주유 ${formatJpy(plan.fuelJpy)} + 톨비 ${formatJpy(plan.tollsJpy)} + 주차 ${formatJpy(plan.parkingJpy)}${plan.jrJpy > 0 ? ` + JR/택시 ${formatJpy(plan.jrJpy + plan.taxiJpy)}` : ""}`,
-          krw: (transportJpy - plan.rentalJpy) * jpyToKrw,
+          label: "④ 주유비 · 고속도로 톨비 · 호텔/시내 주차비",
+          sub: `주유 ${formatJpy(FIXED_FUEL_JPY)} + 톨비 ${formatJpy(FIXED_TOLLS_JPY)} + 주차 ${formatJpy(FIXED_PARKING_JPY)}`,
+          krw: (transportJpy - CONFIRMED_RENTAL_JPY) * jpyToKrw,
           color: "bg-cyan-500"
         },
         {
@@ -959,8 +1050,8 @@
           color: "bg-amber-500"
         },
         {
-          label: `⑥ 현지 식비 · 간식 (5일간 총 10끼 · ${tier.name})`,
-          sub: `1끼 평균 ${formatJpy(tier.mealsJpy / 10)} 수준 (${formatJpy(tier.mealsJpy)})`,
+          label: "⑥ 현지 식비 · 간식 (5일간 총 10끼)",
+          sub: `1끼 평균 ${formatJpy(currentMealsJpy / 10)} 수준 (${formatJpy(currentMealsJpy)})`,
           krw: mealsKrw,
           color: "bg-rose-500"
         }
@@ -986,11 +1077,417 @@
           </div>
         `;
       }).join("");
-
-      document.getElementById("planNoteBox").innerHTML = plan.note;
     }
 
     // ==========================================
+    // Hotel-based optional routes, local times and reference prices, checked 2026-12-12.
+    const nightShops = [
+      ["daiso","다이소 코코노 스스키노","DAISO COCONO SUSUKINO店","코코노 2F","잡화","10:00–21:00","여행용 압축팩, 지퍼백, 캐릭터 문구를 먼저 보세요. 110엔보다 비싼 상품도 있어요.","https://www.daiso-sangyo.co.jp/shop/detail/002053"],
+      ["three","쓰리피","THREEPPY COCONO SUSUKINO店","코코노 2F","잡화","10:00–21:00","다이소와 같은 층에서 파우치와 작은 수납용품을 함께 비교하기 좋아요.","https://www.daiso-sangyo.co.jp/shop/detail/005669"],
+      ["tanuki","다누키노호시","TANUKIの星 COCONO SUSUKINO","코코노 B1","완구 잡화","10:00–21:00","옛날 과자, 작은 장난감, 캐릭터 굿즈가 한곳에 있어요. 아이와 기념품 한 가지를 골라 보세요.","https://cocono-susukino.jp/shop/detail/100140"],
+      ["daiichi","다이이치 마트","ダイイチ すすきの店","코코노 B2","잡화","10:00–21:00","다음 날 아침에 먹을 빵과 음료, 간식용 오하기를 마지막에 사면 짐을 줄일 수 있어요.","https://cocono-susukino.jp/shop/detail/2F000001"],
+      ["potr","POTR 삿포로","POTR SAPPORO 札幌PARCO","오도리 · 파르코 본관 1F","남성","10:00–20:00","포터 숄더백과 크로스백을 겨울 외투 위에 메어 보세요. FORCE는 품번 855-05458로 재고와 가격을 문의하세요.","https://sapporo.parco.jp/shop/detail/?cd=028435"],
+      ["seria","세리아 삿포로 팩토리","セリア サッポロファクトリー店","팩토리 1조관 2F","잡화","10:00–20:00","도시락 소품, 마스킹 테이프, 미니어처와 피규어 진열용 소품부터 보세요.","https://sapporofactory.jp/shop/detail/172"],
+      ["toy","장난감 요시다 오조라","おもちゃのヨシダ 大空 サッポロファクトリー","팩토리 2조관 1F","완구","10:00–20:00","팽이와 겐다마 같은 일본 놀이용품, 손으로 조작하는 교육 완구를 아이와 고르기 좋아요.","https://sapporofactory.jp/shop/detail/136"],
+      ["outlet","몽벨 팩토리 아울렛","モンベル ファクトリーアウトレット サッポロファクトリー","팩토리 2조관 3F","남성","10:00–20:00","남성 플리스와 경량 재킷은 맞는 사이즈가 있는지 먼저 확인하세요. 같은 층 일반점과 가격을 비교해 보세요.","https://sapporofactory.jp/shop/detail/209"],
+      ["mont","몽벨 일반점","モンベル サッポロファクトリー店","팩토리 2조관 3F","남성","10:00–20:00","아울렛에 원하는 색상이나 사이즈가 없을 때 들르세요. 가벼운 여행용 숄더백과 방한용품도 비교하기 좋아요.","https://sapporofactory.jp/shop/detail/208"],
+      ["bic","빅카메라 삿포로","ビックカメラ 札幌店 さっぽろ東急百貨店","삿포로역 · 도큐 5–6F","전자 완구","10:00–20:00","5층은 게임 주변기기·완구·이어폰, 6층은 카메라·시계·가전입니다. 한국에서 쓸 제품은 전압과 보증 조건을 확인하세요.","https://biccamera.rakuten.co.jp/c/shop/132.html"],
+      ["gu","GU","ジーユー さっぽろ東急百貨店","삿포로역 · 도큐 7F","남성","10:00–20:00","남성 와이드 팬츠와 스웨트, 계절 할인 상품을 먼저 살펴보세요. 바지 길이는 직접 입어 보고 고르세요.","https://www.tokyu-dept.co.jp/sapporo/shop/detail.html?shopcode=7gu"],
+      ["uniqlo","유니클로","ユニクロ さっぽろ東急百貨店","삿포로역 · 도큐 7F","남성","10:00–20:00","히트텍과 플리스는 한국 앱에서 같은 품번과 두께의 할인가를 비교한 뒤 고르세요.","https://www.tokyu-dept.co.jp/sapporo/shop/detail.html?shopcode=7uniqlo"],
+      ["poke","포켓몬센터 삿포로","ポケモンセンターサッポロ 大丸札幌店","삿포로역 · 다이마루 8F","완구","10:00–20:00","인형, 키링과 캐릭터 문구를 찾는다면 도큐 대신 이곳을 우선하세요. 행사일에는 입장 안내를 먼저 확인하세요.","https://shop.pokemon.co.jp/ja/shop/pokemoncenter-sapporo/"],
+      ["yodo","요도바시 카메라 삿포로","ヨドバシカメラ マルチメディア札幌","JR 삿포로역 북쪽 · 2–3F","전자 완구","09:30–22:00","2층에서 카메라·이어폰을, 3층에서 프라모델·피규어·보드게임을 볼 수 있어요. 고가 제품은 모델명과 국내 수리 가능 여부까지 비교하세요.","https://www.yodobashi.com/ec/store/0063/"],
+      ["second","세컨드 스트리트 3초메","セカンドストリート 狸小路3丁目店","다누키코지 3초메 · 1–3F","남성","10:00–21:00","남성 중고 아우터와 가방을 찾는 분께 추천해요. 지퍼와 안감, 모서리 마모를 확인하고 같은 상태의 국내 중고가와 비교하세요.","https://www.2ndstreet.jp/shop/details?shopsId=30536"],
+      ["bigdai","다이소 다누키코지 2초메","ダイソー 狸小路2丁目店","다누키코지 2초메 · 6F","잡화","10:00–21:00","대형점이라 호텔점에서 못 찾은 문구와 수납용품을 더 둘러보기 좋아요.","https://www.daiso-sangyo.co.jp/shop/detail/002210"],
+      ["suru","스루가야 삿포로 노르베사","駿河屋 札幌ノルベサ店","노르베사 1·3F","완구 전자","11:00–23:00","게임·아이돌·트레이딩 카드·프라모델 코너는 22시 마감입니다. 미니카, 피규어와 중고 게임은 구성품과 상태를 확인하세요.","https://www.norbesa.jp/shop/%E9%A7%BF%E6%B2%B3%E5%B1%8B/"],
+      ["don","메가 돈키호테 삿포로 다누키코지 본점","MEGAドン・キホーテ 札幌狸小路本店","다누키코지 4초메","잡화","24시간","마트에서 본 과자와 기념품을 개당 가격으로 비교하세요. 계산 줄이 길면 목록에 적어 둔 것만 사고 돌아오세요.","https://www.donki.com/store/shop_detail.php?shop_id=555"]
+    ].map(([id,name,jp,place,tags,hours,note,source]) => ({id,name,jp,place,tags,hours,note,source}));
+    const nightTrips = [
+      {
+        "date": "2/22 월",
+        "short": "호텔 안에서",
+        "back": "16:30 체크인 · 도심 관광 후 19:45 복귀",
+        "summary": "다이소 · 캐릭터 완구 · 마트",
+        "plans": [
+          [
+            "호텔 안에서 1시간",
+            "저녁 식사 후 호텔 건물에서 쇼핑하기",
+            "19:50–20:50",
+            "다이소와 장난감 매장, 마트가 모두 21시에 닫습니다. 늦게 돌아오면 마트부터 들르세요.",
+            [
+              [
+                "19:50",
+                "2층에서 여행용품 고르기",
+                "압축팩이나 수납 파우치를 20분 정도 둘러보세요.",
+                "daiso three"
+              ],
+              [
+                "20:15",
+                "지하 1층에서 아이와 기념품 고르기",
+                "작은 장난감과 일본 과자를 한곳에서 볼 수 있어요.",
+                "tanuki"
+              ],
+              [
+                "20:30",
+                "지하 2층에서 아침 장보기",
+                "20시 45분까지 계산한 뒤 객실로 돌아갑니다.",
+                "daiichi"
+              ]
+            ]
+          ],
+          [
+            "저녁 전 포터",
+            "오도리로 가는 길에 포터 가방 보기",
+            "16:45–17:20",
+            "저녁이 끝나면 파르코 마감까지 시간이 촉박합니다. 가방이 우선이면 도심 산책 일부를 이 일정으로 바꾸세요.",
+            [
+              [
+                "16:45",
+                "호텔에서 오도리 방향으로 출발",
+                "스스키노역에서 폴타운을 따라 삿포로 파르코로 이동하세요. 도보 10~15분 정도 잡습니다.",
+                ""
+              ],
+              [
+                "17:00",
+                "파르코 본관 1층에서 가방 비교",
+                "약 20분간 착용해 보고 가격표와 품번을 기록하세요. 17시 20분쯤 오도리 공원으로 이어갑니다.",
+                "potr"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "date": "2/23 화",
+        "short": "세리아와 완구",
+        "back": "16:20 오타루에서 복귀 · 다음 날 06:00 출발",
+        "summary": "세리아 · 장난감 요시다 · 몽벨 아울렛",
+        "plans": [
+          [
+            "삿포로 팩토리",
+            "세리아에서 시작해 완구와 아웃도어까지",
+            "16:40–20:00",
+            "일본 공휴일이라 혼잡할 수 있어요. 저녁은 17:45에서 18:45로 늦추세요. 17시까지 호텔을 나서기 어렵다면 ‘원래 저녁 유지’를 선택하세요.",
+            [
+              [
+                "16:40",
+                "호텔에서 삿포로 팩토리로",
+                "택시 이동에 편도 15~25분을 잡으세요. 일행 5명이 탈 수 있는 차를 요청하거나 두 대로 나눠 타세요.",
+                ""
+              ],
+              [
+                "17:05",
+                "1조관 2층 세리아",
+                "20분간 문구와 주방 소품을 보고 2조관으로 이동합니다.",
+                "seria"
+              ],
+              [
+                "17:35",
+                "2조관 1층 완구 → 3층 몽벨",
+                "완구를 15분 정도 보고 위층으로 이동합니다. 시간이 짧으면 아이와 동행할 어른을 정해 두 팀으로 나눠 보세요.",
+                "toy outlet mont"
+              ],
+              [
+                "18:20",
+                "택시로 스스키노 복귀",
+                "18시 45분부터 저녁을 먹고 19시 40분쯤 호텔 지하에서 아침 간식을 삽니다. 20시에는 쉬세요.",
+                "daiichi"
+              ]
+            ]
+          ],
+          [
+            "삿포로역 도큐",
+            "한 건물에서 전자제품과 남성복 보기",
+            "16:40–20:00",
+            "세리아 대신 전자제품과 옷을 함께 볼 때 추천합니다. 삿포로역 주변 매장은 대부분 20시에 마감하므로 저녁 전에 들르세요.",
+            [
+              [
+                "16:40",
+                "난보쿠선으로 두 정거장",
+                "호텔과 연결된 스스키노역에서 아사부 방면으로 타고 오도리를 지나 삿포로역에서 내립니다. 도보 포함 20~30분 예상입니다.",
+                ""
+              ],
+              [
+                "17:10",
+                "도큐 5층 게임·완구 → 6층 가전",
+                "게임 주변기기, 카메라를 30분 정도 비교합니다. 포켓몬이 우선이면 도큐 대신 다이마루 8층 한 곳을 여유 있게 보세요.",
+                "bic poke"
+              ],
+              [
+                "17:45",
+                "도큐 7층에서 남성복 비교",
+                "GU와 유니클로 중 필요한 쪽부터 보세요. 18시 15분에는 지하철로 돌아갑니다.",
+                "gu uniqlo"
+              ],
+              [
+                "18:45",
+                "스스키노에서 저녁 식사",
+                "이 코스를 택하면 저녁을 한 시간 늦춥니다. 다음 날 출발을 위해 20시까지 장보기를 마치세요.",
+                "daiichi"
+              ]
+            ]
+          ],
+          [
+            "원래 저녁 유지",
+            "다누키코지에서 한 곳만 고르기",
+            "19:00–20:00",
+            "17시 45분 식사를 그대로 지키는 코스입니다. 눈이 많이 오거나 오타루에서 늦게 돌아왔다면 이동을 줄이세요.",
+            [
+              [
+                "19:00",
+                "닛카 전광판에서 아케이드로",
+                "스스키노에서 북쪽으로 5~10분 걸어가 3초메 중고 의류 또는 2초메 대형 다이소 한 곳을 고르세요.",
+                "second bigdai"
+              ],
+              [
+                "19:35",
+                "코코노로 돌아와 아침 준비",
+                "지하 2층에서 차 안에서 먹을 간식을 산 뒤 바로 쉽니다.",
+                "daiichi"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "date": "2/24 수",
+        "short": "피규어와 가전",
+        "back": "19:15 비에이·아사히카와에서 복귀 예정",
+        "summary": "스루가야 또는 요도바시 카메라",
+        "plans": [
+          [
+            "가까운 완구점",
+            "긴 드라이브 뒤에는 노르베사 한 곳",
+            "19:45–20:55",
+            "아사히카와에서 이미 저녁을 먹은 날입니다. 운전한 분과 피곤한 가족은 먼저 쉬고, 여유 있는 분만 출발하세요.",
+            [
+              [
+                "19:45",
+                "호텔에서 노르베사로 걷기",
+                "스스키노 교차로에서 북서쪽 관람차 건물까지 눈길 기준 5~10분을 잡으세요.",
+                ""
+              ],
+              [
+                "19:55",
+                "스루가야에서 미니카와 피규어 찾기",
+                "게임과 카드, 프라모델 코너는 22시에 먼저 닫습니다. 중고품은 박스와 부품 누락을 확인하세요.",
+                "suru"
+              ],
+              [
+                "20:45",
+                "호텔로 돌아가기",
+                "같은 길로 돌아와 쉬세요. 호텔 복귀가 늦어진 날에는 이 코스를 마지막 밤으로 옮겨도 됩니다.",
+                ""
+              ]
+            ]
+          ],
+          [
+            "전자제품 우선",
+            "22시까지 여는 요도바시 카메라",
+            "19:45–21:45",
+            "20시에 닫는 도큐 대신 선택할 수 있습니다. 호텔에서 20시 30분이 지나서 출발한다면 긴 이동은 생략하세요.",
+            [
+              [
+                "19:45",
+                "난보쿠선 스스키노 → 삿포로",
+                "아사부 방면 두 정거장을 탄 뒤 JR 삿포로역 북쪽으로 걸어갑니다. 역 안 이동까지 약 30분을 잡으세요.",
+                ""
+              ],
+              [
+                "20:15",
+                "2층 카메라·이어폰 → 3층 완구",
+                "40~50분 동안 관심 품목만 둘러보세요. 가격 차이가 작으면 국내 보증과 교환 편의도 고려하세요.",
+                "yodo"
+              ],
+              [
+                "21:10",
+                "계산 후 스스키노로",
+                "삿포로역에서 마코마나이 방면으로 두 정거장 이동해 스스키노역 5번 출구로 돌아옵니다.",
+                ""
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "date": "2/25 목",
+        "short": "마지막 장보기",
+        "back": "18:45 모이와산에서 복귀 · 19:00~20:15 저녁",
+        "summary": "스루가야 · 메가 돈키호테 · 짐 정리",
+        "plans": [
+          [
+            "다누키코지",
+            "남은 장난감과 선물을 한 번에",
+            "20:20–21:45",
+            "코코노 지하 1층 네무로 하나마루 등에서 식사한 뒤 출발합니다. 메가 돈키호테는 호텔 밖 다누키코지 4초메에 있습니다.",
+            [
+              [
+                "20:20",
+                "장난감이 남았으면 노르베사 먼저",
+                "도보 5~10분 거리예요. 전날 스루가야를 다녀왔다면 이 단계를 건너뛰고 바로 돈키호테로 가세요.",
+                "suru"
+              ],
+              [
+                "21:00",
+                "다누키코지 4초메에서 선물 사기",
+                "노르베사에서 동쪽 아케이드 쪽으로 도보 약 5~10분입니다. 호텔에서 바로 왔다면 20시 30분쯤 시작할 수 있어요.",
+                "don"
+              ],
+              [
+                "21:35",
+                "스스키노 교차로를 지나 호텔로",
+                "도보 5~10분을 잡으세요. 쇼핑백을 정리하고 귀국 짐을 쌉니다.",
+                ""
+              ]
+            ]
+          ],
+          [
+            "숙소에서 마무리",
+            "눈이 오거나 식사가 늦어질 때",
+            "20:20–20:55",
+            "21시 마감 전 한두 곳만 들르는 짧은 대안입니다. 20시 40분을 넘겼다면 바로 필요한 매장으로 가세요.",
+            [
+              [
+                "20:20",
+                "지하 1층에서 선물 고르기",
+                "캐릭터 소품이나 작은 과자를 먼저 고릅니다. 압축팩이 더 필요하면 2층 다이소를 대신 들르세요.",
+                "tanuki daiso"
+              ],
+              [
+                "20:40",
+                "지하 2층 마트에서 마무리",
+                "귀국일 아침 먹을 간식만 고르고 20시 55분까지 객실로 돌아가세요.",
+                "daiichi"
+              ]
+            ]
+          ]
+        ]
+      }
+    ];
+    const nightPrices = [
+      ["포터 포스 숄더백","855-05458 · 일본 정식 취급점과 한국 공식몰",30800,338000,"https://www.bag-net.com/c/gr603/gr604/gr591/855-05458","https://korea.shop-porter.com/product/list.asp?keyword=855-05458"],
+      ["몽벨 포켓터블 라이트 숄더백 M","일본 1123970 · 한국 JBEJXUES271 블랙",5200,69000,"https://webshop.montbell.jp/goods/disp.php?product_id=1123970","https://www.montbell.co.kr/shop/list.php?ca_id=d020&page=1"],
+      ["닌텐도 스위치 2 Pro 컨트롤러","기본형 · 양국 닌텐도 희망소비자가",9980,109800,"https://www.nintendo.com/jp/hardware/switch2/accessories/index.html","https://www.nintendo.com/kr/hardware/switch2/accessories/"]
+    ];
+
+    const nightById = Object.fromEntries(nightShops.map(s => [s.id, s]));
+    const elNight = id => document.getElementById(id);
+    const nightHotel = '札幌ストリームホテル 札幌市中央区南4条西4丁目1-1';
+    const nightSelected = [0,0,0,0];
+    let nightDay = 1;
+    const outside = (url, text, label = text) =>
+      `<a href="${url}" target="_blank" rel="noopener noreferrer" aria-label="${label} (새 창)">${text}</a>`;
+    const mapUrl = query => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
+    function nightDirections(start, end, mode) {
+      return 'https://www.google.com/maps/dir/?api=1&origin=' + encodeURIComponent(start)
+        + '&destination=' + encodeURIComponent(end) + '&travelmode=' + mode;
+    }
+    function nightLinks(s) {
+      return `<div class="night-links">${outside(mapUrl(s.jp),'지도',s.name+' 지도')}
+        ${outside(s.source,'매장 안내',s.name+' 매장 안내')}</div>`;
+    }
+    function nightStop(s) {
+      return `<div class="night-stop"><div><b>${s.name}</b><small>${s.place} · ${s.hours}${s.id==='suru'?' (일부 22시)':''}</small></div>${nightLinks(s)}</div>`;
+    }
+    function nightRender() {
+      const trip = nightTrips[nightDay-1];
+      const choice = nightSelected[nightDay-1];
+      const [,title,duration,tip,steps] = trip.plans[choice];
+      document.querySelectorAll('#nightDays button').forEach((b,i) => b.setAttribute('aria-pressed',String(i+1===nightDay)));
+      elNight('nightBack').textContent = trip.back;
+      const options = elNight('nightOptions');
+      if (options.dataset.day !== String(nightDay)) {
+        options.dataset.day = String(nightDay);
+        options.innerHTML = trip.plans.map(([name],i) => `<button data-plan="${i}" type="button">${name}</button>`).join('');
+      }
+      options.querySelectorAll('button').forEach((b,i) => b.setAttribute('aria-pressed',String(i===choice)));
+      const stops = steps.map(([time,name,info,keys]) => `
+        <li class="night-row">
+          <time>${time}</time>
+          <div><h4>${name}</h4><p>${info}</p>
+          ${keys ? keys.split(' ').map(k=>nightStop(nightById[k])).join('') : ''}</div>
+        </li>`).join('');
+      const [dest,mode] = [
+        [['',''],['札幌PARCO','walking']],
+        [['サッポロファクトリー 1条館','driving'],['さっぽろ東急百貨店','transit'],[nightById.second.jp,'walking']],
+        [['ノルベサ 札幌','walking'],[nightById.yodo.jp,'transit']],
+        [['ノルベサ 札幌','walking'],['','']]
+      ][nightDay-1][choice];
+      const start = dest ? outside(nightDirections(nightHotel,dest,mode),'호텔에서 출발 ↗') :
+        outside('https://cocono-susukino.jp/shop/floor','코코노 층별 안내 ↗');
+      const back = dest ? outside('https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(nightHotel)+'&travelmode='+mode,'현 위치 → 호텔 ↗') :
+        outside('https://www.tokyuhotels.co.jp/sapporostream/access/index.html','호텔 위치 ↗');
+      elNight('nightDetail').innerHTML =
+        `<div class="night-split"><h3>${title}</h3><span class="night-time">${duration}</span></div>
+          <p class="night-tip">${tip}</p><ol>${stops}</ol><div class="shop-nav">${start}${back}</div>`;
+    }
+    function nightFilter(key) {
+      document.querySelectorAll('#shopFilters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.shop===key)));
+      const filtered = nightShops.filter(s => {
+        if(key==='late') return s.hours==='24시간' || s.hours.split('–')[1] > '21:00';
+        return key==='all' || s.tags.split(' ').includes(key);
+      });
+      elNight('shopResults').innerHTML = filtered.map(s=>`<article class="shop-entry">
+        <div class="night-split"><h4>${s.name}</h4><b>${s.hours}</b></div>
+        <small>${s.place}</small><small lang="ja">${s.jp}</small><p>${s.note}</p>${nightLinks(s)}</article>`).join('');
+    }
+    function shopDifference(local,kr) {
+      const diff = kr - local;
+      if(!diff) return '두 가격이 같아요';
+      return (diff>0?'일본':'한국') + '이 ' + formatWon(Math.abs(diff)) + ' 저렴';
+    }
+    function nightCompare() {
+      const yen = elNight('inputYen'), won = elNight('inputWon');
+      const kr = Math.round(yen.valueAsNumber*currentRate/100);
+      elNight('nightResult').textContent = !yen.validity.valid || !won.validity.valid
+        ? '0 이상의 정수로 입력해 주세요.'
+        : !yen.value ? '일본 가격을 입력하면 원화로 환산해 드려요.'
+        : '약 ' + formatWon(kr) + (won.value ? ' · ' + shopDifference(kr,won.valueAsNumber) : '');
+    }
+    function nightPricesRender() {
+      elNight('priceRate').textContent = '100엔 = '+currentRate+'원 · 변경';
+      elNight('priceExamples').innerHTML = nightPrices.map(([name,detail,jp,kr,jurl,kurl])=>{
+        const converted = Math.round(jp*currentRate/100);
+        return `<div class="price-item"><strong>${name}</strong><small>${detail}</small>
+          <div>${outside(jurl,'일본 '+formatJpy(jp),name+' 일본 가격')}<span>약 ${formatWon(converted)}</span>
+          ${outside(kurl,'한국 '+formatWon(kr),name+' 한국 가격')}</div>
+          <b>${shopDifference(converted,kr)}</b></div>`;
+      }).join('');
+      nightCompare();
+    }
+    function initNight() {
+      elNight('nightDays').innerHTML = nightTrips.map((t,i)=>`<button type="button" data-night="${i+1}">
+        <span>${t.date}</span><b>${t.short}</b></button>`).join('');
+      elNight('shopFilters').innerHTML = [['all','전체'],['잡화','생활잡화·식품'],['완구','장난감·게임'],['전자','전자제품'],['남성','남성복·가방'],['late','21시 이후 영업']]
+        .map(([k,l])=>`<button type="button" data-shop="${k}">${l}</button>`).join('');
+      document.addEventListener('click', e=>{
+        const b=e.target.closest('[data-night],[data-plan],[data-shop],a[href="#shopList"]');
+        if(!b) return;
+        if(b.dataset.night) {
+          nightDay=Number(b.dataset.night);
+          nightRender();
+          if(b.tagName==='A') {
+            e.preventDefault();
+            if(location.hash!=='#shopping') history.pushState(null,'','#shopping');
+            elNight('shopping').scrollIntoView();
+            elNight('nightDays').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+          }
+        } else if(b.dataset.plan!==undefined) {
+          nightSelected[nightDay-1]=Number(b.dataset.plan);
+          nightRender();
+        } else if(b.dataset.shop) nightFilter(b.dataset.shop);
+        else elNight('shopList').open=true;
+      });
+      if(location.hash==='#shopList') elNight('shopList').open = true;
+      ['inputYen','inputWon'].forEach(id=>elNight(id).addEventListener('input',nightCompare));
+      elNight('resetPrices').addEventListener('click',()=>{
+        elNight('inputYen').value=''; elNight('inputWon').value=''; nightCompare();
+      });
+      elNight('rateSlider').addEventListener('input',nightPricesRender);
+      nightRender();
+      nightFilter('all');
+      nightPricesRender();
+    }
+
     // 3. RENDER ITINERARY TIMELINE
     // ==========================================
     function renderTimeline() {
@@ -1058,11 +1555,16 @@
                 </div>
               `).join("")}
             </div>
+            ${dayObj.day <= nightTrips.length ? `
+              <a class="night-jump" href="#shopping" data-night="${dayObj.day}">
+                <span>선택 코스 · ${nightTrips[dayObj.day-1].summary}</span>
+                <span>${dayObj.day}일차 야간 쇼핑 보기 →</span>
+              </a>` : ""}
           </div>
         `;
       }).join("");
 
-      lucide.createIcons();
+      window.lucide?.createIcons();
     }
 
     // ==========================================
@@ -1080,7 +1582,6 @@
         ? GALLERY_DATA
         : GALLERY_DATA.filter(g => g.dayTag === currentGalleryFilter);
 
-      // Build flat list for lightbox navigation
       flatPhotos = [];
       filtered.forEach(spot => {
         spot.photos.forEach(p => {
@@ -1134,7 +1635,7 @@
         `;
       }).join("");
 
-      lucide.createIcons();
+      window.lucide?.createIcons();
     }
 
     function openLightbox(idx) {
@@ -1167,7 +1668,6 @@
       document.getElementById("lightboxCounter").textContent = `${currentLightboxIdx + 1} / ${flatPhotos.length}`;
     }
 
-    // Keyboard navigation for lightbox
     document.addEventListener("keydown", (e) => {
       const modal = document.getElementById("lightboxModal");
       if (modal.classList.contains("hidden")) return;
@@ -1182,7 +1682,7 @@
     function renderChecklist() {
       let saved = {};
       try {
-        saved = JSON.parse(localStorage.getItem("hokkaido_2027_checks") || "{}");
+        saved = JSON.parse(localStorage.getItem("hokkaido_2027_confirmed_checks") || "{}");
       } catch (e) {
         saved = {};
       }
@@ -1209,7 +1709,7 @@
           const id = e.target.getAttribute("data-cid");
           saved[id] = e.target.checked;
           try {
-            localStorage.setItem("hokkaido_2027_checks", JSON.stringify(saved));
+            localStorage.setItem("hokkaido_2027_confirmed_checks", JSON.stringify(saved));
           } catch (err) {}
           renderChecklist();
         });
@@ -1219,36 +1719,9 @@
     // ==========================================
     // 6. EVENT LISTENERS & INITIALIZATION
     // ==========================================
-    document.querySelectorAll(".plan-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        currentPlan = btn.getAttribute("data-plan");
-        document.querySelectorAll(".plan-btn").forEach(b => {
-          const active = b.getAttribute("data-plan") === currentPlan;
-          b.className = active
-            ? "plan-btn text-left p-3.5 rounded-2xl border-2 border-sky-600 bg-sky-50/80 transition shadow-sm"
-            : "plan-btn text-left p-3.5 rounded-2xl border-2 border-slate-200 bg-white hover:border-slate-300 transition";
-          const icon = b.querySelector(".check-icon");
-          if (icon) {
-            icon.setAttribute("data-lucide", active ? "check-circle-2" : "circle");
-            icon.className = active ? "w-4 h-4 text-sky-600 check-icon" : "w-4 h-4 text-slate-300 check-icon";
-          }
-        });
-        lucide.createIcons();
-        updateSimulator();
-      });
-    });
-
-    document.querySelectorAll(".tier-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        currentTier = btn.getAttribute("data-tier");
-        document.querySelectorAll(".tier-btn").forEach(b => {
-          const active = b.getAttribute("data-tier") === currentTier;
-          b.className = active
-            ? "tier-btn py-2.5 px-3 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-sm transition"
-            : "tier-btn py-2.5 px-3 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 transition";
-        });
-        updateSimulator();
-      });
+    document.getElementById("mealSlider").addEventListener("input", (e) => {
+      currentMealsJpy = Number(e.target.value);
+      updateSimulator();
     });
 
     document.getElementById("rateSlider").addEventListener("input", (e) => {
@@ -1267,6 +1740,10 @@
             : "day-tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition";
         });
         renderTimeline();
+        if (Number(currentDayFilter) >= 1 && Number(currentDayFilter) <= nightTrips.length) {
+          nightDay = Number(currentDayFilter);
+          nightRender();
+        }
       });
     });
 
@@ -1283,13 +1760,13 @@
       });
     });
 
-    // Boot
     window.addEventListener("DOMContentLoaded", () => {
       updateSimulator();
       renderTimeline();
+      initNight();
       renderGallery();
       renderChecklist();
-      lucide.createIcons();
+      window.lucide?.createIcons();
     });
   </script>
 </body>
