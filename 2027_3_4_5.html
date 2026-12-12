@@ -315,6 +315,36 @@
     }
     @media print{.route-map,.leg-act,.meal-switch,.route-guide,.eat-links{display:none!important}.leg-detail{break-inside:avoid}}
   </style>
+<style>#snow{background:white;color:#173347;border:1px solid #cbdfea;border-radius:20px;box-shadow:0 5px 16px #17334a08;overflow:hidden;margin:0 0 20px;line-height:1.64;font-size:14px;word-break:keep-all;overflow-wrap:anywhere}
+#snow,#snow details,#dayTabs{scroll-margin-top:70px}
+.snTop,.snRow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.snTop{background:#12324a;color:white;padding:18px 22px;justify-content:space-between}.snTop h3{font-weight:850;font-size:21px;letter-spacing:-.04em}.snEyebrow{color:#9fe5f7;font-size:12px;font-weight:700}
+#snArea{padding:16px 22px 6px}.snGrid{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0}
+#snow button,#snow a,#snow select{border-radius:10px;font-size:13px;font-weight:700;text-align:left}
+#snow button,#snow select{padding:8px 13px;color:#154365;border:1px solid #bfd3df;background:white;cursor:pointer}
+#snow button:disabled,.meal-switch button:disabled,.meal-pick:disabled{opacity:.56;cursor:not-allowed}
+#snow button[aria-pressed=true],#snow #snWeather{background:#006e85;border-color:#006e85;color:white}
+#snow .snGrid button{padding:10px 14px;line-height:1.55}#snow .snGrid button[aria-pressed=true]{background:#effafa;border-color:#008695;color:#00596c;box-shadow:inset 0 0 0 1px #008695}
+#snow button:hover:not(:disabled){border-color:#15a6bb;box-shadow:0 1px 6px #00758e26}
+#snow .snGrid span,#snow .snGrid strong{display:block}.snGrid strong{font-size:16px;margin:2px 0}.snGrid small{font-size:12px;font-weight:500}
+#snow a{color:#036987;text-decoration:underline;text-underline-offset:3px}#snow .snRow a{padding:5px 4px}
+#snow p{margin:6px 0 10px}#snow #snStatus{padding:8px 12px;background:#fff7e8;color:#854208;border-radius:8px;font-size:13px;margin:12px 0}
+#snow summary{font-weight:800;cursor:pointer;padding:12px 0}#snow details{border-top:1px solid #dfeaf1}
+#snow #snWx{color:#4b6171;margin:8px 0 12px;font-size:13px}#snow .snBody{padding-bottom:12px;font-size:13px}
+#snow .snScroll{overflow:auto;max-width:100%;border:1px solid #dfebf0;border-radius:10px;margin:10px 0}
+#snow table{border-collapse:collapse;min-width:100%;text-align:left;white-space:nowrap;font-size:13px;font-variant-numeric:tabular-nums}
+#snow th,#snow td{padding:8px 11px;border-bottom:1px solid #e4edf2}
+#snow th{background:#eaf4f8}#snow tr:last-child td{border:none}#snow th:first-child,#snow td:first-child{position:sticky;left:0;background:#edf6fa;font-weight:700}
+#snow .snBad{color:#a4310c;font-weight:750;background:#fff2e9}#snow .snGood{color:#00695d;font-weight:800}#snow h4{font-size:15px;margin:13px 0 5px;font-weight:800}
+#snow .snRecord{display:grid;grid-template-columns:minmax(170px,1fr) 2fr;gap:3px 10px;padding:6px 0;border-bottom:1px solid #ebf1f5}
+#snow .snGrid .snWarn{color:#a4310c;font-weight:700}#snow .snLog{margin:8px 0;padding:10px 14px;background:#f2f7fa;border-radius:10px}
+#snow .snLog b{display:block;margin-bottom:4px}#snow .snLog span{display:inline-block;margin:0 12px 4px 0}#snow .snLog time{color:#007089;font-weight:700}
+#snow .snTop button{color:#d9f6ff;background:transparent;border-color:#51778e;font-size:12px}
+@media(max-width:660px){#snow{font-size:13px;border-radius:15px}#snArea,.snTop{padding:12px}.snTop h3{font-size:17px}.snGrid{gap:5px}#snow .snGrid button{padding:9px 5px;text-align:center;font-size:11px}.snGrid strong{font-size:13px}.snGrid small{font-size:11px}#snow button,#snow a,#snow select{font-size:12px}#snow button{padding:8px}.snRow{gap:5px}#snow .snRecord{grid-template-columns:1fr}#snow summary{font-size:13px}#snow .snTop button{padding:6px}}
+
+#snStory span{display:inline-block}
+@media(max-width:520px){#snStory{font-size:11px;letter-spacing:-.34px}nav>a,nav div.flex.items-center.gap-1 a{padding-left:6px!important;padding-right:6px!important}#snow .snGrid button span:first-child{font-size:10px}#snReset{padding:6px}}
+@media(max-width:359px){nav div.flex.items-center.gap-1 a{font-size:11px;padding-left:4px!important;padding-right:4px!important}}
+</style>
 </head>
 <body class="antialiased selection:bg-sky-200 selection:text-sky-900">
 
@@ -333,7 +363,7 @@
         <a href="#itinerary" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">일정·지도</a>
         <a href="#meals" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition text-amber-200 font-bold">식당·식비</a>
         <a href="#shopping" class="px-2.5 py-1.5 rounded-lg bg-sky-700 text-white hover:bg-sky-600 transition font-bold">야간 쇼핑</a>
-        <a href="#gallery" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">갤러리</a>
+        <a href="#snow" class="px-2 py-1.5 text-cyan-200">긴급 변경</a><a href="#gallery" class="hidden sm:inline-block px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition">갤러리</a>
         <a href="#checklist" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800 transition hidden sm:inline-block">체크리스트</a>
       </div>
     </div>
@@ -345,13 +375,13 @@
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-400/20 border border-sky-300/30 text-sky-200 text-xs font-semibold mb-4">
         <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-        <span>삿포로 스트림 호텔 4연박 · 토요타 알파드 4WD · 비에이 아침 설원 선점 코스</span>
+        <span>삿포로 스트림 호텔 4연박 · 토요타 알파드 4WD · 기상에 맞춰 비에이 일정 변경</span>
       </div>
       <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-snug mb-2">
         2027 홋카이도 3대 가족 4박 5일 확정 일정 & 비용 시뮬레이터
       </h1>
       <p class="text-slate-300 text-sm sm:text-base max-w-3xl mb-6">
-        60대 부모님과 만 6세 아이를 위한 확정 동선 설계. 대한항공 직항(08:00 출발 / 16:50 귀국)과 삿포로 스트림 호텔 4연박 기준입니다. 일정표에서 식당을 선택하고 구글 지도로 이동 경로와 주소를 확인하세요.
+        60대 부모님과 만 6세 아이를 위한 겨울 여행 일정. 대한항공 직항(08:00 출발 / 16:50 귀국)과 삿포로 스트림 호텔 4연박 기준입니다. 일정표에서 식당을 선택하고 구글 지도로 이동 경로와 주소를 확인하세요.
       </p>
 
       <!-- 4 Key Overview Cards -->
@@ -498,8 +528,8 @@
             <div class="grid grid-cols-2 gap-3">
               <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-3.5">
                 <div class="text-[11px] text-slate-500 font-semibold">총 차량 주행 거리</div>
-                <div class="text-xl font-extrabold text-slate-900 mt-0.5">약 636 km</div>
-                <div class="text-[11px] text-slate-500 mt-0.5">공항 왕복 포함 전 구간 자차</div>
+                <div class="text-xl font-extrabold text-slate-900 mt-0.5" id="driveEstimate">최대 약 636 km</div>
+                <div class="text-[11px] text-slate-500 mt-0.5" id="fuelCap">기존 전체 코스 기준 예산 유지</div>
               </div>
               <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-3.5">
                 <div class="text-[11px] text-slate-500 font-semibold">순수 차량·교통비 합계</div>
@@ -535,11 +565,34 @@
         </div>
         <div class="text-xs text-slate-500 flex items-center gap-1.5">
           <i data-lucide="info" class="w-4 h-4 text-sky-600"></i>
-          <span>현지 시각 기준 · 식당과 야간 쇼핑 선택에 맞춰 경로가 바뀝니다</span>
+          <span>현지 시각 기준 · 식사와 야간 쇼핑도 함께 바뀝니다</span>
         </div>
       </div>
 
-      <!-- Day Tabs -->
+      <section id="snow" aria-label="비에이 긴급 일정 변경">
+ <div class="snTop"><div><div class="snEyebrow">2월 23일 – 25일　·　겨울 운전</div><h3>비에이 긴급 일정 변경</h3></div><button id="snReset">기본 일정 복원</button></div>
+ <div id="snArea">
+  <p id="snStory"></p>
+  <div id="snDays" class="snGrid"></div>
+  <div class="snRow" id="snModes"></div>
+  <p id="snStatus" role="status"></p>
+  <div class="snRow"><button id="snWeather">3일 예보 비교</button><a href="#simChecks" id="jumpSim">6가지 상황별 시간표 ↓</a><a href="#openChecks" id="jumpHours">날짜별 영업 확인 ↓</a><a id="goDay" href="#dayTabs">선택한 날 일정 보기 →</a></div>
+  <div id="snWx" aria-live="polite"></div>
+  <details id="snHow"><summary>언제 일정을 바꿀까요?　기상청·도로 통제 바로가기</summary>
+   <div class="snBody">
+    <b>① 2/18부터 매일 저녁</b>　일본 기상청에서 이시카리·소라치·가미카와의 대설 가능성을 확인하세요. 2일차로 앞당기려면 2/22 저녁에 결정을 마쳐야 합니다.
+    <p><b>② 전날 17시 이후와 당일 05시</b>　삿포로 → 이와미자와 → 다키카와 → 아사히카와 → 비에이 양방향을 보세요. 아침 눈뿐 아니라 17~21시 귀로의 눈보라·시야와 E5, 국도 237호 통제도 확인하세요.</p>
+    <p><b>③ 출발 보류</b>　대설·폭풍설 경보, 경로 통제 예고, 앞이 안 보이는 눈보라가 있으면 그날 장거리 운전을 빼세요. 우회 산길로 들어가지 마세요. 다른 날에도 조건이 나쁘거나 확인이 어려우면 숙소 실내 일정으로 바꾸세요. 오타루도 악천후라면 그날은 이동을 쉬세요.</p>
+    <div id="snLinks" class="snRow"></div>
+    <p>예보 비교는 Open-Meteo의 7일 시간별 자료를 요청합니다. 일본 시각 05~21시, 5개 지점 중 가장 많은 지점별 누적 신설량과 최대 돌풍, 가장 낮은 시정을 각각 표시합니다. 세 수치의 지점과 시각은 다를 수 있습니다.</p>
+    <p>신설 10cm 이상, 돌풍 15m/s 이상 또는 시정 1km 미만이면 ‘변경 검토’로 표시합니다. 가족 일정에 적용한 보수적인 비교 기준입니다. 공식 경보나 통제 여부는 직접 확인하세요. 수치가 낮아도 결빙·국지성 눈보라가 있을 수 있습니다. <a href="https://open-meteo.com/" target="_blank" rel="noopener">Weather data by Open-Meteo ↗</a></p>
+   </div>
+  </details>
+  <details id="simChecks"><summary>이동시간 검증　·　기존 일정과 변경안 비교</summary><div class="snBody" id="snSim"></div></details>
+  <details id="openChecks"><summary>영업시간 검증　·　관광지, 식당, 쇼핑, 주차와 공항</summary><div class="snBody" id="snHours"></div></details>
+ </div>
+</section>
+
       <div class="flex overflow-x-auto gap-2 pb-2 mb-5 no-scrollbar" id="dayTabs">
         <button type="button" data-day="all" class="day-tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-white shadow-sm transition">
           전체 일정
@@ -551,7 +604,7 @@
           2일차 (2/23 화) · 오타루 설산·운하
         </button>
         <button type="button" data-day="3" class="day-tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition">
-          3일차 (2/24 수) · 비에이·폭포·동물원
+          3일차 (2/24 수) · 비에이·동물원
         </button>
         <button type="button" data-day="4" class="day-tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition">
           4일차 (2/25 목) · 모에레누마·모이와산
@@ -563,7 +616,7 @@
 
 <div class="route-guide" id="maps">
         <div><strong>지도에서 경로를 고르고 일정표에서 식당을 바꾸세요.</strong>
-        <p>거리는 기존 계획의 참고값이며 이동시간은 겨울철 예상치입니다. 날씨와 교통에 따라 달라지며 대기·주차 시간은 별도입니다. 지도는 현재 조건으로 길을 찾습니다. 건물 안과 로프웨이는 목적지 위치만 표시합니다.</p></div>
+        <p>이동 구간은 겨울철 예상치입니다. 일과표에는 예상 대기·주차를 포함했고 각 구간의 분 단위 표시는 순수 이동시간입니다. 지도는 현재 조건으로 길을 찾습니다. 건물 안과 로프웨이는 목적지 위치만 표시합니다.</p></div>
         <details><summary>전체 장소를 구글 내 지도에 담기</summary>
         <p>선택한 날짜와 식당, 쇼핑 경로가 반영됩니다. 전체 날짜를 담으려면 ‘전체 일정’을 선택하세요. <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener noreferrer">Google 내 지도 ↗</a>에서 새 지도를 만들고 파일을 가져오세요. 위치 열은 ‘지도 검색’, 제목 열은 ‘장소명’을 고르세요.</p>
         <button type="button" id="savePlaces">선택 일정 CSV 받기</button></details>
@@ -582,7 +635,7 @@
         <div>
           <span class="night-kicker">HOKKAIDO &nbsp; / &nbsp; FAMILY DINING</span>
           <h2 id="foodTitle">날짜별 점심·저녁과 예상 식비</h2>
-          <p>성인 4명과 만 6세 아이 1명 기준입니다. 식당을 고르면 경로와 여행 경비가 바뀝니다. ‘대기 줄이기’는 둘째 날 저녁을 17시 45분으로 맞춥니다. 대기가 10분을 넘으면 다른 후보를 확인하세요. 예약은 식당에서 직접 확정해야 합니다.</p>
+          <p>성인 4명과 만 6세 아이 1명 기준입니다. 식당을 고르면 경로와 여행 경비가 바뀝니다. ‘대기 줄이기’는 오타루 저녁을 17시 45분으로 맞춥니다. 대기가 10분을 넘으면 다른 후보를 확인하세요. 예약은 식당에서 직접 확정해야 합니다.</p>
         </div>
         <div class="meal-presets" role="group" aria-label="식당 조합 선택">
           <button type="button" data-set-meals="lesswait">대기 줄이기</button>
@@ -766,270 +819,270 @@
 
     // 타임즈카렌탈 토요타 알파드 (Designated ALPHARD 2500cc, 7인승, 4WD, 안심보상+ETC+스터드리스 포함)
     const CONFIRMED_RENTAL_JPY = 86830;
-    const FIXED_FUEL_JPY = 9270;      // 635.6km / 12km/L * 175엔/L
-    const FIXED_TOLLS_JPY = 12030;    // 고속도로 ETC 통행료
+    let FIXED_FUEL_JPY = 9270;      // 635.6km / 12km/L * 175엔/L
+    let FIXED_TOLLS_JPY = 12030;    // 고속도로 ETC 통행료
     const FIXED_PARKING_JPY = 10800; // 호텔 8000, 파크 300, 오타루 1000, 니조 1500
-    const FIXED_ADMISSIONS_JPY = 34600; // 5400 + 4800 + 8000 + 4000 + 4000 + 8400
+    let FIXED_ADMISSIONS_JPY = 34600; // 5400 + 4800 + 8000 + 4000 + 4000 + 8400
 
     // Day-by-Day Itinerary Data (Confirmed Alphard + Sapporo Stream Hotel)
     const ITINERARY_DAYS = [
+  {
+    "day": 1,
+    "date": "2027.02.22 (월)",
+    "title": "신치토세공항 → 시로이코이비토 파크 → 삿포로 도심",
+    "summary": "신치토세 10:45 도착 · 숙소 체크인 후 도보",
+    "events": [
       {
-        "day": 1,
-        "date": "2027.02.22 (월)",
-        "title": "신치토세공항 → 시로이코이비토 파크 → 삿포로 도심",
-        "summary": "신치토세 10:45 도착 · 숙소 체크인 후 도보",
-        "events": [
-          {
-            "time": "08:00 ~ 12:10",
-            "route": "인천 출발 → 신치토세 입국 → 렌터카 인수",
-            "distance": "",
-            "desc": "10시 45분 도착 예정입니다. 입국과 수하물 수령 후 가족 모두 국내선 1층 타임즈 접수대로 이동해 셔틀을 타세요. 국제선 청사 앞에는 일반 차량이 정차할 수 없습니다.",
-            "meal": null,
-            "costJpy": 86830,
-            "costNote": "알파드 대여료 · 안심보상과 ETC 카드 포함"
-          },
-          {
-            "time": "12:10 ~ 13:25",
-            "route": "타임즈 영업소 → 시로이코이비토 파크",
-            "distance": "54.5 km",
-            "desc": "신치토세공항으로 되돌아가지 않고 바로 파크로 갑니다. 입국이 늦어지면 카레 마지막 주문 시각을 확인하세요.",
-            "meal": null,
-            "costJpy": 1780,
-            "costNote": "톨비 1,480엔 + 관람권 구매 시 3시간 주차 300엔"
-          },
-          {
-            "time": "13:25 ~ 15:20",
-            "route": "파크 안에서 점심 → 초콜릿 공장과 정원",
-            "distance": "",
-            "desc": "먼저 무료 구역에서 점심을 먹고 유료 구역을 관람하세요. 주차 할인 처리를 확인하세요.",
-            "mealId": 0,
-            "costJpy": 5400,
-            "costNote": "관람료 어른 1,200엔 × 4 + 아이 600엔"
-          },
-          {
-            "time": "15:20 ~ 16:35",
-            "route": "파크 → 코코노 주차장 → 호텔 체크인",
-            "distance": "9.8 km",
-            "desc": "주차장에서 하이루프 칸과 입고 가능 제원을 확인하세요. 만차 시 타임즈 스테이션 삿포로 스스키노가 제휴 대안입니다. 다음 날 출차 시각을 프런트에 알려 주세요.",
-            "meal": null,
-            "costJpy": 2000,
-            "costNote": "호텔 제휴 주차 1박"
-          },
-          {
-            "time": "16:45 ~ 19:45",
-            "route": "오도리 공원과 TV 타워 → 도심 산책 → 저녁",
-            "distance": "",
-            "desc": "도청 구 본청사는 외관 위주로 봅니다. TV 타워 관람이 길어지면 도청을 생략하세요. 포터 쇼핑을 고르면 도청 대신 파르코에 먼저 들릅니다.",
-            "mealId": 1,
-            "costJpy": 4800,
-            "costNote": "TV 타워 어른 1,200엔 × 4"
-          }
-        ]
+        "time": "08:00 ~ 12:20",
+        "route": "인천 출발 → 신치토세 입국 → 렌터카 인수",
+        "distance": "",
+        "desc": "10시 45분 도착 예정입니다. 입국과 수하물 수령 후 가족 모두 국내선 1층 타임즈 접수대로 이동해 셔틀을 타세요. 국제선 청사 앞에는 일반 차량이 정차할 수 없습니다.",
+        "meal": null,
+        "costJpy": 86830,
+        "costNote": "알파드 대여료 · 안심보상과 ETC 카드 포함"
       },
       {
-        "day": 2,
-        "date": "2027.02.23 (화 · 일왕탄생일 공휴일)",
-        "title": "오타루 텐구산 → 사카이마치와 운하 → 스스키노",
-        "summary": "일본 공휴일 · 11:45 점심 예약 권장",
-        "events": [
-          {
-            "time": "08:20 ~ 09:30",
-            "route": "호텔 → 오타루 텐구산 하부역",
-            "distance": "39.5 km",
-            "desc": "호텔에서 주차장까지 이동한 뒤 출차합니다. 삿손 고속도로를 이용하고 산 아래 역에 주차하세요.",
-            "meal": null,
-            "costJpy": 830,
-            "costNote": "톨비"
-          },
-          {
-            "time": "09:30 ~ 11:05",
-            "route": "텐구산 로프웨이 왕복과 정상 전망대",
-            "distance": "",
-            "desc": "편도 약 5분입니다. 산 정상으로 차를 몰지 마세요. 바람으로 운행이 멈추면 운하 산책을 먼저 하세요.",
-            "meal": null,
-            "costJpy": 8000,
-            "costNote": "어른 왕복 2,000엔 × 4 · 미취학 아동 무료"
-          },
-          {
-            "time": "11:05 ~ 15:15",
-            "route": "텐구산 → 사카이마치 주차 → 점심과 오타루 운하",
-            "distance": "",
-            "desc": "공휴일 주차 시간을 고려해 11시 45분 식사를 권합니다. 기타노료바를 고르면 유리관과 오르골당부터, 창고 식당을 고르면 운하부터 둘러보세요.",
-            "mealId": 2,
-            "costJpy": 1000,
-            "costNote": "타임즈 제6 공휴일 최대요금 기준"
-          },
-          {
-            "time": "15:15 ~ 16:25",
-            "route": "오타루 주차장 → 호텔 복귀",
-            "distance": "36.5 km",
-            "desc": "출차가 늦어지면 먼 쇼핑 코스를 생략하고 스스키노에서 저녁을 드세요.",
-            "meal": null,
-            "costJpy": 2830,
-            "costNote": "톨비 830엔 + 호텔 주차 2,000엔"
-          },
-          {
-            "time": "17:30 ~ 20:00",
-            "route": "스스키노 저녁 → 다누키코지 → 마트",
-            "distance": "",
-            "desc": "식사 후 닛카 전광판을 지나 세컨드 스트리트 또는 대형 다이소 중 한 곳만 둘러보세요. 마지막으로 호텔 지하 마트에서 아침 간식을 삽니다.",
-            "mealId": 3,
-            "costJpy": 0,
-            "costNote": ""
-          }
-        ]
+        "time": "12:20 ~ 14:05",
+        "route": "타임즈 영업소 → 시로이코이비토 파크",
+        "distance": "54.5 km",
+        "desc": "입국이 늦으면 14시 30분 주문 마감인 카레 대신 버틀러스 워프로 가세요. 16시 30분에 유료 구역 접수가 끝납니다.",
+        "meal": null,
+        "costJpy": 1780,
+        "costNote": "톨비 1,480엔 + 관람권 구매 시 3시간 주차 300엔"
       },
       {
-        "day": 3,
-        "date": "2027.02.24 (수 · 여행 하이라이트)",
-        "title": "비에이 설원 → 흰수염 폭포 → 아사히야마 동물원",
-        "summary": "06:00 출발 · 15:00 동물원 입장 마감",
-        "events": [
-          {
-            "time": "06:00 ~ 08:55",
-            "route": "호텔 → 이와미자와 휴게소 → 비에이",
-            "distance": "148.0 km",
-            "desc": "아사히카와 방면 하행 휴게소에서 10~15분 쉬세요. 도착이 9시 15분보다 늦으면 언덕이나 트리 방문을 줄이세요.",
-            "meal": null,
-            "costJpy": 3880,
-            "costNote": "톨비"
-          },
-          {
-            "time": "08:55 ~ 10:40",
-            "route": "세븐스타 나무 → 마일드세븐 언덕 → 트리 → 탁신관",
-            "distance": "20.5 km",
-            "desc": "트리 앞은 2027년 3월 14일까지 매일 09~16시 보행자 전용입니다. 비바우시 방면에서 진입해 현장 요원이 안내하는 승용차 정차 구역을 이용하세요. 도보 왕복 10~20분을 따로 잡고, 혼잡하면 탁신관으로 바로 갑니다. 농지 출입은 피하세요.",
-            "meal": null,
-            "costJpy": 0,
-            "costNote": "탁신관 10시 개관 · 무료"
-          },
-          {
-            "time": "10:40 ~ 12:00",
-            "route": "탁신관 → 비에이 점심",
-            "distance": "8.2 km",
-            "desc": "11시 입장을 목표로 하세요. 11시 10분에도 자리가 없다면 다른 식당의 대기 시간을 확인하세요.",
-            "mealId": 4,
-            "costJpy": 0,
-            "costNote": ""
-          },
-          {
-            "time": "12:00 ~ 13:00",
-            "route": "비에이 식당 → 시로가네 주차 → 흰수염 폭포",
-            "distance": "20.5 km",
-            "desc": "관광센터에 차를 세우고 다리에서 폭포를 봅니다. 차로 돌아와 13시까지 출발하세요. 점심이 늦어지면 폭포를 생략하고 동물원으로 바로 가세요.",
-            "meal": null,
-            "costJpy": 0,
-            "costNote": "시로가네 관광센터 무료 주차"
-          },
-          {
-            "time": "13:00 ~ 15:30",
-            "route": "시로가네 → 아사히야마 동물원",
-            "distance": "38.0 km",
-            "desc": "겨울에는 15시 입장 마감, 15시 30분 폐장입니다. 펭귄 산책 시간과 개최 여부는 당일 공지를 확인하세요. 입구에서 북극곰과 펭귄 관람 순서를 정하세요.",
-            "meal": null,
-            "costJpy": 4000,
-            "costNote": "어른 1,000엔 × 4"
-          },
-          {
-            "time": "15:30 ~ 20:00",
-            "route": "동물원 → 나가야마 저녁 → 삿포로",
-            "distance": "9.5 km + 142.0 km",
-            "desc": "16시 무렵 일찍 저녁을 먹고 17시까지 출발합니다. 휴식과 날씨에 따라 20시를 넘길 수 있으니 야간 쇼핑은 선택 사항으로 남겨 두세요.",
-            "mealId": 5,
-            "costJpy": 5880,
-            "costNote": "톨비 3,880엔 + 호텔 주차 2,000엔"
-          }
-        ]
+        "time": "14:05 ~ 15:45",
+        "route": "파크 안에서 점심 → 초콜릿 공장과 정원",
+        "distance": "",
+        "desc": "먼저 무료 구역에서 점심을 먹고 유료 구역을 관람하세요. 주차 할인 처리를 확인하세요.",
+        "mealId": 0,
+        "costJpy": 5400,
+        "costNote": "관람료 어른 1,200엔 × 4 + 아이 600엔"
       },
       {
-        "day": 4,
-        "date": "2027.02.25 (목)",
-        "title": "모에레누마 → 맥주 박물관 → 히츠지가오카 → 모이와산",
-        "summary": "12:15 점심 · 19:00 저녁 예약 권장",
-        "events": [
-          {
-            "time": "09:20 ~ 11:25",
-            "route": "호텔 → 모에레누마 공원과 유리 피라미드",
-            "distance": "12.5 km",
-            "desc": "동쪽 출입구를 통해 연중 운영하는 중앙 P2로 가세요. 유리 피라미드와 눈썰매를 즐기고 11시 25분에는 주차장으로 이동합니다.",
-            "meal": null,
-            "costJpy": 0,
-            "costNote": "주차 무료 · 썰매 대여료 별도"
-          },
-          {
-            "time": "11:25 ~ 13:55",
-            "route": "모에레누마 → 점심 → 삿포로 맥주 박물관",
-            "distance": "10.5 km",
-            "desc": "12시 15분 점심을 권합니다. 비어가든 이용 시 주차 인증을 받으세요. 아리오에서 식사하면 박물관까지 걸을 시간을 남겨 두세요. 운전자는 시음을 건너뛰세요.",
-            "mealId": 6,
-            "costJpy": 0,
-            "costNote": "무료 견학 기준 · 비어가든 미이용 시 주차료 별도 가능"
-          },
-          {
-            "time": "13:55 ~ 15:35",
-            "route": "박물관 → 히츠지가오카 전망대",
-            "distance": "11.2 km",
-            "desc": "주차장으로 돌아가 출발합니다. 전망대에서 클라크 박사 동상과 설원을 보고 다음 이동에 대비하세요.",
-            "meal": null,
-            "costJpy": 4000,
-            "costNote": "어른 1,000엔 × 4"
-          },
-          {
-            "time": "15:35 ~ 18:45",
-            "route": "히츠지가오카 → 모이와산 야경 → 호텔",
-            "distance": "10.8 km + 6.8 km",
-            "desc": "산 아래에 주차하고 로프웨이와 미니 케이블카로 갈아탑니다. 환승과 대기 시간은 별도입니다. 저녁 예약이 있다면 17시 30분 무렵 하산을 시작하세요.",
-            "meal": null,
-            "costJpy": 10400,
-            "costNote": "로프웨이·케이블카 8,400엔 + 호텔 주차 2,000엔"
-          },
-          {
-            "time": "18:45 ~ 20:20",
-            "route": "호텔 건물에서 저녁 → 선택 쇼핑",
-            "distance": "",
-            "desc": "회와 익힌 음식이 모두 필요하면 1층 기타마루를 추천합니다. 식사 후에는 쇼핑을 하거나 귀국 짐을 정리하세요.",
-            "mealId": 7,
-            "costJpy": 0,
-            "costNote": ""
-          }
-        ]
+        "time": "15:45 ~ 17:20",
+        "route": "파크 → 코코노 주차장 → 호텔 체크인",
+        "distance": "9.8 km",
+        "desc": "주차장에서 하이루프 칸과 입고 가능 제원을 확인하세요. 만차 시 타임즈 스테이션 삿포로 스스키노가 제휴 대안입니다. 다음 날 출차 시각을 프런트에 알려 주세요.",
+        "meal": null,
+        "costJpy": 2000,
+        "costNote": "호텔 제휴 주차 1박"
       },
       {
-        "day": 5,
-        "date": "2027.02.26 (금 · 귀국일)",
-        "title": "니조시장과 시계탑 → 렌터카 반납 → 신치토세공항",
-        "summary": "11:45 시내 출발 · 16:50 신치토세 출발",
-        "events": [
-          {
-            "time": "09:00 ~ 11:45",
-            "route": "체크아웃 → 니조시장과 시계탑 → 이른 점심",
-            "distance": "",
-            "desc": "시계탑은 외관 위주입니다. 10시 45분까지 식당에 도착하고 11시 30분에는 계산하세요. 주차 후보는 3면뿐이라 만차 시 인근 유료 주차장을 이용하세요.",
-            "mealId": 8,
-            "costJpy": 1500,
-            "costNote": "30분당 300엔 · 2시간 30분 가정"
-          },
-          {
-            "time": "11:45 ~ 14:25",
-            "route": "삿포로 → 주유 → 렌터카 반납 → 국제선",
-            "distance": "51.5 km",
-            "desc": "에어카고 SS는 주유 후보입니다. 대여 시 지정 주유소를 우선 확인하세요. 주유·반납·셔틀 대기에 30~40분을 남겨 두세요. 전원이 셔틀로 이동합니다. 국제선 앞 자차 하차는 불가합니다. 가족이 먼저 내릴 때는 공항 주차장을 이용하고 여유 시간을 더하세요.",
-            "meal": null,
-            "costJpy": 10400,
-            "costNote": "톨비 1,130엔 + 5일 주유비 예산 9,270엔"
-          },
-          {
-            "time": "14:25 ~ 20:05",
-            "route": "국제선 출국 수속 → 16:50 출발 → 인천 도착",
-            "distance": "",
-            "desc": "국제선 3층에서 수속한 뒤 여유가 있을 때만 보안검색 전 연결 통로를 구경하세요. 항공편과 터미널은 예약한 항공권을 우선하세요.",
-            "meal": "기내식 제공 (대한항공 직항)",
-            "costJpy": 0,
-            "costNote": "기내식 항공권 포함"
-          }
-        ]
+        "time": "17:20 ~ 20:00",
+        "route": "오도리 공원과 TV 타워 → 도심 산책 → 저녁",
+        "distance": "",
+        "desc": "18시 50분 저녁을 우선합니다. 도청 외관은 여유가 있을 때만 보세요. 17시 20분 이후에 호텔에 도착하면 파르코나 전망대를 생략하세요.",
+        "mealId": 1,
+        "costJpy": 4800,
+        "costNote": "TV 타워 어른 1,200엔 × 4"
       }
-    ];
+    ]
+  },
+  {
+    "day": 2,
+    "date": "2027.02.23 (화 · 일왕탄생일 공휴일)",
+    "title": "오타루 텐구산 → 사카이마치와 운하 → 스스키노",
+    "summary": "11:45 점심 예약 권장 · 16:40 이후 복귀하면 먼 쇼핑 생략",
+    "events": [
+      {
+        "time": "07:40 ~ 09:00",
+        "route": "호텔 → 오타루 텐구산 하부역",
+        "distance": "39.5 km",
+        "desc": "호텔에서 주차장까지 이동한 뒤 출차합니다. 삿손 고속도로를 이용하고 산 아래 역에 주차하세요.",
+        "meal": null,
+        "costJpy": 830,
+        "costNote": "톨비"
+      },
+      {
+        "time": "09:00 ~ 10:25",
+        "route": "텐구산 로프웨이 왕복과 정상 전망대",
+        "distance": "",
+        "desc": "편도 약 5분입니다. 산 정상으로 차를 몰지 마세요. 바람으로 운행이 멈추면 운하 산책을 먼저 하세요.",
+        "meal": null,
+        "costJpy": 8000,
+        "costNote": "어른 왕복 2,000엔 × 4 · 미취학 아동 무료"
+      },
+      {
+        "time": "10:25 ~ 15:00",
+        "route": "텐구산 → 사카이마치 주차 → 점심과 오타루 운하",
+        "distance": "",
+        "desc": "11시 45분 5인석 예약을 권합니다. 일찍 도착하면 사카이마치부터 보세요. 창고 식당을 고르면 운하부터 걷습니다.",
+        "mealId": 2,
+        "costJpy": 1000,
+        "costNote": "사카이마치 제6 주차 예산 · 현장 요금표 우선"
+      },
+      {
+        "time": "15:00 ~ 16:30",
+        "route": "오타루 주차장 → 호텔 복귀",
+        "distance": "36.5 km",
+        "desc": "출차가 늦어지면 먼 쇼핑 코스를 생략하고 스스키노에서 저녁을 드세요.",
+        "meal": null,
+        "costJpy": 2830,
+        "costNote": "톨비 830엔 + 호텔 주차 2,000엔"
+      },
+      {
+        "time": "17:30 ~ 20:00",
+        "route": "스스키노 저녁 → 다누키코지 → 마트",
+        "distance": "",
+        "desc": "식사 후 닛카 전광판을 지나 세컨드 스트리트 또는 대형 다이소 중 한 곳만 둘러보세요. 마지막으로 호텔 지하 마트에서 아침 간식을 삽니다.",
+        "mealId": 3,
+        "costJpy": 0,
+        "costNote": ""
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "date": "2027.02.24 (수 · 여행 하이라이트)",
+    "title": "비에이 설원 → 흰수염 폭포 → 아사히야마 동물원",
+    "summary": "06:00 출발 · 15:00 동물원 입장 마감",
+    "events": [
+      {
+        "time": "06:00 ~ 08:55",
+        "route": "호텔 → 이와미자와 휴게소 → 비에이",
+        "distance": "148.0 km",
+        "desc": "아사히카와 방면 하행 휴게소에서 10~15분 쉬세요. 도착이 9시 15분보다 늦으면 언덕이나 트리 방문을 줄이세요.",
+        "meal": null,
+        "costJpy": 3880,
+        "costNote": "톨비"
+      },
+      {
+        "time": "08:55 ~ 10:40",
+        "route": "세븐스타 나무 → 마일드세븐 언덕 → 트리 → 탁신관",
+        "distance": "20.5 km",
+        "desc": "트리 앞은 2027년 3월 14일까지 매일 09~16시 보행자 전용입니다. 비바우시 방면에서 진입해 현장 요원이 안내하는 승용차 정차 구역을 이용하세요. 도보 왕복 10~20분을 따로 잡고, 혼잡하면 탁신관으로 바로 갑니다. 농지 출입은 피하세요.",
+        "meal": null,
+        "costJpy": 0,
+        "costNote": "탁신관 10시 개관 · 무료"
+      },
+      {
+        "time": "10:40 ~ 12:00",
+        "route": "탁신관 → 비에이 점심",
+        "distance": "8.2 km",
+        "desc": "11시 입장을 목표로 하세요. 11시 10분에도 자리가 없다면 다른 식당의 대기 시간을 확인하세요.",
+        "mealId": 4,
+        "costJpy": 0,
+        "costNote": ""
+      },
+      {
+        "time": "12:00 ~ 13:00",
+        "route": "비에이 식당 → 시로가네 주차 → 흰수염 폭포",
+        "distance": "20.5 km",
+        "desc": "관광센터에 차를 세우고 다리에서 폭포를 봅니다. 차로 돌아와 13시까지 출발하세요. 점심이 늦어지면 폭포를 생략하고 동물원으로 바로 가세요.",
+        "meal": null,
+        "costJpy": 0,
+        "costNote": "시로가네 관광센터 무료 주차"
+      },
+      {
+        "time": "13:00 ~ 15:30",
+        "route": "시로가네 → 아사히야마 동물원",
+        "distance": "38.0 km",
+        "desc": "겨울에는 15시 입장 마감, 15시 30분 폐장입니다. 펭귄 산책 시간과 개최 여부는 당일 공지를 확인하세요. 입구에서 북극곰과 펭귄 관람 순서를 정하세요.",
+        "meal": null,
+        "costJpy": 4000,
+        "costNote": "어른 1,000엔 × 4"
+      },
+      {
+        "time": "15:30 ~ 20:00",
+        "route": "동물원 → 나가야마 저녁 → 삿포로",
+        "distance": "9.5 km + 142.0 km",
+        "desc": "16시 무렵 일찍 저녁을 먹고 17시까지 출발합니다. 휴식과 날씨에 따라 20시를 넘길 수 있으니 야간 쇼핑은 선택 사항으로 남겨 두세요.",
+        "mealId": 5,
+        "costJpy": 5880,
+        "costNote": "톨비 3,880엔 + 호텔 주차 2,000엔"
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "date": "2027.02.25 (목)",
+    "title": "모에레누마 → 맥주 박물관 → 히츠지가오카 → 모이와산",
+    "summary": "11:45 점심 · 14:45 눈놀이 접수 마감 · 19:00 저녁",
+    "events": [
+      {
+        "time": "08:50 ~ 10:55",
+        "route": "호텔 → 모에레누마 공원과 유리 피라미드",
+        "distance": "12.5 km",
+        "desc": "동문 중앙 P2에 주차하세요. 유리 피라미드는 9시에 엽니다. 썰매 대여는 현장 운영 시에만 이용하고 10시 55분에 나갑니다.",
+        "meal": null,
+        "costJpy": 0,
+        "costNote": "주차 무료 · 썰매 대여료 별도"
+      },
+      {
+        "time": "10:55 ~ 13:15",
+        "route": "모에레누마 → 점심 → 삿포로 맥주 박물관",
+        "distance": "10.5 km",
+        "desc": "11시 45분 점심 후 25분 자유견학을 잡았습니다. 13시 15분까지 박물관에서 나와야 눈놀이 시간이 넉넉합니다. 운전자는 시음을 건너뛰세요.",
+        "mealId": 6,
+        "costJpy": 0,
+        "costNote": "무료 견학 기준 · 비어가든 미이용 시 주차료 별도 가능"
+      },
+      {
+        "time": "13:15 ~ 15:10",
+        "route": "박물관 → 히츠지가오카 전망대",
+        "distance": "11.2 km",
+        "desc": "14시 5분 도착 목표입니다. 스노파크 접수는 14시 45분, 눈놀이는 15시에 끝납니다. 늦으면 전망대만 보세요. 전망대 입장 마감은 16시 45분입니다.",
+        "meal": null,
+        "costJpy": 4000,
+        "costNote": "어른 1,000엔 × 4"
+      },
+      {
+        "time": "15:10 ~ 18:45",
+        "route": "히츠지가오카 → 모이와산 야경 → 호텔",
+        "distance": "10.8 km + 6.8 km",
+        "desc": "산 아래에 주차하고 로프웨이와 미니 케이블카로 갈아탑니다. 환승과 대기 시간은 별도입니다. 저녁 예약이 있다면 17시 30분 무렵 하산을 시작하세요.",
+        "meal": null,
+        "costJpy": 10400,
+        "costNote": "로프웨이·케이블카 8,400엔 + 호텔 주차 2,000엔"
+      },
+      {
+        "time": "18:45 ~ 20:20",
+        "route": "호텔 건물에서 저녁 → 선택 쇼핑",
+        "distance": "",
+        "desc": "회와 익힌 음식이 모두 필요하면 1층 기타마루를 추천합니다. 식사 후에는 쇼핑을 하거나 귀국 짐을 정리하세요.",
+        "mealId": 7,
+        "costJpy": 0,
+        "costNote": ""
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "date": "2027.02.26 (금 · 귀국일)",
+    "title": "니조시장과 시계탑 → 렌터카 반납 → 신치토세공항",
+    "summary": "11:05 출발 목표 · 눈길이면 10시 이전 출발 · 16:50 귀국 기준",
+    "events": [
+      {
+        "time": "08:25 ~ 11:05",
+        "route": "체크아웃 → 니조시장과 시계탑 → 이른 점심",
+        "distance": "",
+        "desc": "시계탑은 외관만 보고 10시경 이른 점심을 드세요. 10분 이상 대기하면 포장 또는 공항 식사로 바꾸세요. 눈이 많이 내리면 시내 일정을 생략하고 도로 통제를 확인하세요.",
+        "mealId": 8,
+        "costJpy": 1500,
+        "costNote": "30분당 300엔 · 2시간 30분 가정"
+      },
+      {
+        "time": "11:05 ~ 14:20",
+        "route": "삿포로 → 주유 → 렌터카 반납 → 국제선",
+        "distance": "51.5 km",
+        "desc": "11:05 시내 출발, 12:45 반납점 도착 목표. 주유·반납·셔틀·터미널 도보를 포함합니다. 반납 계약 시각이 더 이르면 그만큼 앞당기세요. 눈길 예보 시 시내 식사 없이 10시 이전에 출발하고 폭설·통제 예보 시 전날 이동 방안부터 확인하세요.",
+        "meal": null,
+        "costJpy": 10400,
+        "costNote": "톨비 1,130엔 + 5일 주유비 예산 9,270엔"
+      },
+      {
+        "time": "14:20 ~ 20:05",
+        "route": "국제선 출국 수속 → 16:50 출발 → 인천 도착",
+        "distance": "",
+        "desc": "16:50편 기준 대한항공 카운터는 국제선 3층 14:20~15:50입니다. 로이스는 수속에 지장이 없을 때만 보세요. 항공권과 당일 안내를 우선하세요.",
+        "meal": "기내식 제공 (대한항공 직항)",
+        "costJpy": 0,
+        "costNote": "기내식 항공권 포함"
+      }
+    ]
+  }
+];
 
     // 12 Attractions with Verified High-Res Winter Photos (3+ each)
     const GALLERY_DATA = [
@@ -1262,7 +1315,7 @@
         },
         {
           label: "⑤ 관광지 입장료 · 로프웨이 (5인 전원)",
-          sub: `시로이코이비토·TV타워·텐구산·동물원·히츠지가오카·모이와산 (${formatJpy(FIXED_ADMISSIONS_JPY)})`,
+          sub: `시로이코이비토·TV타워·텐구산${indoor?"":"·동물원"}·히츠지가오카·모이와산 (${formatJpy(FIXED_ADMISSIONS_JPY)})`,
           krw: admissionsKrw,
           color: "bg-amber-500"
         },
@@ -1319,267 +1372,267 @@
       ["don","메가 돈키호테 삿포로 다누키코지 본점","MEGAドン・キホーテ 札幌狸小路本店","다누키코지 4초메","잡화","24시간","마트에서 본 과자와 기념품을 개당 가격으로 비교하세요. 계산 줄이 길면 목록에 적어 둔 것만 사고 돌아오세요.","https://www.donki.com/store/shop_detail.php?shop_id=555"]
     ].map(([id,name,jp,place,tags,hours,note,source]) => ({id,name,jp,place,tags,hours,note,source}));
     const nightTrips = [
-      {
-        "date": "2/22 월",
-        "short": "호텔 안에서",
-        "back": "16:35 체크인 · 도심 관광 후 19:45 복귀",
-        "summary": "다이소 · 캐릭터 완구 · 마트",
-        "plans": [
+  {
+    "date": "2/22 월",
+    "short": "호텔 안에서",
+    "back": "17:20 이전 체크인 목표 · 20시경 저녁 후 복귀",
+    "summary": "다이소 · 캐릭터 완구 · 마트",
+    "plans": [
+      [
+        "호텔 안에서 1시간",
+        "저녁 식사 후 호텔 건물에서 쇼핑하기",
+        "20:00–20:55",
+        "다이소와 장난감 매장, 마트가 모두 21시에 닫습니다. 늦게 돌아오면 마트부터 들르세요.",
+        [
           [
-            "호텔 안에서 1시간",
-            "저녁 식사 후 호텔 건물에서 쇼핑하기",
-            "19:50–20:50",
-            "다이소와 장난감 매장, 마트가 모두 21시에 닫습니다. 늦게 돌아오면 마트부터 들르세요.",
-            [
-              [
-                "19:50",
-                "2층에서 여행용품 고르기",
-                "압축팩이나 수납 파우치를 20분 정도 둘러보세요.",
-                "daiso three"
-              ],
-              [
-                "20:15",
-                "지하 1층에서 아이와 기념품 고르기",
-                "작은 장난감과 일본 과자를 한곳에서 볼 수 있어요.",
-                "tanuki"
-              ],
-              [
-                "20:30",
-                "지하 2층에서 아침 장보기",
-                "20시 45분까지 계산한 뒤 객실로 돌아갑니다.",
-                "daiichi"
-              ]
-            ]
+            "20:00",
+            "2층에서 여행용품 고르기",
+            "압축팩이나 수납 파우치를 20분 정도 둘러보세요.",
+            "daiso three"
           ],
           [
-            "저녁 전 포터",
-            "오도리로 가는 길에 포터 가방 보기",
-            "16:45–17:20",
-            "저녁이 끝나면 파르코 마감까지 시간이 촉박합니다. 가방이 우선이면 도심 산책 일부를 이 일정으로 바꾸세요.",
-            [
-              [
-                "16:45",
-                "호텔에서 오도리 방향으로 출발",
-                "스스키노역에서 폴타운을 따라 삿포로 파르코로 이동하세요. 도보 10~15분 정도 잡습니다.",
-                ""
-              ],
-              [
-                "17:00",
-                "파르코 본관 1층에서 가방 비교",
-                "약 20분간 착용해 보고 가격표와 품번을 기록하세요. 17시 20분쯤 오도리 공원으로 이어갑니다.",
-                "potr"
-              ]
-            ]
+            "20:20",
+            "지하 1층에서 아이와 기념품 고르기",
+            "작은 장난감과 일본 과자를 한곳에서 볼 수 있어요.",
+            "tanuki"
+          ],
+          [
+            "20:35",
+            "지하 2층에서 아침 장보기",
+            "20시 45분까지 계산한 뒤 객실로 돌아갑니다.",
+            "daiichi"
           ]
         ]
-      },
-      {
-        "date": "2/23 화",
-        "short": "세리아와 완구",
-        "back": "16:25 오타루에서 복귀 · 다음 날 06:00 출발",
-        "summary": "세리아 · 장난감 요시다 · 몽벨 아울렛",
-        "plans": [
+      ],
+      [
+        "저녁 전 포터",
+        "오도리로 가는 길에 포터 가방 보기",
+        "17:20–17:55",
+        "저녁이 끝나면 파르코 마감까지 시간이 촉박합니다. 가방이 우선이면 도심 산책 일부를 이 일정으로 바꾸세요.",
+        [
           [
-            "삿포로 팩토리",
-            "세리아에서 시작해 완구와 아웃도어까지",
-            "16:40–20:00",
-            "일본 공휴일이라 혼잡할 수 있어요. 저녁은 17:45에서 18:45로 늦추세요. 17시까지 호텔을 나서기 어렵다면 ‘원래 저녁 유지’를 선택하세요.",
-            [
-              [
-                "16:40",
-                "호텔에서 삿포로 팩토리로",
-                "택시 이동에 편도 15~25분을 잡으세요. 일행 5명이 탈 수 있는 차를 요청하거나 두 대로 나눠 타세요.",
-                ""
-              ],
-              [
-                "17:05",
-                "1조관 2층 세리아",
-                "20분간 문구와 주방 소품을 보고 2조관으로 이동합니다.",
-                "seria"
-              ],
-              [
-                "17:35",
-                "2조관 1층 완구 → 3층 몽벨",
-                "완구를 15분 정도 보고 위층으로 이동합니다. 시간이 짧으면 아이와 동행할 어른을 정해 두 팀으로 나눠 보세요.",
-                "toy outlet mont"
-              ],
-              [
-                "18:20",
-                "택시로 스스키노 복귀",
-                "18시 45분부터 저녁을 먹고 19시 40분쯤 호텔 지하에서 아침 간식을 삽니다. 20시에는 쉬세요.",
-                "daiichi"
-              ]
-            ]
+            "17:20",
+            "호텔에서 오도리 방향으로 출발",
+            "스스키노역에서 폴타운을 따라 삿포로 파르코로 이동하세요. 도보 10~15분 정도 잡습니다.",
+            ""
           ],
           [
-            "삿포로역 도큐",
-            "한 건물에서 전자제품과 남성복 보기",
-            "16:40–20:00",
-            "세리아 대신 전자제품과 옷을 함께 볼 때 추천합니다. 삿포로역 주변 매장은 대부분 20시에 마감하므로 저녁 전에 들르세요.",
-            [
-              [
-                "16:40",
-                "난보쿠선으로 두 정거장",
-                "호텔과 연결된 스스키노역에서 아사부 방면으로 타고 오도리를 지나 삿포로역에서 내립니다. 도보 포함 20~30분 예상입니다.",
-                ""
-              ],
-              [
-                "17:10",
-                "도큐 5층 게임·완구 → 6층 가전",
-                "게임 주변기기, 카메라를 30분 정도 비교합니다. 포켓몬이 우선이면 도큐 대신 다이마루 8층 한 곳을 여유 있게 보세요.",
-                "bic poke"
-              ],
-              [
-                "17:45",
-                "도큐 7층에서 남성복 비교",
-                "GU와 유니클로 중 필요한 쪽부터 보세요. 18시 15분에는 지하철로 돌아갑니다.",
-                "gu uniqlo"
-              ],
-              [
-                "18:45",
-                "스스키노에서 저녁 식사",
-                "이 코스를 택하면 저녁을 한 시간 늦춥니다. 다음 날 출발을 위해 20시까지 장보기를 마치세요.",
-                "daiichi"
-              ]
-            ]
-          ],
-          [
-            "원래 저녁 유지",
-            "다누키코지에서 한 곳만 고르기",
-            "19:00–20:00",
-            "17시 45분 식사를 그대로 지키는 코스입니다. 눈이 많이 오거나 오타루에서 늦게 돌아왔다면 이동을 줄이세요.",
-            [
-              [
-                "19:00",
-                "닛카 전광판에서 아케이드로",
-                "스스키노에서 북쪽으로 5~10분 걸어가 3초메 중고 의류 또는 2초메 대형 다이소 한 곳을 고르세요.",
-                "second bigdai"
-              ],
-              [
-                "19:35",
-                "코코노로 돌아와 아침 준비",
-                "지하 2층에서 차 안에서 먹을 간식을 산 뒤 바로 쉽니다.",
-                "daiichi"
-              ]
-            ]
+            "17:35",
+            "파르코 본관 1층에서 가방 비교",
+            "20분 정도 둘러본 뒤 17시 55분에 오도리로 이동합니다. 늦으면 TV 타워는 외관만 보세요.",
+            "potr"
           ]
         ]
-      },
-      {
-        "date": "2/24 수",
-        "short": "피규어와 가전",
-        "back": "20:00 비에이·아사히카와에서 복귀 예정",
-        "summary": "스루가야 또는 요도바시 카메라",
-        "plans": [
+      ]
+    ]
+  },
+  {
+    "date": "2/23 화",
+    "short": "세리아와 완구",
+    "back": "16:30 오타루에서 복귀 목표 · 늦으면 먼 쇼핑 생략",
+    "summary": "세리아 · 장난감 요시다 · 몽벨 아울렛",
+    "plans": [
+      [
+        "삿포로 팩토리",
+        "세리아에서 시작해 완구와 아웃도어까지",
+        "16:40–20:00",
+        "혼잡 시 이동을 줄이세요. 저녁은 17:45에서 18:45로 늦추세요. 17시까지 호텔을 나서기 어렵다면 ‘원래 저녁 유지’를 선택하세요.",
+        [
           [
-            "가까운 완구점",
-            "긴 드라이브 뒤에는 노르베사 한 곳",
-            "20:15–21:20",
-            "아사히카와에서 이미 저녁을 먹은 날입니다. 운전한 분과 피곤한 가족은 먼저 쉬고, 여유 있는 분만 출발하세요.",
-            [
-              [
-                "20:15",
-                "호텔에서 노르베사로 걷기",
-                "스스키노 교차로에서 북서쪽 관람차 건물까지 눈길 기준 5~10분을 잡으세요.",
-                ""
-              ],
-              [
-                "20:25",
-                "스루가야에서 미니카와 피규어 찾기",
-                "게임과 카드, 프라모델 코너는 22시에 먼저 닫습니다. 중고품은 박스와 부품 누락을 확인하세요.",
-                "suru"
-              ],
-              [
-                "21:10",
-                "호텔로 돌아가기",
-                "같은 길로 돌아와 쉬세요. 호텔 복귀가 늦어진 날에는 이 코스를 마지막 밤으로 옮겨도 됩니다.",
-                ""
-              ]
-            ]
+            "16:40",
+            "호텔에서 삿포로 팩토리로",
+            "택시 이동에 편도 15~25분을 잡으세요. 일행 5명이 탈 수 있는 차를 요청하거나 두 대로 나눠 타세요.",
+            ""
           ],
           [
-            "전자제품 우선",
-            "22시까지 여는 요도바시 카메라",
-            "20:15–22:00",
-            "20시에 닫는 도큐 대신 선택할 수 있습니다. 호텔에서 20시 30분이 지나서 출발한다면 긴 이동은 생략하세요.",
-            [
-              [
-                "20:15",
-                "난보쿠선 스스키노 → 삿포로",
-                "아사부 방면 두 정거장을 탄 뒤 JR 삿포로역 북쪽으로 걸어갑니다. 역 안 이동까지 약 30분을 잡으세요.",
-                ""
-              ],
-              [
-                "20:45",
-                "2층 카메라·이어폰 → 3층 완구",
-                "30~40분 동안 관심 품목만 둘러보세요. 가격 차이가 작으면 국내 보증과 교환 편의도 고려하세요.",
-                "yodo"
-              ],
-              [
-                "21:25",
-                "계산 후 스스키노로",
-                "삿포로역에서 마코마나이 방면으로 두 정거장 이동해 스스키노역 5번 출구로 돌아옵니다.",
-                ""
-              ]
-            ]
-          ]
-        ]
-      },
-      {
-        "date": "2/25 목",
-        "short": "마지막 장보기",
-        "back": "18:45 모이와산에서 복귀 · 19:00~20:15 저녁",
-        "summary": "스루가야 · 메가 돈키호테 · 짐 정리",
-        "plans": [
-          [
-            "다누키코지",
-            "남은 장난감과 선물을 한 번에",
-            "20:20–21:45",
-            "코코노에서 저녁을 먹고 출발합니다. 메가 돈키호테는 호텔 밖 다누키코지 4초메에 있습니다.",
-            [
-              [
-                "20:20",
-                "장난감이 남았으면 노르베사 먼저",
-                "도보 5~10분 거리예요. 전날 스루가야를 다녀왔다면 이 단계를 건너뛰고 바로 돈키호테로 가세요.",
-                "suru"
-              ],
-              [
-                "21:00",
-                "다누키코지 4초메에서 선물 사기",
-                "노르베사에서 동쪽 아케이드 쪽으로 도보 약 5~10분입니다. 호텔에서 바로 왔다면 20시 30분쯤 시작할 수 있어요.",
-                "don"
-              ],
-              [
-                "21:35",
-                "스스키노 교차로를 지나 호텔로",
-                "도보 5~10분을 잡으세요. 쇼핑백을 정리하고 귀국 짐을 쌉니다.",
-                ""
-              ]
-            ]
+            "17:05",
+            "1조관 2층 세리아",
+            "20분간 문구와 주방 소품을 보고 2조관으로 이동합니다.",
+            "seria"
           ],
           [
-            "숙소에서 마무리",
-            "눈이 오거나 식사가 늦어질 때",
-            "20:20–20:55",
-            "21시 마감 전 한두 곳만 들르는 짧은 대안입니다. 20시 40분을 넘겼다면 바로 필요한 매장으로 가세요.",
-            [
-              [
-                "20:20",
-                "지하 1층에서 선물 고르기",
-                "캐릭터 소품이나 작은 과자를 먼저 고릅니다. 압축팩이 더 필요하면 2층 다이소를 대신 들르세요.",
-                "tanuki daiso"
-              ],
-              [
-                "20:40",
-                "지하 2층 마트에서 마무리",
-                "귀국일 아침 먹을 간식만 고르고 20시 55분까지 객실로 돌아가세요.",
-                "daiichi"
-              ]
-            ]
+            "17:35",
+            "2조관 1층 완구 → 3층 몽벨",
+            "완구를 15분 정도 보고 위층으로 이동합니다. 시간이 짧으면 아이와 동행할 어른을 정해 두 팀으로 나눠 보세요.",
+            "toy outlet mont"
+          ],
+          [
+            "18:20",
+            "택시로 스스키노 복귀",
+            "18시 45분부터 저녁을 먹고 19시 40분쯤 호텔 지하에서 아침 간식을 삽니다. 20시에는 쉬세요.",
+            "daiichi"
           ]
         ]
-      }
-    ];
+      ],
+      [
+        "삿포로역 도큐",
+        "한 건물에서 전자제품과 남성복 보기",
+        "16:40–20:00",
+        "세리아 대신 전자제품과 옷을 함께 볼 때 추천합니다. 삿포로역 주변 매장은 대부분 20시에 마감하므로 저녁 전에 들르세요.",
+        [
+          [
+            "16:40",
+            "난보쿠선으로 두 정거장",
+            "호텔과 연결된 스스키노역에서 아사부 방면으로 타고 오도리를 지나 삿포로역에서 내립니다. 도보 포함 20~30분 예상입니다.",
+            ""
+          ],
+          [
+            "17:10",
+            "도큐 5층 게임·완구 → 6층 가전",
+            "게임 주변기기, 카메라를 30분 정도 비교합니다. 포켓몬이 우선이면 도큐 대신 다이마루 8층 한 곳을 여유 있게 보세요.",
+            "bic poke"
+          ],
+          [
+            "17:45",
+            "도큐 7층에서 남성복 비교",
+            "GU와 유니클로 중 필요한 쪽부터 보세요. 18시 15분에는 지하철로 돌아갑니다.",
+            "gu uniqlo"
+          ],
+          [
+            "18:45",
+            "스스키노에서 저녁 식사",
+            "이 코스를 택하면 저녁을 한 시간 늦춥니다. 다음 날 출발을 위해 20시까지 장보기를 마치세요.",
+            "daiichi"
+          ]
+        ]
+      ],
+      [
+        "원래 저녁 유지",
+        "다누키코지에서 한 곳만 고르기",
+        "19:00–20:00",
+        "17시 45분 식사를 그대로 지키는 코스입니다. 눈이 많이 오거나 오타루에서 늦게 돌아왔다면 이동을 줄이세요.",
+        [
+          [
+            "19:00",
+            "닛카 전광판에서 아케이드로",
+            "스스키노에서 북쪽으로 5~10분 걸어가 3초메 중고 의류 또는 2초메 대형 다이소 한 곳을 고르세요.",
+            "second bigdai"
+          ],
+          [
+            "19:35",
+            "코코노로 돌아와 아침 준비",
+            "지하 2층에서 차 안에서 먹을 간식을 산 뒤 바로 쉽니다.",
+            "daiichi"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "date": "2/24 수",
+    "short": "피규어와 가전",
+    "back": "20:15 전후 복귀 예상 · 늦으면 쇼핑 생략",
+    "summary": "스루가야 또는 요도바시 카메라",
+    "plans": [
+      [
+        "가까운 완구점",
+        "긴 드라이브 뒤에는 노르베사 한 곳",
+        "20:30–21:35",
+        "아사히카와에서 이미 저녁을 먹은 날입니다. 운전한 분과 피곤한 가족은 먼저 쉬고, 여유 있는 분만 출발하세요.",
+        [
+          [
+            "20:30",
+            "호텔에서 노르베사로 걷기",
+            "스스키노 교차로에서 북서쪽 관람차 건물까지 눈길 기준 5~10분을 잡으세요.",
+            ""
+          ],
+          [
+            "20:40",
+            "스루가야에서 미니카와 피규어 찾기",
+            "게임과 카드, 프라모델 코너는 22시에 먼저 닫습니다. 중고품은 박스와 부품 누락을 확인하세요.",
+            "suru"
+          ],
+          [
+            "21:25",
+            "호텔로 돌아가기",
+            "같은 길로 돌아와 쉬세요. 호텔 복귀가 늦어진 날에는 이 코스를 마지막 밤으로 옮겨도 됩니다.",
+            ""
+          ]
+        ]
+      ],
+      [
+        "전자제품 우선",
+        "22시까지 여는 요도바시 카메라",
+        "20:30–22:15",
+        "20시에 닫는 도큐 대신 선택할 수 있습니다. 호텔에서 20시 30분이 지나서 출발한다면 긴 이동은 생략하세요.",
+        [
+          [
+            "20:30",
+            "난보쿠선 스스키노 → 삿포로",
+            "아사부 방면 두 정거장을 탄 뒤 JR 삿포로역 북쪽으로 걸어갑니다. 역 안 이동까지 약 30분을 잡으세요.",
+            ""
+          ],
+          [
+            "21:00",
+            "2층 카메라·이어폰 → 3층 완구",
+            "30~40분 동안 관심 품목만 둘러보세요. 가격 차이가 작으면 국내 보증과 교환 편의도 고려하세요.",
+            "yodo"
+          ],
+          [
+            "21:40",
+            "계산 후 스스키노로",
+            "삿포로역에서 마코마나이 방면으로 두 정거장 이동해 스스키노역 5번 출구로 돌아옵니다.",
+            ""
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "date": "2/25 목",
+    "short": "마지막 장보기",
+    "back": "18:45 모이와산에서 복귀 · 19:00~20:15 저녁",
+    "summary": "스루가야 · 메가 돈키호테 · 짐 정리",
+    "plans": [
+      [
+        "다누키코지",
+        "남은 장난감과 선물을 한 번에",
+        "20:20–21:45",
+        "코코노에서 저녁을 먹고 출발합니다. 메가 돈키호테는 호텔 밖 다누키코지 4초메에 있습니다.",
+        [
+          [
+            "20:20",
+            "장난감이 남았으면 노르베사 먼저",
+            "도보 5~10분 거리예요. 전날 스루가야를 다녀왔다면 이 단계를 건너뛰고 바로 돈키호테로 가세요.",
+            "suru"
+          ],
+          [
+            "21:00",
+            "다누키코지 4초메에서 선물 사기",
+            "노르베사에서 동쪽 아케이드 쪽으로 도보 약 5~10분입니다. 호텔에서 바로 왔다면 20시 30분쯤 시작할 수 있어요.",
+            "don"
+          ],
+          [
+            "21:35",
+            "스스키노 교차로를 지나 호텔로",
+            "도보 5~10분을 잡으세요. 쇼핑백을 정리하고 귀국 짐을 쌉니다.",
+            ""
+          ]
+        ]
+      ],
+      [
+        "숙소에서 마무리",
+        "눈이 오거나 식사가 늦어질 때",
+        "20:20–20:55",
+        "21시 마감 전 한두 곳만 들르는 짧은 대안입니다. 20시 40분을 넘겼다면 바로 필요한 매장으로 가세요.",
+        [
+          [
+            "20:20",
+            "지하 1층에서 선물 고르기",
+            "캐릭터 소품이나 작은 과자를 먼저 고릅니다. 압축팩이 더 필요하면 2층 다이소를 대신 들르세요.",
+            "tanuki daiso"
+          ],
+          [
+            "20:40",
+            "지하 2층 마트에서 마무리",
+            "귀국일 아침 먹을 간식만 고르고 20시 55분까지 객실로 돌아가세요.",
+            "daiichi"
+          ]
+        ]
+      ]
+    ]
+  }
+];
     const nightPrices = [
       ["포터 포스 숄더백","855-05458 · 일본 정식 취급점과 한국 공식몰",30800,338000,"https://www.bag-net.com/c/gr603/gr604/gr591/855-05458","https://korea.shop-porter.com/product/list.asp?keyword=855-05458"],
       ["몽벨 포켓터블 라이트 숄더백 M","일본 1123970 · 한국 JBEJXUES271 블랙",5200,69000,"https://webshop.montbell.jp/goods/disp.php?product_id=1123970","https://www.montbell.co.kr/shop/list.php?ca_id=d020&page=1"],
@@ -1614,7 +1667,7 @@
         tip='18시 45분까지 호텔로 돌아와 마쓰오로 이동하세요. 19시 예약을 추천합니다.';
         steps=steps.map((r,i)=>i===steps.length-1?[r[0],'스스키노 복귀 후 마쓰오에서 저녁','19시 식사 후 20시쯤 코코노 지하 마트에 들르세요.',r[3]]:r);
       }
-      document.querySelectorAll('#nightDays button').forEach((b,i) => b.setAttribute('aria-pressed',String(i+1===nightDay)));
+      document.querySelectorAll('#nightDays button').forEach((b,i) => b.setAttribute('aria-pressed',String(Number(b.dataset.night)===nightDay)));
       elNight('nightBack').textContent = trip.back;
       const options = elNight('nightOptions');
       if (options.dataset.day !== String(nightDay)) {
@@ -1628,7 +1681,7 @@
           <div><h4>${name}</h4><p>${info}</p>
           ${keys ? keys.split(' ').map(k=>nightStop(nightById[k])).join('') : ''}</div>
         </li>`).join('');
-      const [dest,mode] = [
+      const [dest,mode] = indoor&&nightDay===3?['','']:[
         [['',''],['札幌PARCO','walking']],
         [['サッポロファクトリー 1条館','driving'],['さっぽろ東急百貨店','transit'],[nightById.second.jp,'walking']],
         [['ノルベサ 札幌','walking'],[nightById.yodo.jp,'transit']],
@@ -1677,8 +1730,7 @@
       nightCompare();
     }
     function initNight() {
-      elNight('nightDays').innerHTML = nightTrips.map((t,i)=>`<button type="button" data-night="${i+1}">
-        <span>${t.date}</span><b>${t.short}</b></button>`).join('');
+      
       elNight('shopFilters').innerHTML = [['all','전체'],['잡화','생활잡화·식품'],['완구','장난감·게임'],['전자','전자제품'],['남성','남성복·가방'],['late','21시 이후 영업']]
         .map(([k,l])=>`<button type="button" data-shop="${k}">${l}</button>`).join('');
       document.addEventListener('click', e=>{
@@ -1713,400 +1765,400 @@
 
     // Meal choices only affect meal expenses. Non-food costs stay on each itinerary event.
     const meals = [
+  {
+    "area": "시로이코이비토 파크",
+    "time": "14:05–14:55",
+    "tip": "저녁에 수프카레를 드실 예정이라면 점심은 오므라이스를 추천해요. 두 곳 모두 파크 안에 있습니다.",
+    "options": [
       {
-        "area": "시로이코이비토 파크",
-        "time": "13:25–14:15",
-        "tip": "저녁에 수프카레를 드실 예정이라면 점심은 오므라이스를 추천해요. 두 곳 모두 파크 안에 있습니다.",
-        "options": [
-          {
-            "name": "카페 버틀러스 워프",
-            "jp": "カフェ・バトラーズワーフ 白い恋人パーク",
-            "where": "무료 구역 · 식사 주문 17시까지",
-            "menu": "오므라이스 · 함박 도리아",
-            "cooked": "크림이나 데미글라스 오므라이스와 오븐에 구운 도리아. 만 6세 아이는 장난감이 딸린 런치박스를 고를 수 있어요.",
-            "price": 5280,
-            "basis": "오므라이스 990엔 × 2 + 함박 도리아 1,300엔 × 2 + 어린이 도시락 700엔",
-            "url": "https://www.shiroikoibitopark.jp/restaurant/butlers-wharf/",
-            "extra": "",
-            "mixed": false,
-            "addr": "北海道札幌市西区宮の沢2条2丁目11-36 白い恋人パーク",
-            "queue": "현장 접수",
-            "wait": "입장 전 카페 좌석부터 확인하세요. 자리가 없으면 14시 30분 전까지 카레 식당으로 가세요.",
-            "q": "カフェ・バトラーズワーフ 白い恋人パーク"
-          },
-          {
-            "name": "카레 레스토랑 앙트르포",
-            "jp": "カレーレストラン あんとるぽー 白い恋人パーク",
-            "where": "파크 내 · 11:00–15:00 · 주문 마감 14:30",
-            "menu": "치킨카레 · 돈가스 카레",
-            "cooked": "바삭한 돈가스나 닭고기를 올린 카레가 주메뉴예요. 어린이 런치에는 음료가 포함됩니다.",
-            "price": 6100,
-            "basis": "치킨카레 1,200엔 × 2 + 돈가스 카레 1,500엔 × 2 + 어린이 런치 700엔",
-            "url": "https://www.shiroikoibitopark.jp/restaurant/entrepot/",
-            "extra": "",
-            "mixed": false,
-            "addr": "北海道札幌市西区宮の沢2条2丁目11-36 白い恋人パーク",
-            "queue": "현장 접수",
-            "wait": "마지막 주문은 14시 30분입니다. 도착이 늦으면 버틀러스 워프에서 드세요.",
-            "q": "カレーレストラン あんとるぽー 白い恋人パーク"
-          }
-        ]
+        "name": "카페 버틀러스 워프",
+        "jp": "カフェ・バトラーズワーフ 白い恋人パーク",
+        "where": "무료 구역 · 식사 주문 17시까지",
+        "menu": "오므라이스 · 함박 도리아",
+        "cooked": "크림이나 데미글라스 오므라이스와 오븐에 구운 도리아. 만 6세 아이는 장난감이 딸린 런치박스를 고를 수 있어요.",
+        "price": 5280,
+        "basis": "오므라이스 990엔 × 2 + 함박 도리아 1,300엔 × 2 + 어린이 도시락 700엔",
+        "url": "https://www.shiroikoibitopark.jp/restaurant/butlers-wharf/",
+        "extra": "",
+        "mixed": false,
+        "addr": "北海道札幌市西区宮の沢2条2丁目11-36 白い恋人パーク",
+        "queue": "현장 접수",
+        "wait": "입장 전 카페 좌석부터 확인하세요. 자리가 없으면 14시 30분 전까지 카레 식당으로 가세요.",
+        "q": "カフェ・バトラーズワーフ 白い恋人パーク"
       },
       {
-        "area": "오도리에서 스스키노로",
-        "time": "18:20–19:30",
-        "tip": "스아게에 줄이 길면 숙소 건물 4층으로 바로 가세요. 식사 후 2층 다이소로 내려가면 됩니다.",
-        "options": [
-          {
-            "name": "수프카레 스아게 플러스",
-            "jp": "Soup Curry Suage+ 札幌 本店",
-            "where": "노르베사 맞은편 2층 · 월요일 주문 마감 20:30",
-            "menu": "닭다리 수프카레 · 돼지고기 조림 카레",
-            "cooked": "부드러운 닭다리는 조림으로, 바삭한 식감은 튀김으로 주문하세요. 아이는 순한 1단계(甘口)도 매울 수 있어요. 예약 불가, 현금 준비를 권합니다.",
-            "price": 8250,
-            "basis": "닭다리 수프카레 1,650엔 × 5그릇. 아이도 한 그릇 주문하는 경우",
-            "url": "https://suage.info/stores/suage-plus/",
-            "extra": "",
-            "mixed": false,
-            "addr": "北海道札幌市中央区南4条西5丁目6-1 都志松ビル 2F",
-            "queue": "예약 불가",
-            "wait": "줄을 서기 전 5명 대기를 물어보세요. 10분을 넘으면 호텔 건물 4층 에조쇼쿠도로 이동하세요.",
-            "q": "Soup Curry Suage+ 札幌 本店"
-          },
-          {
-            "name": "삿포로 라멘 에조쇼쿠도",
-            "jp": "札幌ラーメン ゑぞ食堂 COCONO SUSUKINO",
-            "where": "코코노 4층 밍글 · 11:00–24:00",
-            "menu": "미소라멘 · 미니 볶음밥",
-            "cooked": "차슈와 볶은 채소가 들어간 삿포로식 라멘이에요. 국물이 진하면 아이와 볶음밥을 나눠 드세요.",
-            "price": 6000,
-            "basis": "라멘 4그릇과 미니 볶음밥을 곁들이는 5인 예산",
-            "url": "https://cocono-susukino.jp/shop/detail/421010102",
-            "extra": "",
-            "mixed": false,
-            "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 4F",
-            "queue": "푸드홀",
-            "wait": "5인 자리를 먼저 찾으세요. 혼잡하면 3층의 우동도 대안입니다.",
-            "q": "札幌ラーメン ゑぞ食堂 COCONO SUSUKINO"
-          }
-        ]
-      },
-      {
-        "area": "오타루 사카이마치·운하",
-        "time": "11:45–12:50",
-        "tip": "일본 공휴일입니다. 해산물과 고기를 한 식당에서 드시려면 기타노료바가 편해요. 식사 후 사카이마치 거리를 따라 산책하세요.",
-        "options": [
-          {
-            "name": "기타노료바 오타루 운하점",
-            "jp": "北の漁場 おたる運河店 小樽市堺町",
-            "where": "사카이마치 · 11:00–17:00 · 주문 마감 16:15",
-            "menu": "해산물 모둠덮밥 · 초밥",
-            "cooked": "미소·소금·간장 라멘, 등심 스테이크, 임연수어구이 중에서 고를 수 있어요. 아이와 회를 못 드시는 어른은 라멘 한 그릇씩을 추천해요.",
-            "price": 12364,
-            "basis": "해산물 모둠덮밥 3,278엔 × 3 + 라멘 1,265엔 × 2",
-            "url": "https://otaru.gr.jp/shop/yanshu",
-            "extra": "https://tabelog.com/hokkaido/A0106/A010601/1039595/dtlmenu/",
-            "mixed": true,
-            "addr": "北海道小樽市堺町5-35",
-            "queue": "예약 권장",
-            "wait": "일본 공휴일이라 11시 45분에 5인석을 요청하세요. 관광협회에는 堺町5-35, 예약처에는 堺町53-1로 나옵니다. 간판에서 北の漁場를 확인하세요.",
-            "book": "https://tabelog.com/hokkaido/A0106/A010601/1039595/",
-            "q": "北の漁場 おたる運河店 小樽市"
-          },
-          {
-            "name": "오타루 창고 No.1",
-            "jp": "小樽倉庫No.1 小樽ビール",
-            "where": "오타루 운하변 · 11시부터",
-            "menu": "수제 소시지 · 피자 · 파스타",
-            "cooked": "운하 풍경을 보고 식사하기 좋은 창고 건물입니다. 피자, 파스타와 소시지를 나눠 먹을 수 있어요.",
-            "price": 8500,
-            "basis": "피자 1판, 파스타 2접시, 소시지와 감자 요리를 나눠 먹는 예산",
-            "url": "https://otarubeer.com/jp/Pcat%3D33.html",
-            "extra": "",
-            "mixed": false,
-            "addr": "北海道小樽市港町5-4 小樽運河倉庫群",
-            "queue": "입장 전 확인",
-            "wait": "오르골당보다 운하 쪽에 가깝습니다. 자리와 주문 시간을 확인하고 운하부터 걸으세요.",
-            "q": "小樽倉庫No.1 小樽市港町5-4"
-          }
-        ]
-      },
-      {
-        "area": "스스키노·호텔 주변",
-        "time": "17:45–19:00",
-        "tip": "쇼핑을 먼저 하면 우동은 18시 45분, 마쓰오는 19시를 권합니다. 다음 날 오전 6시 출발을 고려해 일찍 드실 때는 ‘원래 저녁 유지’를 고르세요.",
-        "options": [
-          {
-            "name": "야마시타 혼키 우동",
-            "jp": "山下本気うどん COCONO SUSUKINO",
-            "where": "코코노 3층 푸드홀 · 11:00–23:00",
-            "menu": "소고기 우동 · 닭튀김 우동",
-            "cooked": "달짝지근하게 익힌 소고기 우동과 닭튀김이 잘 어울려요. 아이에게는 따뜻한 기본 우동을 권합니다.",
-            "price": 5500,
-            "basis": "어른 우동 4그릇과 아이 기본 우동 1그릇, 튀김 추가를 고려한 예산",
-            "url": "https://cocono-susukino.jp/shop/detail/003304?tenant_cd=003304",
-            "extra": "https://yamashita-honki-udon.com/menu/",
-            "mixed": false,
-            "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 3F",
-            "queue": "푸드홀",
-            "wait": "쇼핑이 늦어진 날에 추천합니다. 먼저 일행 자리를 잡고 주문하세요.",
-            "q": "山下本気うどん COCONO SUSUKINO"
-          },
-          {
-            "name": "마쓰오 징기스칸 스스키노 4·2점",
-            "jp": "松尾ジンギスカン 札幌すすきの4・2店",
-            "where": "스스키노역 1번 출구 도보 3분 · 16:30–23:00",
-            "menu": "양고기와 채소 구이 · 마무리 우동",
-            "cooked": "양념 양고기를 채소와 함께 익혀 드세요. 예약 가능한 곳이라 17시 45분 식사를 지킬 때 잘 맞습니다. 이곳을 고르면 넷째 날은 비스트로 309로 바꿔도 좋아요.",
-            "price": 11500,
-            "basis": "채소 포함 양고기 1,800엔 × 5에 밥·우동·추가 채소를 더한 예산",
-            "url": "https://www.matsuo1956.jp/shop/susukino/",
-            "extra": "https://www.matsuo1956.jp/shop/susukino/menu/genghiskhan.html",
-            "mixed": false,
-            "addr": "北海道札幌市中央区南4条西2丁目11-7 TOMORU 2F",
-            "queue": "예약 권장",
-            "wait": "5인 예약은 17시 45분을 추천합니다. 둘째 날 쇼핑에서 ‘원래 저녁 유지’를 고르세요. 쇼핑 후에는 19시 전후로 예약하고 장보기 시간을 줄이세요.",
-            "book": "https://booking.ebica.jp/webrsv/search/e014176601/32681",
-            "q": "松尾ジンギスカン 札幌すすきの4・2店"
-          }
-        ]
-      },
-      {
-        "area": "비에이역 주변",
-        "time": "11:00–11:50",
-        "tip": "정오에 출발할 수 있도록 예약 문의 때 출발 시각도 알려 주세요. 늦어지면 폭포보다 동물원을 우선하세요.",
-        "options": [
-          {
-            "name": "양식과 카페 준페이",
-            "jp": "洋食とcafe じゅんぺい 美瑛",
-            "where": "비에이 시내 · 11:00–15:00 · 재료 소진 시 마감",
-            "menu": "새우튀김덮밥 · 닭안심 튀김덮밥",
-            "cooked": "새우를 못 먹는 분은 닭안심 튀김덮밥이나 돈가스 덮밥을 선택하세요. 새우튀김덮밥은 세 마리와 네 마리 중 고를 수 있어요.",
-            "price": 8000,
-            "basis": "새우튀김 3마리 덮밥 1,600엔 × 3 + 닭안심 튀김덮밥 1,600엔 × 2",
-            "url": "https://youshokutocafejyunpei.com/menu.html",
-            "extra": "https://youshokutocafejyunpei.com/access.html",
-            "mixed": false,
-            "addr": "北海道上川郡美瑛町本町4丁目4-10",
-            "queue": "11시 개점",
-            "wait": "이미 줄이 길면 바로 다른 식당을 확인하세요. 12시에 차로 출발해야 폭포와 동물원을 볼 수 있어요.",
-            "q": "洋食とcafe じゅんぺい 美瑛"
-          },
-          {
-            "name": "역이 보이는 레스토랑 코에루",
-            "jp": "駅の見えるレストラン KOERU 美瑛",
-            "where": "비에이역 뒤 · 점심 11:00–14:30 · 화요일 및 임시 휴무",
-            "menu": "비에이 카레우동",
-            "cooked": "현지 밀로 만든 카레우동이 대표 메뉴입니다. 매운맛이 부담스러우면 카레를 따로 받을 수 있는지 주문 전에 확인하세요.",
-            "price": 7000,
-            "basis": "한 명당 1,400엔씩 잡은 5인 예산. 임시 휴무나 단체 대관 여부 확인",
-            "url": "https://www.biei-hokkaido.jp/ja/facility/koeru",
-            "extra": "",
-            "mixed": false,
-            "addr": "北海道上川郡美瑛町大町1丁目1-7",
-            "queue": "전화 문의",
-            "wait": "11시 5인석을 문의하고 정오에 출발한다고 말씀하세요. 수제 요리라 조리에 시간이 걸릴 수 있어요.",
-            "book": "tel:+81166925531",
-            "q": "駅の見えるレストラン KOERU 美瑛"
-          }
-        ]
-      },
-      {
-        "area": "아사히야마 동물원에서 나오는 길",
-        "time": "16:00–17:00",
-        "tip": "라멘무라 안에도 오후에 쉬는 매장이 있습니다. 수요일 16시에 영업하는 덴킨을 먼저 보고, 여의치 않으면 인근 빗쿠리 돈키로 이동하세요.",
-        "options": [
-          {
-            "name": "라멘야 덴킨 라멘무라점",
-            "jp": "らーめんや天金 あさひかわラーメン村店",
-            "where": "아사히카와 라멘무라 · 11:00–20:30 · 화요일 휴무",
-            "menu": "간장라멘 · 어린이 라멘 · 교자",
-            "cooked": "간장·소금·된장 맛 중에서 고를 수 있습니다. 아이 몫은 어린이 라멘, 양이 적은 분은 반 그릇 메뉴를 주문해 보세요.",
-            "price": 5750,
-            "basis": "간장라멘 1,100엔 × 4 + 어린이 라멘 750엔 + 교자 6개 600엔",
-            "url": "https://www.tenkin-asahikawa.jp/menu.html",
-            "extra": "https://www.tenkin-asahikawa.jp/",
-            "mixed": false,
-            "addr": "北海道旭川市永山11条4丁目119-48 あさひかわラーメン村",
-            "queue": "이른 저녁",
-            "wait": "16시에 영업하는지 입구에서 확인하세요. 5인석이 없으면 인근 함박 식당으로 이동하세요.",
-            "q": "らーめんや天金 あさひかわラーメン村店"
-          },
-          {
-            "name": "빗쿠리 돈키 나가야마점",
-            "jp": "びっくりドンキー 永山店 旭川市永山12条4丁目",
-            "where": "나가야마 12조 4초메 · 08:00–다음 날 03:00",
-            "menu": "함박스테이크 · 밥 · 샐러드",
-            "cooked": "면보다 밥이 편한 가족에게 맞는 곳입니다. 어린이용 함박 메뉴가 있고 16시에도 식사할 수 있어요.",
-            "price": 6500,
-            "basis": "어른 함박 한 접시씩 4인과 어린이 메뉴 1인 예산",
-            "url": "https://www.bikkuri-donkey.com/shop/shop_1661/",
-            "extra": "https://www.bikkuri-donkey.com/menu/",
-            "mixed": false,
-            "addr": "北海道旭川市永山12条4丁目119-46",
-            "queue": "이른 저녁",
-            "wait": "대기 명단과 5인석을 확인하세요. 눈이 많이 오면 식사를 짧게 하고 쇼핑을 쉬세요.",
-            "q": "びっくりドンキー 永山店 旭川市永山12条4丁目"
-          }
-        ]
-      },
-      {
-        "area": "삿포로 맥주 박물관·아리오",
-        "time": "12:15–13:15",
-        "tip": "맥주 박물관과 아리오 사이에서 선택하세요. 양고기를 좋아하시면 라일락, 아이와 빵이나 함박을 드시려면 비스트로가 편합니다.",
-        "options": [
-          {
-            "name": "삿포로 비어가든 라일락",
-            "jp": "サッポロビール園 ライラック",
-            "where": "맥주 박물관 단지 · 점심 11:30–15:00",
-            "menu": "양념 양고기 3종·6종 런치",
-            "cooked": "양고기 런치에 밥과 음료가 포함됩니다. 양고기가 부담스러우면 돼지고기덮밥이나 닭고기 수프카레도 가능합니다.",
-            "price": 8800,
-            "basis": "6종 런치 2,200엔 × 2 + 3종 런치 1,700엔 × 2 + 돼지고기덮밥 1,000엔",
-            "url": "https://sapporobiergarten-lilac.com/lunch-set",
-            "extra": "",
-            "mixed": false,
-            "addr": "北海道札幌市東区北7条東9丁目2-10 サッポロビール園",
-            "queue": "예약 권장",
-            "wait": "12시 15분 자리를 추천해요. 둘째 날 양고기를 드셨다면 돼지고기덮밥과 수프카레도 있습니다.",
-            "book": "https://sapporobiergarten-lilac.com/reserve",
-            "q": "サッポロビール園 ライラック"
-          },
-          {
-            "name": "비스트로 309 아리오 삿포로점",
-            "jp": "ビストロ309 アリオ札幌店",
-            "where": "아리오 1층 · 11:00–21:00",
-            "menu": "그릴 치킨 · 함박스테이크",
-            "cooked": "치킨과 함박이 함께 나오는 어린이 비행기 접시 메뉴가 있습니다. 둘째 날에 양고기를 드셨다면 이날은 양식으로 바꿔 보세요.",
-            "price": 8000,
-            "basis": "어른 메인 4개와 어린이 비행기 접시 1개를 주문하는 예산",
-            "url": "https://sapporo.ario.jp/shop/1100000074/",
-            "extra": "https://sapporo.ario.jp/mamakids/foodshop/",
-            "mixed": false,
-            "addr": "北海道札幌市東区北7条東9丁目2-20 アリオ札幌 1F",
-            "queue": "입장 전 확인",
-            "wait": "자리가 없으면 아리오 푸드코트도 살펴보세요. 박물관까지 걷는 시간을 남겨 두세요.",
-            "q": "ビストロ309 アリオ札幌店"
-          }
-        ]
-      },
-      {
-        "area": "모이와산에서 돌아온 뒤",
-        "time": "19:00–20:15",
-        "tip": "세 곳 모두 호텔과 같은 코코노 건물에 있어요. 회와 익힌 요리를 함께 드시려면 1층 기타마루를 추천합니다. 회전초밥은 먼저 대기 시간을 확인하세요.",
-        "options": [
-          {
-            "name": "기타마루 코코노 스스키노점",
-            "jp": "北〇 ココノススキノ店",
-            "where": "코코노 1층 · 음식 주문 22시까지 · 어린이 동반 가능",
-            "menu": "오늘의 모둠회 5종 · 임연수어구이",
-            "cooked": "임연수어구이(ほっけの開き), 닭튀김 잔기(大ザンギ), 달걀말이와 구운 주먹밥으로 든든하게 식사할 수 있어요.",
-            "price": 12122,
-            "basis": "모둠회 2접시 3,696엔 + 생선구이 1,628엔 + 잔기 5개 1,980엔 + 달걀말이 528엔 + 주먹밥 6개 1,815엔 + 17시 이후 기본찬 495엔 × 5로 가정. 아동 부과 여부는 현장 확인",
-            "url": "https://kitamaru-coconosusukino.owst.jp/foods",
-            "extra": "https://kitamaru-coconosusukino.owst.jp/",
-            "mixed": true,
-            "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 1F",
-            "queue": "예약 권장",
-            "wait": "19시에 5명이 함께 앉을 테이블을 요청하세요. 모둠회와 구운 생선을 함께 주문하기 좋습니다.",
-            "book": "https://kitamaru-coconosusukino.owst.jp/",
-            "q": "北〇 ココノススキノ店"
-          },
-          {
-            "name": "네무로 하나마루 코코노점",
-            "jp": "回転寿司 根室花まる ココノススキノ店",
-            "where": "코코노 지하 1층 · 주문 마감 20:30 · 현장 발권",
-            "menu": "회전초밥 · 제철 생선",
-            "cooked": "달걀찜(茶碗蒸し)을 곁들이고 달걀초밥·유부초밥은 당일 지점 메뉴에서 확인하세요. 익힌 한 끼가 꼭 필요하면 1층 기타마루가 더 확실합니다.",
-            "price": 14500,
-            "basis": "성인 각 6접시와 아이 3접시를 평균 500엔으로 잡고 곁들임에 1,000엔. 접시 종류와 수에 따라 달라져요.",
-            "url": "https://www.sushi-hanamaru.com/store/details/cocono.html",
-            "extra": "",
-            "mixed": true,
-            "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO B1F",
-            "queue": "현장 발권",
-            "wait": "도착하면 대기표부터 확인하세요. 대기 시간이 길면 같은 건물 3층 수프카레로 이동하세요.",
-            "q": "回転寿司 根室花まる ココノススキノ店"
-          },
-          {
-            "name": "로지우라 카레 사무라이",
-            "jp": "Rojiura Curry SAMURAI. COCONO SUSUKINO",
-            "where": "코코노 3층 푸드홀 · 11:00–23:00",
-            "menu": "닭다리와 채소 수프카레",
-            "cooked": "첫날 수프카레를 못 드셨다면 이곳이 좋아요. 닭고기와 채소가 든 카레를 고르고 아이 몫은 맵지 않게 요청하세요.",
-            "price": 8500,
-            "basis": "닭고기·채소 수프카레 위주로 1인 1,700엔을 잡은 예산",
-            "url": "https://cocono-susukino.jp/shop/detail/003309?tenant_cd=003309",
-            "extra": "https://samurai-curry.com/pdf/cocono_menu.pdf",
-            "mixed": false,
-            "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 3F",
-            "queue": "푸드홀",
-            "wait": "같은 층에 우동도 있어요. 아이와 어른이 함께 앉을 자리를 먼저 확인하세요.",
-            "q": "Rojiura Curry SAMURAI. COCONO SUSUKINO"
-          }
-        ]
-      },
-      {
-        "area": "니조시장·귀국 전 점심",
-        "time": "10:45–11:30",
-        "tip": "11시 45분 공항 방향으로 출발합니다. 식당 대기가 10분을 넘으면 바로 다른 곳을 확인하세요. 저녁은 기내식입니다.",
-        "options": [
-          {
-            "name": "니조시장 오이소 본점",
-            "jp": "札幌二条市場 大磯 本店",
-            "where": "니조시장 · 금요일 점심 주문 15시까지",
-            "menu": "오이소 해산물덮밥 · 홍연어구이 정식",
-            "cooked": "홍연어구이(紅鮭焼) 880엔에 380엔을 더하면 밥·된장국·반찬·절임이 나와요. 은대구 된장구이도 가능합니다. 회를 빼 달라고 함께 말씀하세요.",
-            "price": 10020,
-            "basis": "오이소 덮밥 2,500엔 × 3 + 홍연어구이 정식 1,260엔 × 2. 성게 등 추가 재료는 제외",
-            "url": "https://ohiso.jp/menu/",
-            "extra": "https://ohiso.jp/shop/",
-            "mixed": true,
-            "addr": "北海道札幌市中央区南3条東2丁目 二条市場内",
-            "queue": "예약 불가",
-            "wait": "10시 45분까지 도착하세요. 바로 앉기 어렵다면 다루마켄이나 함박 식당으로 이동하세요.",
-            "q": "札幌二条市場 大磯 本店"
-          },
-          {
-            "name": "다루마켄",
-            "jp": "だるま軒 札幌 二条市場",
-            "where": "신니조시장 안 · 목요일 휴무 · 재료 소진 시 마감",
-            "menu": "삿포로식 간장라멘",
-            "cooked": "시장 안에서 따뜻한 국물과 면으로 식사를 마치는 선택지입니다. 좌석이 부족하거나 재료가 소진됐다면 바로 다른 식당으로 이동하세요.",
-            "price": 5000,
-            "basis": "라멘 5그릇에 각 1,000엔을 잡은 예산",
-            "url": "https://sapporo-ramen.com/shop_info/195/",
-            "extra": "",
-            "mixed": false,
-            "addr": "北海道札幌市中央区南3条東1丁目 新二条市場内",
-            "queue": "영업 확인",
-            "wait": "현장 영업과 5인 좌석을 확인하세요. 대기할 시간이 짧으니 만석이면 함박 식당으로 이동하세요.",
-            "q": "だるま軒 札幌 二条市場"
-          },
-          {
-            "name": "빗쿠리 돈키 다누키코지점",
-            "jp": "びっくりドンキー 狸小路店 札幌",
-            "where": "다누키코지 3초메 2층 · 점심 10:00–17:00",
-            "menu": "함박스테이크 정식 · 어린이 함박",
-            "cooked": "고기와 밥을 원하는 가족에게 좋아요. 10시 25분쯤 시계탑에서 출발해 11시 25분까지 계산하세요.",
-            "price": 6500,
-            "basis": "어른 함박 한 접시씩 4인과 어린이 메뉴 1인 예산",
-            "url": "https://www.bikkuri-donkey.com/shop/shop_312/",
-            "extra": "https://www.bikkuri-donkey.com/menu/",
-            "mixed": false,
-            "addr": "北海道札幌市中央区南3条西3丁目11 N・Messeビル 2F",
-            "queue": "이른 점심",
-            "wait": "시장과 조금 떨어져 있어요. 돌아갈 때를 고려해 11시 25분까지 계산하세요.",
-            "q": "びっくりドンキー 狸小路店 札幌"
-          }
-        ]
+        "name": "카레 레스토랑 앙트르포",
+        "jp": "カレーレストラン あんとるぽー 白い恋人パーク",
+        "where": "파크 내 · 11:00–15:00 · 주문 마감 14:30",
+        "menu": "치킨카레 · 돈가스 카레",
+        "cooked": "바삭한 돈가스나 닭고기를 올린 카레가 주메뉴예요. 어린이 런치에는 음료가 포함됩니다.",
+        "price": 6100,
+        "basis": "치킨카레 1,200엔 × 2 + 돈가스 카레 1,500엔 × 2 + 어린이 런치 700엔",
+        "url": "https://www.shiroikoibitopark.jp/restaurant/entrepot/",
+        "extra": "",
+        "mixed": false,
+        "addr": "北海道札幌市西区宮の沢2条2丁目11-36 白い恋人パーク",
+        "queue": "현장 접수",
+        "wait": "마지막 주문은 14시 30분입니다. 도착이 늦으면 버틀러스 워프에서 드세요.",
+        "q": "カレーレストラン あんとるぽー 白い恋人パーク"
       }
-    ];
+    ]
+  },
+  {
+    "area": "오도리에서 스스키노로",
+    "time": "18:50–19:50",
+    "tip": "스아게에 줄이 길면 숙소 건물 4층으로 바로 가세요. 식사 후 2층 다이소로 내려가면 됩니다.",
+    "options": [
+      {
+        "name": "수프카레 스아게 플러스",
+        "jp": "Soup Curry Suage+ 札幌 本店",
+        "where": "노르베사 맞은편 2층 · 월요일 주문 마감 20:30",
+        "menu": "닭다리 수프카레 · 돼지고기 조림 카레",
+        "cooked": "부드러운 닭다리는 조림으로, 바삭한 식감은 튀김으로 주문하세요. 아이는 순한 1단계(甘口)도 매울 수 있어요. 예약 불가, 현금 준비를 권합니다.",
+        "price": 8250,
+        "basis": "닭다리 수프카레 1,650엔 × 5그릇. 아이도 한 그릇 주문하는 경우",
+        "url": "https://suage.info/stores/suage-plus/",
+        "extra": "",
+        "mixed": false,
+        "addr": "北海道札幌市中央区南4条西5丁目6-1 都志松ビル 2F",
+        "queue": "예약 불가",
+        "wait": "줄을 서기 전 5명 대기를 물어보세요. 10분을 넘으면 호텔 건물 4층 에조쇼쿠도로 이동하세요.",
+        "q": "Soup Curry Suage+ 札幌 本店"
+      },
+      {
+        "name": "삿포로 라멘 에조쇼쿠도",
+        "jp": "札幌ラーメン ゑぞ食堂 COCONO SUSUKINO",
+        "where": "코코노 4층 밍글 · 11:00–24:00",
+        "menu": "미소라멘 · 미니 볶음밥",
+        "cooked": "차슈와 볶은 채소가 들어간 삿포로식 라멘이에요. 국물이 진하면 아이와 볶음밥을 나눠 드세요.",
+        "price": 6000,
+        "basis": "라멘 4그릇과 미니 볶음밥을 곁들이는 5인 예산",
+        "url": "https://cocono-susukino.jp/shop/detail/421010102",
+        "extra": "",
+        "mixed": false,
+        "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 4F",
+        "queue": "푸드홀",
+        "wait": "5인 자리를 먼저 찾으세요. 혼잡하면 3층의 우동도 대안입니다.",
+        "q": "札幌ラーメン ゑぞ食堂 COCONO SUSUKINO"
+      }
+    ]
+  },
+  {
+    "area": "오타루 사카이마치·운하",
+    "time": "11:45–12:50",
+    "tip": "해산물과 고기를 한 식당에서 드시려면 기타노료바가 편해요. 식사 후 사카이마치 거리를 따라 산책하세요.",
+    "options": [
+      {
+        "name": "기타노료바 오타루 운하점",
+        "jp": "北の漁場 おたる運河店 小樽市堺町",
+        "where": "사카이마치 · 11:00–17:00 · 주문 마감 16:15",
+        "menu": "해산물 모둠덮밥 · 초밥",
+        "cooked": "미소·소금·간장 라멘, 등심 스테이크, 임연수어구이 중에서 고를 수 있어요. 아이와 회를 못 드시는 어른은 라멘 한 그릇씩을 추천해요.",
+        "price": 12364,
+        "basis": "해산물 모둠덮밥 3,278엔 × 3 + 라멘 1,265엔 × 2",
+        "url": "https://otaru.gr.jp/shop/yanshu",
+        "extra": "https://tabelog.com/hokkaido/A0106/A010601/1039595/dtlmenu/",
+        "mixed": true,
+        "addr": "北海道小樽市堺町5-35",
+        "queue": "예약 권장",
+        "wait": "11시 45분에 5인석을 요청하세요. 관광협회에는 堺町5-35, 예약처에는 堺町53-1로 나옵니다. 간판에서 北の漁場를 확인하세요.",
+        "book": "https://tabelog.com/hokkaido/A0106/A010601/1039595/",
+        "q": "北の漁場 おたる運河店 小樽市"
+      },
+      {
+        "name": "오타루 창고 No.1",
+        "jp": "小樽倉庫No.1 小樽ビール",
+        "where": "오타루 운하변 · 11시부터",
+        "menu": "수제 소시지 · 피자 · 파스타",
+        "cooked": "운하 풍경을 보고 식사하기 좋은 창고 건물입니다. 피자, 파스타와 소시지를 나눠 먹을 수 있어요.",
+        "price": 8500,
+        "basis": "피자 1판, 파스타 2접시, 소시지와 감자 요리를 나눠 먹는 예산",
+        "url": "https://otarubeer.com/jp/Pcat%3D33.html",
+        "extra": "",
+        "mixed": false,
+        "addr": "北海道小樽市港町5-4 小樽運河倉庫群",
+        "queue": "입장 전 확인",
+        "wait": "오르골당보다 운하 쪽에 가깝습니다. 자리와 주문 시간을 확인하고 운하부터 걸으세요.",
+        "q": "小樽倉庫No.1 小樽市港町5-4"
+      }
+    ]
+  },
+  {
+    "area": "스스키노·호텔 주변",
+    "time": "17:45–19:00",
+    "tip": "쇼핑을 먼저 하면 우동은 18시 45분, 마쓰오는 19시를 권합니다. 일찍 쉬고 싶다면 ‘원래 저녁 유지’를 고르세요.",
+    "options": [
+      {
+        "name": "야마시타 혼키 우동",
+        "jp": "山下本気うどん COCONO SUSUKINO",
+        "where": "코코노 3층 푸드홀 · 11:00–23:00",
+        "menu": "소고기 우동 · 닭튀김 우동",
+        "cooked": "달짝지근하게 익힌 소고기 우동과 닭튀김이 잘 어울려요. 아이에게는 따뜻한 기본 우동을 권합니다.",
+        "price": 5500,
+        "basis": "어른 우동 4그릇과 아이 기본 우동 1그릇, 튀김 추가를 고려한 예산",
+        "url": "https://cocono-susukino.jp/shop/detail/003304?tenant_cd=003304",
+        "extra": "https://yamashita-honki-udon.com/menu/",
+        "mixed": false,
+        "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 3F",
+        "queue": "푸드홀",
+        "wait": "쇼핑이 늦어진 날에 추천합니다. 먼저 일행 자리를 잡고 주문하세요.",
+        "q": "山下本気うどん COCONO SUSUKINO"
+      },
+      {
+        "name": "마쓰오 징기스칸 스스키노 4·2점",
+        "jp": "松尾ジンギスカン 札幌すすきの4・2店",
+        "where": "스스키노역 1번 출구 도보 3분 · 16:30–23:00",
+        "menu": "양고기와 채소 구이 · 마무리 우동",
+        "cooked": "양념 양고기를 채소와 함께 익혀 드세요. 예약 가능한 곳이라 17시 45분 식사를 지킬 때 잘 맞습니다. 이곳을 고르면 맥주 박물관에서는 비스트로 309로 바꿔도 좋아요.",
+        "price": 11500,
+        "basis": "채소 포함 양고기 1,800엔 × 5에 밥·우동·추가 채소를 더한 예산",
+        "url": "https://www.matsuo1956.jp/shop/susukino/",
+        "extra": "https://www.matsuo1956.jp/shop/susukino/menu/genghiskhan.html",
+        "mixed": false,
+        "addr": "北海道札幌市中央区南4条西2丁目11-7 TOMORU 2F",
+        "queue": "예약 권장",
+        "wait": "5인 예약은 17시 45분을 추천합니다. 오타루 쇼핑에서 ‘원래 저녁 유지’를 고르세요. 쇼핑 후에는 19시 전후로 예약하고 장보기 시간을 줄이세요.",
+        "book": "https://booking.ebica.jp/webrsv/search/e014176601/32681",
+        "q": "松尾ジンギスカン 札幌すすきの4・2店"
+      }
+    ]
+  },
+  {
+    "area": "비에이역 주변",
+    "time": "11:00–11:50",
+    "tip": "11시 입장과 11시 55분 출발을 목표로 하세요. 지연되면 동물원으로 바로 가세요.",
+    "options": [
+      {
+        "name": "양식과 카페 준페이",
+        "jp": "洋食とcafe じゅんぺい 美瑛",
+        "where": "비에이 시내 · 11:00–15:00 · 재료 소진 시 마감",
+        "menu": "새우튀김덮밥 · 닭안심 튀김덮밥",
+        "cooked": "새우를 못 먹는 분은 닭안심 튀김덮밥이나 돈가스 덮밥을 선택하세요. 새우튀김덮밥은 세 마리와 네 마리 중 고를 수 있어요.",
+        "price": 8000,
+        "basis": "새우튀김 3마리 덮밥 1,600엔 × 3 + 닭안심 튀김덮밥 1,600엔 × 2",
+        "url": "https://youshokutocafejyunpei.com/menu.html",
+        "extra": "https://youshokutocafejyunpei.com/access.html",
+        "mixed": false,
+        "addr": "北海道上川郡美瑛町本町4丁目4-10",
+        "queue": "11시 개점",
+        "wait": "줄이 길면 포장이나 다른 식당을 확인하세요. 11시 55분을 넘기면 폭포는 건너뛰세요.",
+        "q": "洋食とcafe じゅんぺい 美瑛"
+      },
+      {
+        "name": "역이 보이는 레스토랑 코에루",
+        "jp": "駅の見えるレストラン KOERU 美瑛",
+        "where": "비에이역 뒤 · 점심 11:00–14:30 · 화요일 및 임시 휴무",
+        "menu": "비에이 카레우동",
+        "cooked": "현지 밀로 만든 카레우동이 대표 메뉴입니다. 매운맛이 부담스러우면 카레를 따로 받을 수 있는지 주문 전에 확인하세요.",
+        "price": 7000,
+        "basis": "한 명당 1,400엔씩 잡은 5인 예산. 임시 휴무나 단체 대관 여부 확인",
+        "url": "https://www.biei-hokkaido.jp/ja/facility/koeru",
+        "extra": "",
+        "mixed": false,
+        "addr": "北海道上川郡美瑛町大町1丁目1-7",
+        "queue": "전화 문의",
+        "wait": "11시 5인석을 문의하고 정오에 출발한다고 말씀하세요. 수제 요리라 조리에 시간이 걸릴 수 있어요.",
+        "book": "tel:+81166925531",
+        "q": "駅の見えるレストラン KOERU 美瑛"
+      }
+    ]
+  },
+  {
+    "area": "아사히야마 동물원에서 나오는 길",
+    "time": "16:05–17:00",
+    "tip": "덴킨은 화요일에 쉽니다. 저녁 후 복귀 전에는 도로와 시야를 다시 확인하세요.",
+    "options": [
+      {
+        "name": "라멘야 덴킨 라멘무라점",
+        "jp": "らーめんや天金 あさひかわラーメン村店",
+        "where": "아사히카와 라멘무라 · 11:00–20:30 · 화요일 휴무",
+        "menu": "간장라멘 · 어린이 라멘 · 교자",
+        "cooked": "간장·소금·된장 맛 중에서 고를 수 있습니다. 아이 몫은 어린이 라멘, 양이 적은 분은 반 그릇 메뉴를 주문해 보세요.",
+        "price": 5750,
+        "basis": "간장라멘 1,100엔 × 4 + 어린이 라멘 750엔 + 교자 6개 600엔",
+        "url": "https://www.tenkin-asahikawa.jp/menu.html",
+        "extra": "https://www.tenkin-asahikawa.jp/",
+        "mixed": false,
+        "addr": "北海道旭川市永山11条4丁目119-48 あさひかわラーメン村",
+        "queue": "이른 저녁",
+        "wait": "16시에 영업하는지 입구에서 확인하세요. 5인석이 없으면 인근 함박 식당으로 이동하세요.",
+        "q": "らーめんや天金 あさひかわラーメン村店"
+      },
+      {
+        "name": "빗쿠리 돈키 나가야마점",
+        "jp": "びっくりドンキー 永山店 旭川市永山12条4丁目",
+        "where": "나가야마 12조 4초메 · 08:00–다음 날 03:00",
+        "menu": "함박스테이크 · 밥 · 샐러드",
+        "cooked": "면보다 밥이 편한 가족에게 맞는 곳입니다. 어린이용 함박 메뉴가 있고 16시에도 식사할 수 있어요.",
+        "price": 6500,
+        "basis": "어른 함박 한 접시씩 4인과 어린이 메뉴 1인 예산",
+        "url": "https://www.bikkuri-donkey.com/shop/shop_1661/",
+        "extra": "https://www.bikkuri-donkey.com/menu/",
+        "mixed": false,
+        "addr": "北海道旭川市永山12条4丁目119-46",
+        "queue": "이른 저녁",
+        "wait": "대기 명단과 5인석을 확인하세요. 눈이 많이 오면 식사를 짧게 하고 쇼핑을 쉬세요.",
+        "q": "びっくりドンキー 永山店 旭川市永山12条4丁目"
+      }
+    ]
+  },
+  {
+    "area": "삿포로 맥주 박물관·아리오",
+    "time": "11:45–12:45",
+    "tip": "맥주 박물관과 아리오 사이에서 선택하세요. 양고기를 좋아하시면 라일락, 아이와 빵이나 함박을 드시려면 비스트로가 편합니다.",
+    "options": [
+      {
+        "name": "삿포로 비어가든 라일락",
+        "jp": "サッポロビール園 ライラック",
+        "where": "맥주 박물관 단지 · 점심 11:30–15:00",
+        "menu": "양념 양고기 3종·6종 런치",
+        "cooked": "양고기 런치에 밥과 음료가 포함됩니다. 양고기가 부담스러우면 돼지고기덮밥이나 닭고기 수프카레도 가능합니다.",
+        "price": 8800,
+        "basis": "6종 런치 2,200엔 × 2 + 3종 런치 1,700엔 × 2 + 돼지고기덮밥 1,000엔",
+        "url": "https://sapporobiergarten-lilac.com/lunch-set",
+        "extra": "",
+        "mixed": false,
+        "addr": "北海道札幌市東区北7条東9丁目2-10 サッポロビール園",
+        "queue": "예약 권장",
+        "wait": "11시 45분 자리를 추천해요. 오타루 저녁에 양고기를 드셨다면 돼지고기덮밥과 수프카레도 있습니다.",
+        "book": "https://sapporobiergarten-lilac.com/reserve",
+        "q": "サッポロビール園 ライラック"
+      },
+      {
+        "name": "비스트로 309 아리오 삿포로점",
+        "jp": "ビストロ309 アリオ札幌店",
+        "where": "아리오 1층 · 11:00–21:00",
+        "menu": "그릴 치킨 · 함박스테이크",
+        "cooked": "치킨과 함박이 함께 나오는 어린이 비행기 접시 메뉴가 있습니다. 오타루 저녁에 양고기를 드셨다면 이날은 양식으로 바꿔 보세요.",
+        "price": 8000,
+        "basis": "어른 메인 4개와 어린이 비행기 접시 1개를 주문하는 예산",
+        "url": "https://sapporo.ario.jp/shop/1100000074/",
+        "extra": "https://sapporo.ario.jp/mamakids/foodshop/",
+        "mixed": false,
+        "addr": "北海道札幌市東区北7条東9丁目2-20 アリオ札幌 1F",
+        "queue": "입장 전 확인",
+        "wait": "자리가 없으면 아리오 푸드코트도 살펴보세요. 박물관까지 걷는 시간을 남겨 두세요.",
+        "q": "ビストロ309 アリオ札幌店"
+      }
+    ]
+  },
+  {
+    "area": "모이와산에서 돌아온 뒤",
+    "time": "19:00–20:15",
+    "tip": "세 곳 모두 호텔과 같은 코코노 건물에 있어요. 회와 익힌 요리를 함께 드시려면 1층 기타마루를 추천합니다. 회전초밥은 먼저 대기 시간을 확인하세요.",
+    "options": [
+      {
+        "name": "기타마루 코코노 스스키노점",
+        "jp": "北〇 ココノススキノ店",
+        "where": "코코노 1층 · 음식 주문 22시까지 · 어린이 동반 가능",
+        "menu": "오늘의 모둠회 5종 · 임연수어구이",
+        "cooked": "임연수어구이(ほっけの開き), 닭튀김 잔기(大ザンギ), 달걀말이와 구운 주먹밥으로 든든하게 식사할 수 있어요.",
+        "price": 12122,
+        "basis": "모둠회 2접시 3,696엔 + 생선구이 1,628엔 + 잔기 5개 1,980엔 + 달걀말이 528엔 + 주먹밥 6개 1,815엔 + 17시 이후 기본찬 495엔 × 5로 가정. 아동 부과 여부는 현장 확인",
+        "url": "https://kitamaru-coconosusukino.owst.jp/foods",
+        "extra": "https://kitamaru-coconosusukino.owst.jp/",
+        "mixed": true,
+        "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 1F",
+        "queue": "예약 권장",
+        "wait": "19시에 5명이 함께 앉을 테이블을 요청하세요. 모둠회와 구운 생선을 함께 주문하기 좋습니다.",
+        "book": "https://kitamaru-coconosusukino.owst.jp/",
+        "q": "北〇 ココノススキノ店"
+      },
+      {
+        "name": "네무로 하나마루 코코노점",
+        "jp": "回転寿司 根室花まる ココノススキノ店",
+        "where": "코코노 지하 1층 · 주문 마감 20:30 · 현장 발권",
+        "menu": "회전초밥 · 제철 생선",
+        "cooked": "달걀찜(茶碗蒸し)을 곁들이고 달걀초밥·유부초밥은 당일 지점 메뉴에서 확인하세요. 익힌 한 끼가 꼭 필요하면 1층 기타마루가 더 확실합니다.",
+        "price": 14500,
+        "basis": "성인 각 6접시와 아이 3접시를 평균 500엔으로 잡고 곁들임에 1,000엔. 접시 종류와 수에 따라 달라져요.",
+        "url": "https://www.sushi-hanamaru.com/store/details/cocono.html",
+        "extra": "",
+        "mixed": true,
+        "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO B1F",
+        "queue": "현장 발권",
+        "wait": "도착하면 대기표부터 확인하세요. 대기 시간이 길면 같은 건물 3층 수프카레로 이동하세요.",
+        "q": "回転寿司 根室花まる ココノススキノ店"
+      },
+      {
+        "name": "로지우라 카레 사무라이",
+        "jp": "Rojiura Curry SAMURAI. COCONO SUSUKINO",
+        "where": "코코노 3층 푸드홀 · 11:00–23:00",
+        "menu": "닭다리와 채소 수프카레",
+        "cooked": "첫날 수프카레를 못 드셨다면 이곳이 좋아요. 닭고기와 채소가 든 카레를 고르고 아이 몫은 맵지 않게 요청하세요.",
+        "price": 8500,
+        "basis": "닭고기·채소 수프카레 위주로 1인 1,700엔을 잡은 예산",
+        "url": "https://cocono-susukino.jp/shop/detail/003309?tenant_cd=003309",
+        "extra": "https://samurai-curry.com/pdf/cocono_menu.pdf",
+        "mixed": false,
+        "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 3F",
+        "queue": "푸드홀",
+        "wait": "같은 층에 우동도 있어요. 아이와 어른이 함께 앉을 자리를 먼저 확인하세요.",
+        "q": "Rojiura Curry SAMURAI. COCONO SUSUKINO"
+      }
+    ]
+  },
+  {
+    "area": "니조시장·귀국 전 점심",
+    "time": "10:00–10:50",
+    "tip": "11시 5분 시내 출발 목표입니다. 다루마켄은 11시 개점이라 제외했습니다. 악천후에는 공항에서 드세요.",
+    "options": [
+      {
+        "name": "니조시장 오이소 본점",
+        "jp": "札幌二条市場 大磯 本店",
+        "where": "니조시장 · 금요일 점심 주문 15시까지",
+        "menu": "오이소 해산물덮밥 · 홍연어구이 정식",
+        "cooked": "홍연어구이(紅鮭焼) 880엔에 380엔을 더하면 밥·된장국·반찬·절임이 나와요. 은대구 된장구이도 가능합니다. 회를 빼 달라고 함께 말씀하세요.",
+        "price": 10020,
+        "basis": "오이소 덮밥 2,500엔 × 3 + 홍연어구이 정식 1,260엔 × 2. 성게 등 추가 재료는 제외",
+        "url": "https://ohiso.jp/menu/",
+        "extra": "https://ohiso.jp/shop/",
+        "mixed": true,
+        "addr": "北海道札幌市中央区南3条東2丁目 二条市場内",
+        "queue": "예약 불가",
+        "wait": "10시쯤 도착하세요. 대기가 길면 공항에서 식사하세요.",
+        "q": "札幌二条市場 大磯 本店"
+      },
+      {
+        "name": "다루마켄",
+        "jp": "だるま軒 札幌 二条市場",
+        "where": "11:00~17:00 · 목요일 휴무 · 소진 시 마감",
+        "menu": "삿포로식 간장라멘",
+        "cooked": "시장 안에서 따뜻한 국물과 면으로 식사를 마치는 선택지입니다. 좌석이 부족하거나 재료가 소진됐다면 바로 다른 식당으로 이동하세요.",
+        "price": 5000,
+        "basis": "라멘 5그릇에 각 1,000엔을 잡은 예산",
+        "url": "https://sapporo-ramen.com/shop_info/195/",
+        "extra": "",
+        "mixed": false,
+        "addr": "北海道札幌市中央区南3条東1丁目 新二条市場内",
+        "queue": "영업 확인",
+        "wait": "11시에 열어 귀국일에는 시간이 부족합니다.",
+        "q": "だるま軒 札幌 二条市場"
+      },
+      {
+        "name": "빗쿠리 돈키 다누키코지점",
+        "jp": "びっくりドンキー 狸小路店 札幌",
+        "where": "다누키코지 3초메 2층 · 점심 10:00–17:00",
+        "menu": "함박스테이크 정식 · 어린이 함박",
+        "cooked": "고기와 밥을 원하는 가족에게 좋아요. 시계탑은 일찍 둘러보고 10시쯤 식당에 도착하세요.",
+        "price": 6500,
+        "basis": "어른 함박 한 접시씩 4인과 어린이 메뉴 1인 예산",
+        "url": "https://www.bikkuri-donkey.com/shop/shop_312/",
+        "extra": "https://www.bikkuri-donkey.com/menu/",
+        "mixed": false,
+        "addr": "北海道札幌市中央区南3条西3丁目11 N・Messeビル 2F",
+        "queue": "이른 점심",
+        "wait": "시장과 떨어져 있어요. 10시 45분에 계산하고 주차장으로 돌아가세요.",
+        "q": "びっくりドンキー 狸小路店 札幌"
+      }
+    ]
+  }
+];
     const foodKey = 'hokkaido_2027_dining_v1';
     const getFood = id => document.getElementById(id);
     const foodKind = i => i%2 ? '저녁' : '점심';
     const foodDay = i => 1+Math.floor(i/2);
-    const foodDate = i => '2/'+(21+foodDay(i))+' '+['월','화','수','목','금'][foodDay(i)-1];
+    const foodDate = i => when(foodDay(i));
     const foodTime = i => i===3 && nightSelected[1]!==2 ? (foodChosen[3]===1?'19:00–20:00':'18:45–19:40') : meals[i].time;
     const foodPresets = {
       default: meals.map(()=>0),
@@ -2172,19 +2224,20 @@
       getFood('foodRate').textContent='100엔 = '+currentRate+'원 ↗';
       getFood('foodSub').textContent='점심 '+formatJpy(lunch)+'　·　저녁 '+formatJpy(total-lunch);
       document.querySelectorAll('[data-set-meals]').forEach(b=>{
-        b.setAttribute('aria-pressed',String(foodPresets[b.dataset.setMeals].every((v,i)=>v===foodChosen[i])));
+        b.setAttribute('aria-pressed',String(presetFor(b.dataset.setMeals).every((v,i)=>v===foodChosen[i])));
       });
       const rows=getFood('foodRows');
       if(!rows.children.length) {
         rows.innerHTML=meals.map((slot,i)=>`<button type="button" class="food-row" data-slot="${i}" aria-controls="foodOptions"></button>`).join('');
       }
       meals.forEach((slot,i)=>{
-        const row=rows.children[i],opt=chosenPlace(i);
+        const row=rows.querySelector('[data-slot="'+i+'"]'),opt=chosenPlace(i);
         row.setAttribute('aria-pressed',String(foodActive===i));
         row.innerHTML=`<span>${foodDate(i)}<small>${shortTime(i)} ${foodKind(i)}</small></span>
           <strong>${opt.name}<small>${opt.menu}</small></strong>
           <span>${formatJpy(opt.price)}<small>${mealWon(opt.price)}</small></span>`;
       });
+      for(const i of mealOrder())rows.append(rows.querySelector('[data-slot="'+i+'"]'));
     }
     function foodDetails() {
       const i=foodActive, slot=meals[i];
@@ -2194,8 +2247,8 @@
         const picked=foodChosen[i]===index;
         const extraText=o.extra.includes('access.html')||o.extra.includes('ohiso.jp')||o.extra.endsWith('owst.jp/')||o.extra.endsWith('asahikawa.jp/')?'영업 안내':'메뉴 보기';
         return `<article class="food-place ${picked?'picked':''}">
-          <button type="button" data-place="${index}" class="meal-pick" aria-pressed="${picked}" aria-label="${o.name} 5인 ${formatJpy(o.price)} 선택">
-            <span>${o.name}</span><b>${formatJpy(o.price)}<small>약 ${mealWon(o.price)}</small></b><em>${picked?'✓ 선택됨':'선택'}</em>
+          <button type="button" data-place="${index}" ${reason(i,index)?"disabled":""} class="meal-pick" aria-pressed="${picked}" aria-label="${o.name} 5인 ${formatJpy(o.price)} 선택">
+            <span>${o.name}</span><b>${formatJpy(o.price)}<small>약 ${mealWon(o.price)}</small></b><em>${reason(i,index)||(picked?'✓ 선택됨':'선택')}</em>
           </button>
           <div class="food-meta">${o.where}</div>
           <div class="loc-addr" lang="ja">${o.addr}</div>
@@ -2210,10 +2263,11 @@
             ${o.extra?outside(o.extra,extraText+' ↗',o.name+' '+extraText):''}
           </div></article>`;
       }).join('');
-      getFood('mealNext').textContent=i===8?'첫날 점심 →':'다음 '+foodKind(i+1)+' →';
+      getFood('mealNext').textContent=i===8?'첫날 점심 →':'다음 '+foodKind(nextMeal(i))+' →';
       getFood('mealBack').href='#food-event-'+i;
     }
     function foodSync(){
+      normalizeFood();
       if(nightDay===2)nightRender();
       currentMealsJpy=mealSum()+foodExtra;
       updateSimulator();
@@ -2232,7 +2286,7 @@
       }
     }
     function setupFood(){
-      getFood('foodWhich').innerHTML=meals.map((slot,i)=>`<option value="${i}">${foodDate(i)} · ${foodKind(i)}</option>`).join('');
+      getFood('foodWhich').innerHTML=mealOrder().map(i=>`<option value="${i}">${foodDate(i)} · ${foodKind(i)}</option>`).join('');
       getFood('foodWhich').addEventListener('change',e=>showMeal(Number(e.target.value),false));
       document.addEventListener('click',e=>{
         const el=e.target.closest('[data-pick-meal],[data-slot],[data-place],[data-set-meals],#mealNext,#mealBack');
@@ -2249,10 +2303,10 @@
           foodSync();
           getFood('foodCards').querySelector('[aria-pressed=true]').focus({preventScroll:true});
         }else if(el.dataset.setMeals){
-          foodChosen=[...foodPresets[el.dataset.setMeals]];
+          foodChosen=presetFor(el.dataset.setMeals);
           if(el.dataset.setMeals==="lesswait"){nightSelected[1]=2;nightRender()}
           foodSync();
-        }else if(el.id==='mealNext') showMeal((foodActive+1)%meals.length,true);
+        }else if(el.id==='mealNext') showMeal(nextMeal(foodActive),true);
         else if(el.id==='mealBack'){
           if(currentDayFilter!=='all' && currentDayFilter!==String(foodDay(foodActive))){
             document.querySelector('.day-tab-btn[data-day="'+foodDay(foodActive)+'"]').click();
@@ -2265,452 +2319,446 @@
     }
 
     const places = {
- "icn": {
-  "name": "인천공항 T2",
-  "jp": "인천국제공항 제2여객터미널",
-  "addr": "인천광역시 영종구 제2터미널대로 446",
-  "q": "인천국제공항 제2여객터미널"
- },
- "cts": {
-  "name": "신치토세 국제선",
-  "jp": "新千歳空港 国際線ターミナル",
-  "addr": "北海道千歳市美々987-22 新千歳空港 国際線 到着2F・出発3F",
-  "q": "新千歳空港 国際線ターミナルビル"
- },
- "counter": {
-  "name": "타임즈 공항 접수대",
-  "jp": "タイムズカーレンタル 新千歳空港カウンター",
-  "addr": "北海道千歳市美々987-22 新千歳空港 国内線 1F 到着口1〜3側",
-  "q": "タイムズカー 空港カウンター 新千歳空港 国内線"
- },
- "rental": {
-  "name": "타임즈 신치토세공항점",
-  "jp": "タイムズカー新千歳空港店",
-  "addr": "北海道千歳市柏台南2丁目1-4"
- },
- "gas": {
-  "name": "에네오스 에어카고 SS",
-  "jp": "ENEOS エアカーゴSS",
-  "addr": "北海道千歳市美々 新千歳空港内",
-  "q": "ENEOS エアカーゴSS 千歳空港モーターサービス 北海道千歳市美々"
- },
- "souvenirs": {
-  "name": "로이스 초콜릿 월드",
-  "jp": "ロイズ チョコレートワールド",
-  "addr": "北海道千歳市美々987-22 新千歳空港 連絡施設 3F",
-  "q": "ロイズ チョコレートワールド 新千歳空港"
- },
- "dora": {
-  "name": "도라에몽 스카이 파크",
-  "jp": "ドラえもん わくわくスカイパーク",
-  "addr": "北海道千歳市美々987-22 新千歳空港 連絡施設 3F",
-  "q": "ドラえもん わくわくスカイパーク 新千歳空港"
- },
- "park": {
-  "name": "시로이코이비토 파크",
-  "jp": "白い恋人パーク",
-  "addr": "北海道札幌市西区宮の沢2条2丁目11-36"
- },
- "garage": {
-  "name": "코코노 주차장",
-  "jp": "COCONO SUSUKINO 駐車場",
-  "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 1F",
-  "q": "COCONO SUSUKINO 駐車場 札幌市"
- },
- "hotel": {
-  "name": "삿포로 스트림 호텔",
-  "jp": "札幌ストリームホテル",
-  "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 7F フロント",
-  "q": "札幌ストリームホテル 札幌市中央区南4条西4丁目1-1"
- },
- "odori": {
-  "name": "오도리 공원 3초메",
-  "jp": "大通公園 西3丁目",
-  "addr": "北海道札幌市中央区大通西3丁目",
-  "q": "大通公園 西3丁目 札幌市"
- },
- "tv": {
-  "name": "삿포로 TV 타워",
-  "jp": "さっぽろテレビ塔",
-  "addr": "北海道札幌市中央区大通西1丁目"
- },
- "red": {
-  "name": "홋카이도청 구 본청사",
-  "jp": "北海道庁旧本庁舎",
-  "addr": "北海道札幌市中央区北3条西6丁目",
-  "q": "北海道庁旧本庁舎 赤れんが庁舎 札幌"
- },
- "tengu": {
-  "name": "텐구산 로프웨이 하부역",
-  "jp": "小樽天狗山ロープウエイ 山麓駅",
-  "addr": "北海道小樽市最上2丁目16-15"
- },
- "tengutop": {
-  "name": "텐구산 정상 전망대",
-  "jp": "小樽天狗山 山頂展望台",
-  "addr": "北海道小樽市天狗山 山頂駅 エリア",
-  "q": "小樽天狗山 山頂駅 展望台"
- },
- "op": {
-  "name": "타임즈 오타루 사카이마치 제6",
-  "jp": "タイムズ小樽堺町第6",
-  "addr": "北海道小樽市堺町13-4",
-  "q": "43.195345,141.004393"
- },
- "box": {
-  "name": "오타루 오르골당 본관",
-  "jp": "小樽オルゴール堂 本館",
-  "addr": "北海道小樽市住吉町4-1"
- },
- "glass": {
-  "name": "기타이치가라스 3호관",
-  "jp": "北一硝子 三号館",
-  "addr": "北海道小樽市堺町7-26"
- },
- "canal": {
-  "name": "오타루 운하 아사쿠사바시",
-  "jp": "小樽運河 浅草橋街園",
-  "addr": "北海道小樽市港町5 浅草橋街園",
-  "q": "小樽運河 浅草橋街園 北海道小樽市"
- },
- "sa": {
-  "name": "이와미자와 SA 하행",
-  "jp": "岩見沢サービスエリア 下り",
-  "addr": "北海道岩見沢市東山町72-8",
-  "q": "岩見沢SA 下り 道央自動車道 旭川方面"
- },
- "seven": {
-  "name": "세븐스타 나무",
-  "jp": "セブンスターの木",
-  "addr": "北海道上川郡美瑛町北瑛",
-  "q": "セブンスターの木 美瑛 北海道"
- },
- "mild": {
-  "name": "마일드세븐 언덕",
-  "jp": "マイルドセブンの丘",
-  "addr": "北海道上川郡美瑛町字美田",
-  "q": "マイルドセブンの丘 美瑛町 美田"
- },
- "tree": {
-  "name": "크리스마스트리 나무",
-  "jp": "クリスマスツリーの木",
-  "addr": "北海道上川郡美瑛町美馬牛",
-  "q": "クリスマスツリーの木 美瑛町 美馬牛"
- },
- "tak": {
-  "name": "탁신관",
-  "jp": "拓真館",
-  "addr": "北海道上川郡美瑛町字拓進",
-  "q": "拓真館 美瑛町"
- },
- "shiroP": {
-  "name": "시로가네 관광센터 주차장",
-  "jp": "白金観光センター",
-  "addr": "北海道上川郡美瑛町白金",
-  "q": "白金観光センター 美瑛町"
- },
- "falls": {
-  "name": "흰수염 폭포 전망 다리",
-  "jp": "白ひげの滝 ブルーリバー橋",
-  "addr": "北海道上川郡美瑛町白金温泉 ブルーリバー橋",
-  "q": "白ひげの滝 美瑛町 北海道"
- },
- "zoo": {
-  "name": "아사히야마 동물원 정문 주차장",
-  "jp": "旭山動物園 正門駐車場",
-  "addr": "北海道旭川市東旭川町倉沼",
-  "q": "旭山動物園 正門無料駐車場 旭川市"
- },
- "gate": {
-  "name": "아사히야마 동물원 정문",
-  "jp": "旭川市旭山動物園 正門",
-  "addr": "北海道旭川市東旭川町倉沼",
-  "q": "旭山動物園 正門 旭川市"
- },
- "moere": {
-  "name": "모에레누마 공원 P2",
-  "jp": "モエレ沼公園 中央駐車場 P2",
-  "addr": "北海道札幌市東区モエレ沼公園1-1 東口 → P2",
-  "q": "モエレ沼公園 中央駐車場 P2 札幌市"
- },
- "pyramid": {
-  "name": "유리 피라미드",
-  "jp": "ガラスのピラミッド HIDAMARI",
-  "addr": "北海道札幌市東区モエレ沼公園1-1",
-  "q": "モエレ沼公園 ガラスのピラミッド"
- },
- "beerP": {
-  "name": "삿포로 비어가든 주차장",
-  "jp": "サッポロビール園 駐車場",
-  "addr": "北海道札幌市東区北7条東9丁目2-10",
-  "q": "サッポロビール園 駐車場 札幌市東区"
- },
- "beer": {
-  "name": "삿포로 맥주 박물관",
-  "jp": "サッポロビール博物館",
-  "addr": "北海道札幌市東区北7条東9丁目1-1"
- },
- "sheep": {
-  "name": "히츠지가오카 전망대",
-  "jp": "さっぽろ羊ヶ丘展望台",
-  "addr": "北海道札幌市豊平区羊ケ丘1"
- },
- "moiwa": {
-  "name": "모이와산 로프웨이 하부역",
-  "jp": "札幌もいわ山ロープウェイ 山麓駅",
-  "addr": "北海道札幌市中央区伏見5丁目3-7"
- },
- "mid": {
-  "name": "모이와산 환승역",
-  "jp": "もいわ中腹駅",
-  "addr": "北海道札幌市南区 藻岩山 中腹駅",
-  "q": "もいわ中腹駅 札幌市"
- },
- "summit": {
-  "name": "모이와산 정상 전망대",
-  "jp": "藻岩山 山頂展望台",
-  "addr": "北海道札幌市南区 藻岩山 山頂駅",
-  "q": "藻岩山 山頂展望台 札幌市"
- },
- "np": {
-  "name": "파크넷 니조시장",
-  "jp": "パークネット札幌南3東2二条市場",
-  "addr": "北海道札幌市中央区南3条東2丁目7",
-  "q": "43.058555,141.359391"
- },
- "nijo": {
-  "name": "니조시장",
-  "jp": "二条市場",
-  "addr": "北海道札幌市中央区南3条東1〜2丁目",
-  "q": "二条市場 札幌市中央区"
- },
- "clock": {
-  "name": "삿포로 시계탑",
-  "jp": "札幌市時計台",
-  "addr": "北海道札幌市中央区北1条西2丁目"
- },
- "nikka": {
-  "name": "스스키노 닛카 전광판",
-  "jp": "すすきの交差点 ニッカ看板",
-  "addr": "北海道札幌市中央区南4条西3丁目 すすきのビル",
-  "q": "すすきの ニッカ看板 札幌"
- },
- "daiso": {
-  "name": "다이소 코코노 스스키노",
-  "jp": "DAISO COCONO SUSUKINO店",
-  "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 2F",
-  "q": "DAISO COCONO SUSUKINO店 札幌"
- },
- "three": {
-  "name": "쓰리피",
-  "jp": "THREEPPY COCONO SUSUKINO店",
-  "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 2F",
-  "q": "THREEPPY COCONO SUSUKINO店 札幌"
- },
- "tanuki": {
-  "name": "다누키노호시",
-  "jp": "TANUKIの星 COCONO SUSUKINO",
-  "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO B1F",
-  "q": "TANUKIの星 COCONO SUSUKINO 札幌"
- },
- "daiichi": {
-  "name": "다이이치 마트",
-  "jp": "ダイイチ すすきの店",
-  "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO B2F",
-  "q": "ダイイチ すすきの店 札幌"
- },
- "potr": {
-  "name": "POTR 삿포로",
-  "jp": "POTR SAPPORO 札幌PARCO",
-  "addr": "北海道札幌市中央区南1条西3丁目3 札幌PARCO 1F",
-  "q": "札幌パルコ"
- },
- "seria": {
-  "name": "세리아 삿포로 팩토리",
-  "jp": "セリア サッポロファクトリー店",
-  "addr": "北海道札幌市中央区北2条東4丁目 サッポロファクトリー 1条館 2F",
-  "q": "セリア サッポロファクトリー店"
- },
- "toy": {
-  "name": "장난감 요시다 오조라",
-  "jp": "おもちゃのヨシダ 大空 サッポロファクトリー",
-  "addr": "北海道札幌市中央区北2条東4丁目 サッポロファクトリー 2条館 1F",
-  "q": "おもちゃのヨシダ 大空 サッポロファクトリー"
- },
- "outlet": {
-  "name": "몽벨 팩토리 아울렛",
-  "jp": "モンベル ファクトリーアウトレット サッポロファクトリー",
-  "addr": "北海道札幌市中央区北2条東4丁目 サッポロファクトリー 2条館 3F",
-  "q": "モンベル サッポロファクトリー店"
- },
- "mont": {
-  "name": "몽벨 일반점",
-  "jp": "モンベル サッポロファクトリー店",
-  "addr": "北海道札幌市中央区北2条東4丁目 サッポロファクトリー 2条館 3F",
-  "q": "モンベル サッポロファクトリー店 札幌"
- },
- "bic": {
-  "name": "빅카메라 삿포로",
-  "jp": "ビックカメラ 札幌店 さっぽろ東急百貨店",
-  "addr": "北海道札幌市中央区北4条西2丁目1 さっぽろ東急百貨店 5–6F",
-  "q": "ビックカメラ 札幌店"
- },
- "gu": {
-  "name": "GU",
-  "jp": "ジーユー さっぽろ東急百貨店",
-  "addr": "北海道札幌市中央区北4条西2丁目1 さっぽろ東急百貨店 7F",
-  "q": "ジーユー さっぽろ東急百貨店"
- },
- "uniqlo": {
-  "name": "유니클로",
-  "jp": "ユニクロ さっぽろ東急百貨店",
-  "addr": "北海道札幌市中央区北4条西2丁目1 さっぽろ東急百貨店 7F",
-  "q": "ユニクロ さっぽろ東急百貨店 札幌"
- },
- "poke": {
-  "name": "포켓몬센터 삿포로",
-  "jp": "ポケモンセンターサッポロ 大丸札幌店",
-  "addr": "北海道札幌市中央区北5条西4丁目7 大丸札幌店 8F",
-  "q": "ポケモンセンターサッポロ 大丸札幌店 札幌"
- },
- "yodo": {
-  "name": "요도바시 카메라 삿포로",
-  "jp": "ヨドバシカメラ マルチメディア札幌",
-  "addr": "北海道札幌市北区北6条西5丁目1-22",
-  "q": "ヨドバシカメラ マルチメディア札幌"
- },
- "second": {
-  "name": "세컨드 스트리트 3초메",
-  "jp": "セカンドストリート 狸小路3丁目店",
-  "addr": "北海道札幌市中央区南3条西3丁目12-2 アルファ狸小路ビル 1–3F",
-  "q": "セカンドストリート 狸小路3丁目店 札幌"
- },
- "bigdai": {
-  "name": "다이소 다누키코지 2초메",
-  "jp": "ダイソー 狸小路2丁目店",
-  "addr": "北海道札幌市中央区南2条西2丁目1 金市舘ビル 6F",
-  "q": "ダイソー 狸小路2丁目店 札幌"
- },
- "suru": {
-  "name": "스루가야 삿포로 노르베사",
-  "jp": "駿河屋 札幌ノルベサ店",
-  "addr": "北海道札幌市中央区南3条西5丁目1-1 ノルベサ 1・3F",
-  "q": "駿河屋 札幌ノルベサ店"
- },
- "don": {
-  "name": "메가 돈키호테 삿포로 다누키코지 본점",
-  "jp": "MEGAドン・キホーテ 札幌狸小路本店",
-  "addr": "北海道札幌市中央区南3条西4丁目12-1 アルシュビル",
-  "q": "MEGAドン・キホーテ 札幌狸小路本店"
- }
+  "icn": {
+    "name": "인천공항 T2",
+    "jp": "인천국제공항 제2여객터미널",
+    "addr": "인천광역시 영종구 제2터미널대로 446",
+    "q": "인천국제공항 제2여객터미널"
+  },
+  "cts": {
+    "name": "신치토세 국제선",
+    "jp": "新千歳空港 国際線ターミナル",
+    "addr": "北海道千歳市美々987-22 新千歳空港 国際線 到着2F・出発3F",
+    "q": "新千歳空港 国際線ターミナルビル"
+  },
+  "counter": {
+    "name": "타임즈 공항 접수대",
+    "jp": "タイムズカーレンタル 新千歳空港カウンター",
+    "addr": "北海道千歳市美々987-22 新千歳空港 国内線 1F 到着口1〜3側",
+    "q": "タイムズカー 空港カウンター 新千歳空港 国内線"
+  },
+  "rental": {
+    "name": "타임즈 신치토세공항점",
+    "jp": "タイムズカー新千歳空港店",
+    "addr": "北海道千歳市柏台南2丁目1-4"
+  },
+  "gas": {
+    "name": "에네오스 에어카고 SS",
+    "jp": "ENEOS エアカーゴSS",
+    "addr": "北海道千歳市美々 新千歳空港内",
+    "q": "ENEOS エアカーゴSS 千歳空港モーターサービス 北海道千歳市美々"
+  },
+  "souvenirs": {
+    "name": "로이스 초콜릿 월드",
+    "jp": "ロイズ チョコレートワールド",
+    "addr": "北海道千歳市美々987-22 新千歳空港 連絡施設 3F",
+    "q": "ロイズ チョコレートワールド 新千歳空港"
+  },
+  "park": {
+    "name": "시로이코이비토 파크",
+    "jp": "白い恋人パーク",
+    "addr": "北海道札幌市西区宮の沢2条2丁目11-36"
+  },
+  "garage": {
+    "name": "코코노 주차장",
+    "jp": "COCONO SUSUKINO 駐車場",
+    "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 1F",
+    "q": "COCONO SUSUKINO 駐車場 札幌市"
+  },
+  "hotel": {
+    "name": "삿포로 스트림 호텔",
+    "jp": "札幌ストリームホテル",
+    "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 7F フロント",
+    "q": "札幌ストリームホテル 札幌市中央区南4条西4丁目1-1"
+  },
+  "odori": {
+    "name": "오도리 공원 3초메",
+    "jp": "大通公園 西3丁目",
+    "addr": "北海道札幌市中央区大通西3丁目",
+    "q": "大通公園 西3丁目 札幌市"
+  },
+  "tv": {
+    "name": "삿포로 TV 타워",
+    "jp": "さっぽろテレビ塔",
+    "addr": "北海道札幌市中央区大通西1丁目"
+  },
+  "red": {
+    "name": "홋카이도청 구 본청사",
+    "jp": "北海道庁旧本庁舎",
+    "addr": "北海道札幌市中央区北3条西6丁目",
+    "q": "北海道庁旧本庁舎 赤れんが庁舎 札幌"
+  },
+  "tengu": {
+    "name": "텐구산 로프웨이 하부역",
+    "jp": "小樽天狗山ロープウエイ 山麓駅",
+    "addr": "北海道小樽市最上2丁目16-15"
+  },
+  "tengutop": {
+    "name": "텐구산 정상 전망대",
+    "jp": "小樽天狗山 山頂展望台",
+    "addr": "北海道小樽市天狗山 山頂駅 エリア",
+    "q": "小樽天狗山 山頂駅 展望台"
+  },
+  "op": {
+    "name": "타임즈 오타루 사카이마치 제6",
+    "jp": "タイムズ小樽堺町第6",
+    "addr": "北海道小樽市堺町13-4",
+    "q": "43.195345,141.004393"
+  },
+  "box": {
+    "name": "오타루 오르골당 본관",
+    "jp": "小樽オルゴール堂 本館",
+    "addr": "北海道小樽市住吉町4-1"
+  },
+  "glass": {
+    "name": "기타이치가라스 3호관",
+    "jp": "北一硝子 三号館",
+    "addr": "北海道小樽市堺町7-26"
+  },
+  "canal": {
+    "name": "오타루 운하 아사쿠사바시",
+    "jp": "小樽運河 浅草橋街園",
+    "addr": "北海道小樽市港町5 浅草橋街園",
+    "q": "小樽運河 浅草橋街園 北海道小樽市"
+  },
+  "sa": {
+    "name": "이와미자와 SA 하행",
+    "jp": "岩見沢サービスエリア 下り",
+    "addr": "北海道岩見沢市東山町72-8",
+    "q": "岩見沢SA 下り 道央自動車道 旭川方面"
+  },
+  "seven": {
+    "name": "세븐스타 나무",
+    "jp": "セブンスターの木",
+    "addr": "北海道上川郡美瑛町北瑛",
+    "q": "セブンスターの木 美瑛 北海道"
+  },
+  "mild": {
+    "name": "마일드세븐 언덕",
+    "jp": "マイルドセブンの丘",
+    "addr": "北海道上川郡美瑛町字美田",
+    "q": "マイルドセブンの丘 美瑛町 美田"
+  },
+  "tree": {
+    "name": "크리스마스트리 나무",
+    "jp": "クリスマスツリーの木",
+    "addr": "北海道上川郡美瑛町美馬牛",
+    "q": "クリスマスツリーの木 美瑛町 美馬牛"
+  },
+  "tak": {
+    "name": "탁신관",
+    "jp": "拓真館",
+    "addr": "北海道上川郡美瑛町字拓進",
+    "q": "拓真館 美瑛町"
+  },
+  "shiroP": {
+    "name": "시로가네 관광센터 주차장",
+    "jp": "白金観光センター",
+    "addr": "北海道上川郡美瑛町白金",
+    "q": "白金観光センター 美瑛町"
+  },
+  "falls": {
+    "name": "흰수염 폭포 전망 다리",
+    "jp": "白ひげの滝 ブルーリバー橋",
+    "addr": "北海道上川郡美瑛町白金温泉 ブルーリバー橋",
+    "q": "白ひげの滝 美瑛町 北海道"
+  },
+  "zoo": {
+    "name": "아사히야마 동물원 정문 주차장",
+    "jp": "旭山動物園 正門駐車場",
+    "addr": "北海道旭川市東旭川町倉沼",
+    "q": "旭山動物園 正門無料駐車場 旭川市"
+  },
+  "gate": {
+    "name": "아사히야마 동물원 정문",
+    "jp": "旭川市旭山動物園 正門",
+    "addr": "北海道旭川市東旭川町倉沼",
+    "q": "旭山動物園 正門 旭川市"
+  },
+  "moere": {
+    "name": "모에레누마 공원 P2",
+    "jp": "モエレ沼公園 中央駐車場 P2",
+    "addr": "北海道札幌市東区モエレ沼公園1-1 東口 → P2",
+    "q": "モエレ沼公園 中央駐車場 P2 札幌市"
+  },
+  "pyramid": {
+    "name": "유리 피라미드",
+    "jp": "ガラスのピラミッド HIDAMARI",
+    "addr": "北海道札幌市東区モエレ沼公園1-1",
+    "q": "モエレ沼公園 ガラスのピラミッド"
+  },
+  "beerP": {
+    "name": "삿포로 비어가든 주차장",
+    "jp": "サッポロビール園 駐車場",
+    "addr": "北海道札幌市東区北7条東9丁目2-10",
+    "q": "サッポロビール園 駐車場 札幌市東区"
+  },
+  "beer": {
+    "name": "삿포로 맥주 박물관",
+    "jp": "サッポロビール博物館",
+    "addr": "北海道札幌市東区北7条東9丁目1-1"
+  },
+  "sheep": {
+    "name": "히츠지가오카 전망대",
+    "jp": "さっぽろ羊ヶ丘展望台",
+    "addr": "北海道札幌市豊平区羊ケ丘1"
+  },
+  "moiwa": {
+    "name": "모이와산 로프웨이 하부역",
+    "jp": "札幌もいわ山ロープウェイ 山麓駅",
+    "addr": "北海道札幌市中央区伏見5丁目3-7"
+  },
+  "mid": {
+    "name": "모이와산 환승역",
+    "jp": "もいわ中腹駅",
+    "addr": "北海道札幌市南区 藻岩山 中腹駅",
+    "q": "もいわ中腹駅 札幌市"
+  },
+  "summit": {
+    "name": "모이와산 정상 전망대",
+    "jp": "藻岩山 山頂展望台",
+    "addr": "北海道札幌市南区 藻岩山 山頂駅",
+    "q": "藻岩山 山頂展望台 札幌市"
+  },
+  "np": {
+    "name": "파크넷 니조시장",
+    "jp": "パークネット札幌南3東2二条市場",
+    "addr": "北海道札幌市中央区南3条東2丁目7",
+    "q": "43.058555,141.359391"
+  },
+  "nijo": {
+    "name": "니조시장",
+    "jp": "二条市場",
+    "addr": "北海道札幌市中央区南3条東1〜2丁目",
+    "q": "二条市場 札幌市中央区"
+  },
+  "clock": {
+    "name": "삿포로 시계탑",
+    "jp": "札幌市時計台",
+    "addr": "北海道札幌市中央区北1条西2丁目"
+  },
+  "nikka": {
+    "name": "스스키노 닛카 전광판",
+    "jp": "すすきの交差点 ニッカ看板",
+    "addr": "北海道札幌市中央区南4条西3丁目 すすきのビル",
+    "q": "すすきの ニッカ看板 札幌"
+  },
+  "daiso": {
+    "name": "다이소 코코노 스스키노",
+    "jp": "DAISO COCONO SUSUKINO店",
+    "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 2F",
+    "q": "DAISO COCONO SUSUKINO店 札幌"
+  },
+  "three": {
+    "name": "쓰리피",
+    "jp": "THREEPPY COCONO SUSUKINO店",
+    "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO 2F",
+    "q": "THREEPPY COCONO SUSUKINO店 札幌"
+  },
+  "tanuki": {
+    "name": "다누키노호시",
+    "jp": "TANUKIの星 COCONO SUSUKINO",
+    "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO B1F",
+    "q": "TANUKIの星 COCONO SUSUKINO 札幌"
+  },
+  "daiichi": {
+    "name": "다이이치 마트",
+    "jp": "ダイイチ すすきの店",
+    "addr": "北海道札幌市中央区南4条西4丁目1-1 COCONO SUSUKINO B2F",
+    "q": "ダイイチ すすきの店 札幌"
+  },
+  "potr": {
+    "name": "POTR 삿포로",
+    "jp": "POTR SAPPORO 札幌PARCO",
+    "addr": "北海道札幌市中央区南1条西3丁目3 札幌PARCO 1F",
+    "q": "札幌パルコ"
+  },
+  "seria": {
+    "name": "세리아 삿포로 팩토리",
+    "jp": "セリア サッポロファクトリー店",
+    "addr": "北海道札幌市中央区北2条東4丁目 サッポロファクトリー 1条館 2F",
+    "q": "セリア サッポロファクトリー店"
+  },
+  "toy": {
+    "name": "장난감 요시다 오조라",
+    "jp": "おもちゃのヨシダ 大空 サッポロファクトリー",
+    "addr": "北海道札幌市中央区北2条東4丁目 サッポロファクトリー 2条館 1F",
+    "q": "おもちゃのヨシダ 大空 サッポロファクトリー"
+  },
+  "outlet": {
+    "name": "몽벨 팩토리 아울렛",
+    "jp": "モンベル ファクトリーアウトレット サッポロファクトリー",
+    "addr": "北海道札幌市中央区北2条東4丁目 サッポロファクトリー 2条館 3F",
+    "q": "モンベル サッポロファクトリー店"
+  },
+  "mont": {
+    "name": "몽벨 일반점",
+    "jp": "モンベル サッポロファクトリー店",
+    "addr": "北海道札幌市中央区北2条東4丁目 サッポロファクトリー 2条館 3F",
+    "q": "モンベル サッポロファクトリー店 札幌"
+  },
+  "bic": {
+    "name": "빅카메라 삿포로",
+    "jp": "ビックカメラ 札幌店 さっぽろ東急百貨店",
+    "addr": "北海道札幌市中央区北4条西2丁目1 さっぽろ東急百貨店 5–6F",
+    "q": "ビックカメラ 札幌店"
+  },
+  "gu": {
+    "name": "GU",
+    "jp": "ジーユー さっぽろ東急百貨店",
+    "addr": "北海道札幌市中央区北4条西2丁目1 さっぽろ東急百貨店 7F",
+    "q": "ジーユー さっぽろ東急百貨店"
+  },
+  "uniqlo": {
+    "name": "유니클로",
+    "jp": "ユニクロ さっぽろ東急百貨店",
+    "addr": "北海道札幌市中央区北4条西2丁目1 さっぽろ東急百貨店 7F",
+    "q": "ユニクロ さっぽろ東急百貨店 札幌"
+  },
+  "poke": {
+    "name": "포켓몬센터 삿포로",
+    "jp": "ポケモンセンターサッポロ 大丸札幌店",
+    "addr": "北海道札幌市中央区北5条西4丁目7 大丸札幌店 8F",
+    "q": "ポケモンセンターサッポロ 大丸札幌店 札幌"
+  },
+  "yodo": {
+    "name": "요도바시 카메라 삿포로",
+    "jp": "ヨドバシカメラ マルチメディア札幌",
+    "addr": "北海道札幌市北区北6条西5丁目1-22",
+    "q": "ヨドバシカメラ マルチメディア札幌"
+  },
+  "second": {
+    "name": "세컨드 스트리트 3초메",
+    "jp": "セカンドストリート 狸小路3丁目店",
+    "addr": "北海道札幌市中央区南3条西3丁目12-2 アルファ狸小路ビル 1–3F",
+    "q": "セカンドストリート 狸小路3丁目店 札幌"
+  },
+  "bigdai": {
+    "name": "다이소 다누키코지 2초메",
+    "jp": "ダイソー 狸小路2丁目店",
+    "addr": "北海道札幌市中央区南2条西2丁目1 金市舘ビル 6F",
+    "q": "ダイソー 狸小路2丁目店 札幌"
+  },
+  "suru": {
+    "name": "스루가야 삿포로 노르베사",
+    "jp": "駿河屋 札幌ノルベサ店",
+    "addr": "北海道札幌市中央区南3条西5丁目1-1 ノルベサ 1・3F",
+    "q": "駿河屋 札幌ノルベサ店"
+  },
+  "don": {
+    "name": "메가 돈키호테 삿포로 다누키코지 본점",
+    "jp": "MEGAドン・キホーテ 札幌狸小路本店",
+    "addr": "北海道札幌市中央区南3条西4丁目12-1 アルシュビル",
+    "q": "MEGAドン・キホーテ 札幌狸小路本店"
+  }
 };
     const stages = [
- [
   [
-   "icn cts f165 counter h10–15 rental b10–15",
-   "기내 이동 2시간 45분 · 도보와 셔틀 20~30분"
+    [
+      "icn cts f165 counter h10–15 rental b10–15",
+      "기내 이동 2시간 45분 · 도보와 셔틀 20~30분"
+    ],
+    [
+      "rental park d65–90",
+      "차량 약 65~90분"
+    ],
+    [
+      "park m0 h3–7 park h3–7",
+      "단지 안 도보 왕복 6~14분"
+    ],
+    [
+      "park garage d30–45 hotel h5–10",
+      "차량 30~45분 · 건물 안 5~10분"
+    ],
+    [
+      "hotel odori w12–18 tv w5–8 m1 w15–20 hotel w5–10",
+      "도보 37~56분"
+    ]
   ],
   [
-   "rental park d65–90",
-   "차량 약 65~90분"
+    [
+      "hotel garage h5–10 tengu d50–70",
+      "차량 50~70분 · 출차 전 5~10분"
+    ],
+    [
+      "tengu tengutop c5 tengu c5",
+      "로프웨이 왕복 10분 · 승차 대기 별도"
+    ],
+    [
+      "tengu op d15–20 m2 w5–10 glass w5–10 box w3–5 canal w15–25 op w8–12",
+      "차량 15~20분 · 사카이마치 도보"
+    ],
+    [
+      "op garage d50–70 hotel h5–10",
+      "차량 50~70분 · 건물 안 5~10분"
+    ],
+    [
+      "hotel seria x15–25 toy h5–10 outlet h3–5 hotel x15–25 m3 h3–5 daiichi h3–5 hotel h3–5",
+      "택시 왕복 30~50분 · 운임 별도"
+    ]
   ],
   [
-   "park m0 h3–7 park h3–7",
-   "단지 안 도보 왕복 6~14분"
+    [
+      "hotel garage h5–10 sa d40–55 seven d110–135",
+      "차량 2시간 30분~3시간 10분 · 휴식 별도"
+    ],
+    [
+      "seven mild d10–15 tree v20–30 tak v15–20",
+      "차량 45~65분 · 트리 구간 도보 별도"
+    ],
+    [
+      "tak m4 d15–20",
+      "차량 15~20분"
+    ],
+    [
+      "m4 shiroP d25–35 falls w3–7 shiroP w3–7",
+      "차량 25~35분 · 도보 왕복 6~14분"
+    ],
+    [
+      "shiroP zoo d50–70 gate w5–10",
+      "차량 50~70분 · 정문까지 5~10분"
+    ],
+    [
+      "gate zoo w5–10 m5 d15–25 garage d125–165 hotel h5–10",
+      "차량 약 2시간 20분~3시간 10분"
+    ]
   ],
   [
-   "park garage d30–45 hotel h5–10",
-   "차량 30~45분 · 건물 안 5~10분"
+    [
+      "hotel garage h5–10 moere d30–45 pyramid w2–5",
+      "차량 30~45분 · P2 이용"
+    ],
+    [
+      "pyramid moere w2–5 beerP d25–35 m6 w3–5 beer w3–5",
+      "차량 25~35분 · 식당과 박물관 도보"
+    ],
+    [
+      "beer beerP w3–5 sheep d30–45",
+      "도보 3~5분 · 차량 30~45분"
+    ],
+    [
+      "sheep moiwa d30–45 mid c5 summit k2 mid k2 moiwa c5 garage d20–35 hotel h5–10",
+      "차량 50~80분 · 로프웨이와 케이블카 왕복 14분"
+    ],
+    [
+      "hotel m7 h3–5 hotel h3–5",
+      "건물 안 왕복 6~10분"
+    ]
   ],
   [
-   "hotel odori w12–18 tv w5–8 red w15–20 m1 w20–25 hotel w5–10",
-   "도보 약 57~81분"
+    [
+      "hotel garage h5–10 np d10–15 nijo w1–3 clock w12–18 m8 w12–18 np w2–5",
+      "차량 10~15분 · 시장과 시계탑 도보"
+    ],
+    [
+      "np gas d60–85 rental d10–15 counter b10–15 cts h10–15",
+      "차량 70~100분 · 셔틀과 도보 20~30분"
+    ],
+    [
+      "cts souvenirs h5–10 cts h5–10 icn f195",
+      "로이스 선택 왕복 10~20분 · 비행 3시간 15분"
+    ]
   ]
- ],
- [
-  [
-   "hotel garage h5–10 tengu d50–70",
-   "차량 50~70분 · 출차 전 5~10분"
-  ],
-  [
-   "tengu tengutop c5 tengu c5",
-   "로프웨이 왕복 10분 · 승차 대기 별도"
-  ],
-  [
-   "tengu op d15–20 m2 w5–10 glass w5–10 box w3–5 canal w15–25 op w8–12",
-   "차량 15~20분 · 사카이마치 도보"
-  ],
-  [
-   "op garage d50–70 hotel h5–10",
-   "차량 50~70분 · 건물 안 5~10분"
-  ],
-  [
-   "hotel seria x15–25 toy h5–10 outlet h3–5 hotel x15–25 m3 h3–5 daiichi h3–5 hotel h3–5",
-   "택시 왕복 30~50분 · 운임 별도"
-  ]
- ],
- [
-  [
-   "hotel garage h5–10 sa d40–55 seven d110–135",
-   "차량 2시간 30분~3시간 10분 · 휴식 별도"
-  ],
-  [
-   "seven mild d10–15 tree v20–30 tak v15–20",
-   "차량 45~65분 · 트리 구간 도보 별도"
-  ],
-  [
-   "tak m4 d15–20",
-   "차량 15~20분"
-  ],
-  [
-   "m4 shiroP d25–35 falls w3–7 shiroP w3–7",
-   "차량 25~35분 · 도보 왕복 6~14분"
-  ],
-  [
-   "shiroP zoo d50–70 gate w5–10",
-   "차량 50~70분 · 정문까지 5~10분"
-  ],
-  [
-   "gate zoo w5–10 m5 d15–25 garage d125–165 hotel h5–10",
-   "차량 약 2시간 20분~3시간 10분"
-  ]
- ],
- [
-  [
-   "hotel garage h5–10 moere d30–45 pyramid w2–5",
-   "차량 30~45분 · P2 이용"
-  ],
-  [
-   "pyramid moere w2–5 beerP d25–35 m6 w3–5 beer w3–5",
-   "차량 25~35분 · 식당과 박물관 도보"
-  ],
-  [
-   "beer beerP w3–5 sheep d30–45",
-   "도보 3~5분 · 차량 30~45분"
-  ],
-  [
-   "sheep moiwa d30–45 mid c5 summit k2 mid k2 moiwa c5 garage d20–35 hotel h5–10",
-   "차량 50~80분 · 로프웨이와 케이블카 왕복 14분"
-  ],
-  [
-   "hotel m7 h3–5 hotel h3–5",
-   "건물 안 왕복 6~10분"
-  ]
- ],
- [
-  [
-   "hotel garage h5–10 np d10–15 nijo w1–3 clock w12–18 m8 w12–18 np w2–5",
-   "차량 10~15분 · 시장과 시계탑 도보"
-  ],
-  [
-   "np gas d60–85 rental d10–15 counter b10–15 cts h10–15",
-   "차량 70~100분 · 셔틀과 도보 20~30분"
-  ],
-  [
-   "cts souvenirs h5–10 dora h2–5 cts h5–10 icn f195",
-   "공항 산책 선택 · 비행 3시간 15분"
-  ]
- ]
 ];
     const legTypes={d:'차량',w:'도보',h:'관내',x:'택시',t:'지하철',b:'셔틀',c:'로프웨이',k:'케이블카',f:'항공',v:'차량·현장 안내'};
     const locOf=key=>key.startsWith('@') ? places[key.slice(1)] : /^m\d$/.test(key) ? chosenPlace(Number(key[1])) : places[key];
@@ -2721,7 +2769,7 @@
       const chosen=nightSelected[day-1],opt=i=>foodChosen[i]===1;
       if(day===1&&idx===4){
         if(chosen===1){path='hotel potr w10–15 odori w3–5 tv w5–8 m1 w15–20 hotel w5–10';label='파르코 경유 · 도보 38~58분'}
-        if(opt(1))path=path.replace('hotel w5–10','hotel h3–5');
+        if(opt(1)){path=path.replace('hotel w5–10','hotel h3–5');label='도심 도보 후 같은 건물에서 귀환'}
       }
       if(day===2&&idx===2&&opt(2)) path='tengu op d15–20 m2 w10–15 canal w3–6 glass w12–18 box w3–5 op w8–15';
       if(day===2&&idx===4){
@@ -2734,6 +2782,7 @@
       return {path,label};
     }
     function nightPath(day){
+      if(day===3&&indoor)return "";
       return [
         ['hotel daiso h3–5 three h1–2 tanuki h3–5 daiichi h2–4 hotel h3–5',''],
         ['','',''],
@@ -2747,9 +2796,10 @@
       return result;
     }
     function bundle(day){
+      if(day===3)return snowMaps();
       const a=nightSelected[day-1],b=foodChosen;
       return [
-        [['차량 · 공항에서 호텔','d','rental park garage'],['도보 · 도심 산책','w',a===1?'hotel potr odori tv m1':'hotel odori tv red m1'],['호텔 위치','','hotel']],
+        [['차량 · 공항에서 호텔','d','rental park garage'],['도보 · 도심 산책','w',a===1?'hotel potr odori tv m1':'hotel odori tv m1'],['호텔 위치','','hotel']],
         [['차량 · 오타루 왕복','d','garage tengu op garage'],['도보 · 사카이마치','w',b[2]?'op m2 canal glass box':'op m2 glass box canal'],['저녁 · 스스키노',a===0?'x':a===1?'t':'w',a===0?'hotel seria':a===1?'hotel bic':'m3 nikka second']],
         [['차량 · 비에이 진입','d','garage sa seven'],['차량 · 점심과 폭포','d','tak m4 shiroP'],['차량 · 동물원과 저녁','d','shiroP zoo m5'],['차량 · 삿포로 복귀','d','m5 garage'],['트리 관람 위치','','tree']],
         [['차량 · 오전','d','garage moere beerP'],['차량 · 오후와 복귀','d','beerP sheep moiwa garage'],['도보 · 점심','w','beerP m6 beer'],['저녁 식당','','m7']],
@@ -2772,11 +2822,11 @@
     }
     function dayMap(day,i=0){
       let list=bundle(day),[cap,mode,path]=list[i],m=mapData(mode,path);
-      return `<div class="route-controls"><strong>${day}일차 구글 지도</strong><div class="route-buttons">${list.map(([name],j)=>`<button type="button" data-view="${day}-${j}" aria-pressed="${j===i}">${name}</button>`).join('')}</div></div>
+      return `<div class="route-controls"><strong>${slot(day)}일차 구글 지도</strong><div class="route-buttons">${list.map(([name],j)=>`<button type="button" data-view="${day}-${j}" aria-pressed="${j===i}">${name}</button>`).join('')}</div></div>
         <div class="route-main"><div class="route-key">
         <ol>${viaKeys(path).map((k,n)=>`<li><button type="button" data-pin="${k}"><i>${n+1}</i>${locOf(k).name}</button></li>`).join('')}</ol>
         ${outside(m.url,'Google 지도에서 열기 ↗',cap+' 구글 지도에서 열기')}</div>
-        <iframe title="${day}일차 ${cap} 구글 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="${m.embed}"></iframe></div>`;
+        <iframe title="${slot(day)}일차 ${cap} 구글 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="${m.embed}"></iframe></div>`;
     }
     function routeList(path) {
       const first=path.split(' ')[0];
@@ -2804,7 +2854,7 @@
         <div class="eat-links">${waitLink(p)}${outside(p.url,'식당 안내 ↗',p.name+' 안내')}
         <button type="button" data-pin="m${i}">지도·주소 복사</button></div>
         <div class="meal-switch" role="group" aria-label="${foodDate(i)} ${foodKind(i)} 식당 변경">
-          ${meals[i].options.map((o,j)=>`<button type="button" data-swap="${i}-${j}" aria-pressed="${p===o}">${p===o?'✓ ':''}${o.name} · ${formatJpy(o.price)}</button>`).join('')}</div></section>`;
+          ${meals[i].options.map((o,j)=>`<button type="button" data-swap="${i}-${j}" ${reason(i,j)?"disabled":""} aria-pressed="${p===o}">${p===o?'✓ ':''}${o.name} · ${reason(i,j)||formatJpy(o.price)}</button>`).join('')}</div></section>`;
     }
     function showPin(key) {
       const p=locOf(key),dlg=getFood('routeDialog');
@@ -2820,7 +2870,7 @@
     }
     function exportLocations(){
       let rows=[['날짜','순서','장소명','지도 검색','현지 주소','원어명','구글 지도']];
-      for(let day=1;day<=5;day++){
+      for(const day of order){
         if(currentDayFilter!=='all'&&+currentDayFilter!==day)continue;
         let seen=new Set();
         const plans=stages[day-1].map((_,idx)=>journey(day,idx).path);
@@ -2831,13 +2881,13 @@
             if(seen.has(key))continue;
             seen.add(key);
             const p=locOf(key);
-            rows.push(['2027-02-'+(day+21),seen.size,p.name,placeOf(p),p.addr,p.jp,mapUrl(placeOf(p))]);
+            rows.push(['2027-02-'+(slot(day)+21),seen.size,p.name,placeOf(p),p.addr,p.jp,mapUrl(placeOf(p))]);
           }
         }
       }
       const txt=rows.map(row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n');
       const url=URL.createObjectURL(new Blob(['\uFEFF',txt],{type:'text/csv;charset=utf-8;'}));
-      const a=document.createElement('a');a.href=url;a.download='Hokkaido-2027-'+currentDayFilter+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);
+      const a=document.createElement('a');a.href=url;a.download='Hokkaido-2027-'+(currentDayFilter==='all'?'all':slot(Number(currentDayFilter)))+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);
     }
     function setupRoutes(){
       const dlg=getFood('routeDialog');
@@ -2869,6 +2919,7 @@
     // 3. RENDER ITINERARY TIMELINE
     // ==========================================
     function renderTimeline() {
+      renderAudit();
       const container = document.getElementById("timelineContainer");
       const jpyToKrw = currentRate / 100;
       const filteredDays = currentDayFilter === "all"
@@ -2884,7 +2935,7 @@
             <div class="bg-slate-900 text-white px-5 sm:px-7 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <div>
                 <div class="flex items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-sky-500 text-white text-xs font-extrabold">DAY ${dayObj.day}</span>
+                  <span class="px-2.5 py-0.5 rounded-md bg-sky-500 text-white text-xs font-extrabold">DAY ${slot(dayObj.day)}</span>
                   <span class="text-xs sm:text-sm font-semibold text-sky-300">${dayObj.date}</span>
                 </div>
                 <h3 class="text-base sm:text-lg font-extrabold mt-1">${dayObj.title}</h3>
@@ -2919,6 +2970,7 @@
                     ` : ""}
                     ${ev.mealId !== undefined ? mealSummary(ev.mealId) : ""}
                     ${routeList(journey(dayObj.day,idx).path)}
+              ${dayObj.day===1&&idx===4?'<details class="route-extra"><summary>도청 외관을 추가하면 도보 약 15~25분 증가</summary>'+routeList('tv red w15–20 m1 w20–25')+'</details>':''}
                     ${ev.highlight ? `
                       <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200/80 text-xs font-bold text-emerald-900 mt-1">
                         <i data-lucide="zap" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
@@ -2941,7 +2993,7 @@
             ${dayObj.day <= nightTrips.length ? `
               <a class="night-jump" href="#shopping" data-night="${dayObj.day}">
                 <span>선택 코스 · ${nightTrips[dayObj.day-1].plans[nightSelected[dayObj.day-1]][0]}</span>
-                <span>${dayObj.day}일차 야간 쇼핑 보기 →</span>
+                <span>${slot(dayObj.day)}일차 야간 쇼핑 보기 →</span>
               </a>` : ""}
           </div>
         `;
@@ -3147,8 +3199,390 @@
       });
     });
 
+    // Winter schedules, weather checks and local trip changes
+const sources={"hol": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html?_fsi=XoA0NmyV", "zoo": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html", "tak": "https://www.biei-hokkaido.jp/ja/27074", "tengu": "https://tenguyama.ckk.chuo-bus.co.jp/%E3%80%90%E8%A6%B3%E5%85%89%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4%E3%80%91%E5%86%AC%E6%9C%9F%E5%96%B6%E6%A5%AD%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%EF%BC%882026-2027%EF%BC%89/", "hotel": "https://www.tokyuhotels.co.jp/sapporostream/access/index.html", "times": "https://rental.timescar.jp/hokkaido/shop/0105/", "tree": "https://www.biei-hokkaido.jp/ja/28093", "park": "https://www.shiroikoibitopark.jp/daily-report/index.html", "pyr": "https://moerenumapark.jp/20261025-3/", "sled": "https://moerenumapark.jp/rental_goods/", "beer": "https://www.sapporobeer.jp/brewery/s_museum/kengaku/", "beer4": "https://www.sapporobeer.jp/brewery/s_museum/access/", "sheep": "https://www.hitsujigaoka.jp/event/snowpark2027/", "moiwa": "https://mt-moiwa.jp/2026/11/21/%E5%86%AC%E6%9C%9F%E9%96%9312%EF%BD%9E3%E6%9C%88%E3%81%AE%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/", "op": "https://times-info.net/P01-hokkaido/C203/park-detail-BUK0062055/", "np": "https://www.navitime.co.jp/poi?spot=60021-10521", "garage": "https://cocono-susukino.jp/access/", "gas": "https://eneos-ss.com/search/ss/pc/print.php?SCODE=100568", "tv": "https://www.tv-tower.co.jp/pricetime/", "red3": "https://www.hokkaido-redbrick.jp/information/", "glass2": "https://kitaichiglass.co.jp/shoplist/", "box": "https://www.otaru-orgel.co.jp/information/21997.html", "sa": "https://www.driveplaza.com/sapa/1050/1050146/2/shisetsu_service.html", "jun": "https://www.biei-hokkaido.jp/ja/facility/junpei", "ten": "https://www.tenkin-asahikawa.jp/shopinfo.html", "ko": "https://www.biei-hokkaido.jp/ja/facility/koeru", "royce": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/170/", "nijo": "https://visit.sapporo.travel/tw/discover/cuisine/markets/", "shiroP": "https://www.biei-hokkaido.jp/ja/facility/shirogane-kanko-center", "trans2": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls", "pot2": "https://sapporo.parco.jp/shop/detail/?cd=028435", "sec2": "https://www.2ndstreet.jp/goods/detail/goodsId/2319634952783/shopsId/30536", "don3": "https://www.sapporo-cci.or.jp/sapporo_guide/shopping/shopping-27/", "yodo2": "https://www.yodobashi.com/ec/store/0063/", "s3": "https://www.hitsujigaoka.jp/business_information/?lang=ja", "clock2": "https://sapporoshi-tokeidai.jp/?lang=ja", "rest21": "https://otarubeer.com/jp/Ppage_id%3D554.html", "rest60": "https://sapporobiergarten-lilac.com/access_page", "rest70": "https://kitamaru-coconosusukino.owst.jp/", "oh3": "https://ohiso.jp/shop/", "air3": "https://www.hokkaido-airports.com/ja/new-chitose/airport/airline/kal/", "tree3": "https://www.town.biei.hokkaido.jp/tourism/chrismastree.html", "sat": "https://www.biei-hokkaido.jp/ja/access", "mild": "https://www.biei-hokkaido.jp/ja/23634", "mildf": "https://www.biei-hokkaido.jp/ja/9388", "dora3": "https://chitose-eniwa-kitahiroshima.goguynet.jp/2025/04/17/airport-doraemon/", "doraf": "https://www.hokkaido-airports.com/ja/new-chitose/spend/enjoy/", "fub2": "https://northern-road.ceri.go.jp/navi/touge/fubuki.htm", "dora": "https://www.drivetraffic.jp/realtime-area?area=01&lv=6&t=r&tab=map", "sa2": "https://www.visit-hokkaido.jp/access/in_hokkaido_1_9_5.html", "trans5": "https://tenguyama.ckk.chuo-bus.co.jp/access/", "roads": "https://www.mlit.go.jp/road/bosai/LIVEcamera.html", "week": "https://www.jma.go.jp/jma/kishou/know/bosai/prob_warning.html", "weather": "https://www.jma.go.jp/bosai/snow/", "warning": "https://www.jma.go.jp/bosai/warning/", "openmeteo": "https://open-meteo.com/en/docs", "zroad": "https://www.rome2rio.com/ja/s/Asahiyama-Zoo/%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D", "hwy": "https://www.driveplaza.com/traffic/safety_drive/drivers/winter_driving.html", "r81": "https://sapporo-ramen.com/shop_info/195/", "bz": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html", "pdetail": "https://www.sapporo.travel/info/about/transportation/"};
+// Deterministic, cumulative, local time. Weather coefficients are test inputs, never forecasts.
+const sims=[
+ ['겨울 보통',1,1,5,5,12,0,0],
+ ['눈길 감속',1.28,1.35,8,5,15,0,0],
+ ['주차·승차 혼잡',1.08,1,17,10,28,0,0],
+ ['식당 대기',1,1,5,35,12,0,0],
+ ['부모님·아이 휴식',1,1.4,7,5,12,10,0],
+ ['복합 지연',1.4,1.5,15,25,30,10,35]
+];
+const tm=t=>[Math.floor(t/60)%24,t%60].map(v=>String(v).padStart(2,'0')).join(':')+(t>=1440?'(+1)':'');
+const mins=t=>Number(t.slice(0,2))*60+Number(t.slice(3,5));
+function simulate(idx,old=false){
+ const [,speed,foot,parking,line,cable,rest,late]=sims[idx],record={},notes={};
+ let day,t,log,ph;
+ function start(d,at){day=d;t=at;ph=(old?d:slot(d))===2;log=notes[d]=[];log.push([t,'시작'])}
+ const step=(label,n=0,earliest=0)=>{t=Math.max(t+Math.round(n),earliest);log.push([t,label]);return t};
+ const car=(name,n,park=true)=>step(name,n*speed+(park?parking:0)+(park&&ph?5:0));
+ const walk=(name,n)=>step(name,n*foot);
+ const hold=(name,n)=>step(name,n+rest);
+ const eat=(i,target,n)=>{
+   const j=old?[0,0,0,1,1,0,0,0,0][i]:foodChosen[i];
+   step((i%2?'저녁':'점심')+' 착석 대기',0,target);
+   record['e'+i]=step('주문',line+(ph?10:0)+(!old&&((i===4&&!indoor&&j===0)||(i===7&&j===1))?15:0));
+   step('식사 완료',n+rest);
+ };
+ start(1,645+late);
+ step('입국·수하물',43+rest);walk('국내선 접수',12);step('셔틀·인수',15+parking+20);
+ step('출차',0,730);
+ car('파크 주차',78);walk('식당',5);eat(0,old?805:845,42);
+ walk('유료 구역',5);record.park=t;hold('관람 종료',48);
+ car('코코노',37);walk('호텔',7);step('체크인',18+rest);
+ step('산책 시작',0,old?1005:1040);
+ if(!old&&nightSelected[0]===1){walk('파르코',13);hold('가방',20);walk('오도리',4)}else walk('오도리',15);
+ hold('공원',8);walk('TV 타워',6);step('전망대',20+line+rest);
+ if(old){walk('도청',17);hold('외관',8);walk('저녁 식당',22)}else walk('저녁 식당',18);
+ eat(1,old?1100:1130,50);walk('호텔',!old&&foodChosen[1]?4:8);record.d1=t;
+ if(old||nightSelected[0]===0)step('저녁 쇼핑 종료',50);
+ record.shop1=t;
+ start(2,old?500:460);
+ walk('출차',8);car('텐구산',60);step('운행 개시 이후',0,540);
+ step('왕복 탑승·대기와 정상 산책',10+2*cable+35+rest+(ph?12:0));
+ if(old)step('예정 출발',0,665);
+ car('사카이마치 주차',18);walk('식당',!old&&foodChosen[2]?13:8);
+ eat(2,705,55);walk('상점·운하 왕복',!old&&foodChosen[2]?39:42);hold('유리관·오르골당·운하',70);
+ step('복귀 출발',0,old?915:900);car('코코노',60);walk('호텔',8);record.d2=t;
+ const far=!old&&nightSelected[1]!==2;
+ if(far){step('출발',0,1000);const train=nightSelected[1]===1;step('이동',train?25*foot:20*speed);hold('쇼핑·층 이동',train?65:75);step('복귀',train?25*foot:20*speed)}
+ walk('저녁 식당',old||foodChosen[3]?7:4);eat(3,far?(foodChosen[3]?1140:1125):1065,far?50:60);
+ step('장보기·숙소',far?20:50+10*foot);record.shop2=t;
+ start(3,(!old&&indoor)?600:360);
+ if(!old&&indoor){
+   step('코코노',5);hold('실내 쇼핑',60);eat(4,690,55);step('숙소 휴식',5,1035);eat(5,1050,55);step('숙소',5);record.zoo=null;
+ }else{
+   walk('출차',8);car('이와미자와 SA',48,false);hold('휴식',15);car('세븐스타',135);
+   record.seven=t;hold('설경',10);
+   const full=old||mode==='full';
+   if(full){
+     car('마일드세븐',12);hold('관람',6);car('트리 지정 구역',25);walk('트리 왕복',15);step('사진',5);car('탁신관',18);
+   }else car('탁신관',25);
+   step('개관 이후',0,600);hold('사진관',15);car('비에이 점심',17);
+   eat(4,660,45);step('식당 출발',5,old?720:0);record.leave=t;
+   if(full||mode==="falls"){car('시로가네',32);walk('폭포 왕복',10);hold('폭포',12);step('출발',0,780);car('동물원 주차',60)}
+   else car('동물원 주차',45);
+   walk('정문',8);record.zoo=t;
+   if(t>=900)step('입장 포기',0);
+   else step('관람 종료',0,930);
+   walk('주차장',8);car('나가야마',20);eat(5,960,50);step('삿포로 출발',0,1020);
+   car('복귀 중 휴게소',72,false);hold('휴식',15);car('코코노',80);walk('호텔',8)
+ }
+ record.d3=t;
+ if(old||!indoor){step('야간 선택 출발',0,old?1215:1230);const y=!old&&nightSelected[2]===1;step('쇼핑 계산',y?30*foot+40:8*foot+45)}
+ record.shop3=t;
+ start(4,old?560:530);
+ walk('출차',8);car('P2',37);walk('피라미드',4);step('입장',0,540);hold('관람·눈놀이',old?68:58);
+ step('출발',0,old?685:655);walk('주차장',4);car('맥주원',30);
+ const ario=!old&&foodChosen[6];walk('식당',ario?10:4);eat(6,old?735:705,55);walk('박물관',ario?10:4);record.beer=t;hold('견학',25);
+ step('출발',0,old?835:795);walk('주차장',4);car('히츠지가오카',38);record.sheep=t;hold('눈놀이·전망',40);
+ step('출발',0,old?935:910);car('모이와산',37);step('정상',cable+7+8);record.up=t;hold('야경',20);step('하산 대기',0,1050);
+ step('하부역',cable+7+8);car('호텔 주차',27);walk('호텔',8);record.d4=t;walk('저녁 식당',4);
+ eat(7,1140,60);walk('호텔',4);record.shop4=t;
+ start(5,old?540:505);
+ step('체크아웃',10+rest);walk('주차장',8);car('니조 주차장',13);walk('시장',2);
+ hold('시장 산책',25);walk('시계탑',15);step('외관',6);
+ const tan=!old&&foodChosen[8]===2;
+ walk('식당',tan?13:15);eat(8,old?645:600,40);walk('주차장',tan?13:4);step('시내 출발',0,old?705:665);
+ record.out=t;car('주유소',73,false);step('주유',10+parking);car('영업소',12,false);record.ret=t;
+ step('반납·셔틀 대기',15+parking+rest+late);step('셔틀',15*speed);walk('국제선 3층',13);record.air=t;
+ return {record,notes}
+}
+
+const keySnow='hokkaido_snow2027_v2', $sn=id=>document.getElementById(id);
+const frozen=JSON.parse(JSON.stringify({days:ITINERARY_DAYS,stages,meals,nightTrips,labels:GALLERY_DATA.map(x=>x.dayLabel)}));
+const clone=x=>JSON.parse(JSON.stringify(x));
+let order=[1,2,3,4,5],mode='short',indoor=false,stamp='',wx={},snowStore=true;
+const slot=id=>order.indexOf(id)+1;
+const when=id=>'2/'+(21+slot(id))+' '+'월화수목금'[slot(id)-1];
+const daily=id=>['','공항·도심','오타루',indoor?'숙소 실내':'비에이','삿포로 외곽','귀국'][id];
+const mealOrder=()=>order.flatMap(d=>d===5?[8]:[2*d-2,2*d-1]);
+const nextMeal=i=>mealOrder()[(mealOrder().indexOf(i)+1)%9];
+const tuesday=(i,j)=>!indoor&&slot(3)===2&&((i===4&&j===1)||(i===5&&j===0));
+const reason=(i,j)=>tuesday(i,j)?'화요일 휴무 기준':i===8&&j===1?'11시 개점 · 귀국일 제외':'';
+function normalizeFood(){
+  for(let i=0;i<9;i++)if(!meals[i].options[foodChosen[i]]||reason(i,foodChosen[i]))foodChosen[i]=i===8&&foodChosen[i]===1?2:meals[i].options.findIndex((_,j)=>!reason(i,j));
+}
+function loadSnow(){
+  try{
+    const v=JSON.parse(localStorage.getItem(keySnow));
+    if(v&&Array.isArray(v.order)&&v.order.length===5&&v.order.every(Number.isInteger)&&v.order.slice().sort().join('')==='12345'&&v.order[0]===1&&v.order[4]===5&&['short','falls','indoor'].includes(v.mode)){
+      order=v.order;mode=v.mode;
+      if(Array.isArray(v.preferred)&&v.preferred.length===2&&v.preferred.every(k=>k===0||k===1))savedBiei=v.preferred;
+    }
+  }catch{snowStore=false}
+  indoor=mode==='indoor';
+}
+let savedBiei=null;
+function switchSnow(n,newMode,reset=false){
+ const was=indoor,previous=slot(3);
+ if(!was&&previous!==2)savedBiei=foodChosen.slice(4,6);
+ if(reset)order=[1,2,3,4,5];
+ else if(n){
+   const i=slot(3)-1;
+   if(inJP().slice(0,10)>='2027-02-22'&&inJP().slice(0,10)<='2027-02-26'&&Math.min(diffDay(n),diffDay(i+1))<0){
+     $sn('snStatus').textContent='지난 날짜와는 교환할 수 없습니다. 남은 날짜를 고르세요.';return;
+   }
+   [order[i],order[n-1]]=[order[n-1],order[i]];
+ }
+
+ mode=newMode;indoor=mode==='indoor';
+ if((was||previous===2)&&!indoor)[foodChosen[4],foodChosen[5]]=savedBiei||[1,0];
+ if(!was&&indoor)[foodChosen[4],foodChosen[5]]=[0,0];
+ try{localStorage.setItem(keySnow,JSON.stringify({order,mode,preferred:savedBiei}));snowStore=true}catch{snowStore=false}
+ applySnow();
+ foodSync();nightRender();renderGallery();renderChecklist();
+ $sn('snStatus').textContent=(reset?'기본 일정 복원 완료. ':'일정 변경 완료. ')+$sn('snStatus').textContent;
+}
+function applySnow(){
+ const base=clone(frozen);
+ const D=ITINERARY_DAYS,S=stages;
+ D.splice(0,D.length,...base.days);S.splice(0,S.length,...base.stages);
+ meals.splice(0,meals.length,...base.meals);nightTrips.splice(0,4,...base.nightTrips);
+ const d=D[2],e=d.events,st=S[2];
+ dayView[3]=0;
+ if(indoor){
+   d.title='장거리 운전 취소 · 호텔과 코코노 스스키노';d.summary='건물 안에서 식사·쇼핑·휴식';
+   d.events=[
+    {time:'10:00 ~ 13:00',route:'객실 → 다이소와 완구 매장 → 점심',desc:'외출을 줄이고 2층과 지하 1층을 둘러보세요. 악천후 단축 영업 시 프런트에 식사 가능 여부를 먼저 확인하세요.',mealId:4,costJpy:0,costNote:'쇼핑비 별도'},
+    {time:'13:00 ~ 19:00',route:'객실 휴식 → 이른 저녁 → 호텔',desc:'17시 30분부터 코코노 안에서 저녁을 먹고 객실로 돌아갑니다. 차량은 이동하지 않습니다.',mealId:5,costJpy:2000,costNote:'주차 1박 예산 · 연속 주차 추가 요금 확인'}];
+   S[2]=[['hotel daiso h3–5 tanuki h3–5 m4 h3–5','건물 안 9~15분'],['m4 hotel h3–5 m5 h3–5 hotel h3–5','건물 안 9~15분']];
+   meals[4]={area:'코코노 실내 점심',time:'11:30–12:30',tip:'3층 우동과 4층 라멘 중 선택하세요.',options:[meals[3].options[0],meals[1].options[1]]};
+   meals[5]={area:'코코노 실내 저녁',time:'17:30–18:30',tip:'객실과 같은 건물에서 이른 저녁을 드세요.',options:[meals[7].options[2],meals[7].options[0]]};
+   meals[5].options[1].wait='17시 30분 5인석 문의. 영업 중인지 먼저 확인하세요.';
+   nightTrips[2]={short:'실내 휴식',back:'장거리 운전 없이 객실에서 휴식',summary:'코코노에서 마무리',plans:[['객실에서 쉬기','객실에서 쉬기','19:00 이후','폭설이 계속되면 외출을 피하세요.',[['19:00','휴식과 내일 준비','다음 날 도로 통제와 영업시간을 다시 확인하세요.','']]]]};
+   nightSelected[2]=0;
+ }else{
+   const falls=mode==='falls';
+   d.title='세븐스타 나무 → 탁신관 → '+(falls?'흰수염 폭포 → ':'')+'아사히야마 동물원';
+   d.summary='06:00 출발 · '+(falls?'11:55 이후엔 폭포 생략':'점심 후 동물원 직행')+' · 입장 마감 15:00';
+   Object.assign(e[0],{time:'06:00 ~ 09:35',distance:'',desc:'05시 경보·시야·통제를 확인하세요. 출차와 이와미자와 SA 휴식 15분 포함 약 3시간 35분입니다. 이 시각에는 매점이 열기 전이므로 전날 간식을 준비하세요.'});
+   Object.assign(e[1],{time:'09:35 ~ 10:30',route:'세븐스타 나무 → 탁신관',distance:'',desc:'제설된 주차 구역만 이용하고 10시 개관 후 15분 정도 봅니다. 10시가 지나 도착하면 사진관도 생략하세요. 트리나 마일드세븐 언덕은 기존 방문지와 교체할 때만 지도에서 확인하세요. 트리 앞 도로는 09~16시 차량 통제입니다. 현장 안내에 따라 주차한 뒤 10~20분 걸으세요.'});
+   Object.assign(e[2],{time:'10:30 ~ 11:55',desc:'11시 식사를 목표로 하세요. 10분 이상 대기하면 식사 시간을 다시 계산하세요. 12시 30분을 넘기면 동물원 정문 예상 도착부터 확인하세요.'});
+   Object.assign(e[3],{time:'11:55 ~ 13:00',distance:'',desc:'11시 55분까지 출발하고 정문에 14시 15분 전 도착할 수 있을 때만 들르세요. 늦으면 위에서 동물원 직행을 누르세요.'});
+   Object.assign(e[4],{time:falls?'13:00 ~ 15:30':'11:55 ~ 15:30',route:falls?'시로가네 → 아사히야마 동물원':'비에이 점심 → 아사히야마 동물원 직행',distance:'',desc:'정문에서 15시 입장이 마감되고 15시 30분에 폐장합니다. 14시 15분 전 도착을 목표로 하세요. 펭귄 산책은 당일 시간표와 개최 여부를 확인하세요.'});
+   Object.assign(e[5],{time:'15:30 ~ 20:15',distance:'',desc:'16시 5분 전후에 식사하고 17시경 귀로에 오릅니다. 도중에 15분 쉬고 늦어지면 쇼핑을 생략하세요. 귀로의 강설과 통제를 출발 전에 다시 확인하세요.'});
+   st[0]=['hotel garage h5–10 sa d40–60 seven d120–155','차량 160~215분 · 출차와 휴식 별도'];
+   st[1]=['seven tak d20–35','차량 20~35분'];
+   st[4]=['shiroP zoo d50–80 gate w5–10','차량 50~80분 · 도보 5~10분'];
+   st[5]=['gate zoo w5–10 m5 d15–30 garage d130–180 hotel h5–10','차량 145~210분 · 휴식 15분 별도'];
+   if(!falls){e.splice(3,1);st.splice(3,2,['m4 zoo d35–60 gate w5–10','차량 35~60분 · 정문까지 5~10분'])}
+   if(slot(3)===2){
+     meals[4].tip='화요일은 코에루 정기휴무입니다. 준페이가 혼잡하면 포장 가능 여부를 확인하거나 미리 준비한 식사로 대체하세요.';
+     meals[5].tip='화요일은 덴킨 정기휴무입니다. 빗쿠리 돈키를 이용하세요.';
+   }
+ }
+ FIXED_TOLLS_JPY=indoor?4270:12030;
+ FIXED_ADMISSIONS_JPY=indoor?30600:34600;
+ FIXED_FUEL_JPY=indoor?3650:9270;
+ D[4].events[1].costJpy=1130+FIXED_FUEL_JPY;
+ D[4].events[1].costNote='톨비 1,130엔 + 5일 주유비 예산 '+formatJpy(FIXED_FUEL_JPY);
+ $sn('driveEstimate').textContent=indoor?'약 250 km':'약 636 km 기준';
+ $sn('fuelCap').textContent=indoor?'장거리 제외 추정 · 추가 주차료 별도':'기존 전체 코스 기준 예산 유지';
+ for(const day of D){
+   const id=day.day,p=slot(id);
+   day.date='2027.02.'+(p+21)+' ('+'월화수목금'[p-1]+')';
+   if(id<5)nightTrips[id-1].date=when(id);
+   if(p===2)day.summary='일본 공휴일 · '+day.summary;
+   const b=document.querySelector('.day-tab-btn[data-day="'+id+'"]');
+   b.textContent=p+'일차 ('+when(id)+') · '+(id===3?indoor?'호텔 실내':mode==='falls'?'비에이·폭포·동물원':'비에이·동물원':['','시로이코이비토·도심','오타루 설산·운하','','모에레누마·모이와산','니조시장·16:50 귀국'][id]);
+   b.style.order=p;
+ }
+ D.sort((a,b)=>slot(a.day)-slot(b.day));
+ for(const id of order)$sn('dayTabs').append(document.querySelector('.day-tab-btn[data-day="'+id+'"]'));
+ if(slot(2)===2)meals[2].tip='일본 공휴일입니다. '+meals[2].tip;
+ GALLERY_DATA.forEach((g,i)=>{g.dayLabel=base.labels[i].replace(/^2일차/,slot(2)+'일차').replace(/^3일차.*/,indoor?'장거리 제외 · 참고':slot(3)+'일차 · 후보').replace(/^4일차/,slot(4)+'일차').replace(/^4~5일차/,'삿포로·공항')});
+ for(const [tag,txt] of [['day2',when(2)+' · 오타루'],['day3',indoor?'비에이 참고 사진':when(3)+' · 비에이'],['day45',when(4)+' · 외곽과 귀국일']])document.querySelector('[data-gfilter="'+tag+'"]').textContent=txt;
+ CHECKLIST_ITEMS[4]={id:'c5-'+slot(3)+'-'+mode,title:when(3)+(indoor?' 실내 대체 일정 확인':' 비에이 05시 날씨 확인 · 06시 출발'),desc:'식당 예약 날짜·도로 통제·돌아오는 길의 눈 예보 확인'};
+ meals.forEach((m,i)=>m.options.forEach((o,j)=>{places['food'+i+'-'+j]=o}));
+ normalizeFood();
+ $sn('foodWhich').innerHTML=mealOrder().map(i=>`<option value="${i}">${foodDate(i)} · ${foodKind(i)}</option>`).join('');
+ $sn('nightDays').innerHTML=order.filter(i=>i<5).map(i=>`<button type="button" data-night="${i}"><span>${when(i)}</span><b>${nightTrips[i-1].short}</b></button>`).join('');
+ $sn('nightOptions').dataset.day='';
+ renderSnow();
+}
+function snowMaps(){
+ if(indoor)return [['호텔 건물','','hotel'],['점심','','m4'],['저녁','','m5']];
+ const route=[['차량 · 비에이 진입','d','garage sa seven'],['차량 · 탁신관과 점심','d','seven tak m4']];
+ if(mode==='falls')route.push(['차량 · 폭포와 동물원','d','m4 shiroP zoo']);
+ else route.push(['차량 · 동물원 직행','d','m4 zoo']);
+ route.push(['차량 · 저녁과 복귀','d','zoo m5 garage'],['대체 · 트리 위치','','tree'],['대체 · 언덕 위치','','mild']);
+ return route;
+}
+const wxSites=[['삿포로',43.055,141.353],['이와미자와',43.196,141.775],['다키카와',43.556,141.91],['아사히카와',43.77,142.37],['비에이',43.59,142.466]];
+const isoDay=n=>'2027-02-'+(21+n);
+const inJP=()=>new Date(Date.now()+9*3600000).toISOString();
+const diffDay=n=>(Date.parse(isoDay(n))-Date.parse(inJP().slice(0,10)))/86400000;
+const wxRange=n=>diffDay(n)>=0&&diffDay(n)<7;
+const snLink=(k,title)=>outside(sources[k]||k,title+' ↗');
+function renderSnow(){
+ $sn('snStory').innerHTML=order.slice(1,4).map(d=>'<span><b>'+when(d)+'</b> '+daily(d)+'</span>').join(' → ');
+ $sn('snDays').innerHTML=[2,3,4].map(n=>{
+   const d=order[n-1],x=wx[n],date='2/'+(21+n)+' '+'화수목'[n-2];
+   return `<button data-sn-day="${n}" aria-pressed="${d===3&&!indoor}">
+    <span>${date} · ${n===2?'2일차 · 휴일':n+'일차'}</span>
+    <strong>${d===3&&!indoor?'비에이 선택됨':'비에이로 변경'}</strong>
+    <small>${d===3?indoor?'실내 일정 해제':'선택한 날짜':daily(d)+' → 2/'+(21+slot(3))}</small>
+    ${x?'<span class="'+(x.flag?'snWarn':'')+'">'+(x.flag?'변경 검토':'현장 확인')+'</span>':''}</button>`
+ }).join('');
+ $sn('snModes').innerHTML=[['short','동물원 직행'],['falls','폭포 추가'],['indoor','장거리 취소 · 호텔 실내']].map(([k,v])=>`<button data-sn-mode="${k}" aria-pressed="${k===mode}">${v}</button>`).join('');
+ $sn('snStatus').textContent=(indoor?'장거리 운전을 빼고 코코노 안에서 두 끼를 먹습니다. ':slot(3)===2?'화요일은 코에루와 덴킨을 제외하고 준페이·빗쿠리 돈키로 변경합니다. 공휴일 혼잡과 휴무 예외를 확인하세요. ':'날씨가 비슷하면 24일 유지, 다음 후보는 25일입니다. 날짜를 누르면 두 일정이 바뀝니다. ')+(mode==='falls'?'11:55 이후 출발이면 직행으로 바꾸세요. ':'')+(wx[slot(3)]?.flag&&!indoor?'선택일 기상 악화 가능성. 다른 날짜를 검토하세요. ':'')+(snowStore?'이 기기에 저장됩니다. ':'이 기기에는 저장되지 않습니다. ')+'식당 예약은 직접 변경하세요.';
+ $sn('snLinks').innerHTML=[['https://www.jma.go.jp/bosai/probability/','기상청 5일 전망'],['warning','경보'],['weather','눈 예보'],['fub2','눈보라 시야'],['dora','고속도로 통제'],['roads','도로 카메라']].map(a=>snLink(...a)).join('');
+ if(!stamp)$sn('snWx').textContent=diffDay(4)<0?'여행일이 지나 예보 조회가 종료됐습니다.':diffDay(2)>6?'아직 예보 기간 전입니다. 2/17부터 하루씩 열리고, 2/19부터 세 날짜를 비교할 수 있습니다.':'예보 비교를 눌러 5개 지점을 조회하세요. 경보와 도로 통제는 아래 링크에서 별도 확인하세요.';
+ renderAudit();
+}
+function parseWx(data){
+ if(!Array.isArray(data)||data.length!==wxSites.length)throw Error('length');
+ const out={};
+ for(const n of [2,3,4].filter(wxRange)){
+   let snow=0,gust=0,vis=Infinity,detail=[],ok=true;
+   for(let i=0;i<data.length;i++){
+     const h=data[i].hourly;
+     const ids=Array.from({length:17},(_,k)=>h.time.indexOf(isoDay(n)+'T'+String(5+k).padStart(2,'0')+':00'));
+     const read=k=>ids.map(a=>h[k]?.[a]);
+     const s=read('snowfall'),g=read('wind_gusts_10m'),v=read('visibility');
+     if(![...s,...g,...v].every(val=>Number.isFinite(val)&&val>=0)){ok=false;break}
+     const a=Math.round(s.reduce((acc,num)=>acc+num,0)*100)/100,b=Math.max(...g),c=Math.min(...v);
+     snow=Math.max(snow,a);gust=Math.max(gust,b);vis=Math.min(vis,c);
+     detail.push([wxSites[i][0],a.toFixed(1)+' cm',b.toFixed(1)+' m/s',c+' m']);
+   }
+   if(ok)out[n]={snow,gust,vis,flag:snow>=10||gust>=15||vis<1000,detail};
+ }
+ return out;
+}
+async function getWeather(){
+ const panel=$sn('snWx'),btn=$sn('snWeather');
+ wx={};stamp='';renderSnow();
+ if(![2,3,4].some(wxRange)){$sn('snHow').open=true;return}
+ btn.disabled=true;panel.textContent='예보 조회 중…';
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
+ try{
+   const url=new URL('https://api.open-meteo.com/v1/forecast');
+   url.search=new URLSearchParams({latitude:wxSites.map(x=>x[1]).join(','),longitude:wxSites.map(x=>x[2]).join(','),hourly:'snowfall,wind_gusts_10m,visibility',timezone:'Asia/Tokyo',wind_speed_unit:'ms',forecast_days:7});
+   const res=await fetch(url,{signal:controller.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});
+   if(!res.ok)throw Error('weather');
+   wx=parseWx(await res.json());if(!Object.keys(wx).length)throw Error('incomplete');
+   stamp=inJP().slice(0,16).replace('T',' ');
+   const rank=[3,4,2].filter(n=>wx[n]&&!wx[n].flag&&(diffDay(n)>0||(diffDay(n)===0&&inJP().slice(11,16)<='06:00')));
+   const tip=rank.length===0?'앞으로 위험 기준 미만인 출발 후보가 없습니다. 장거리 취소를 고려하세요.':Object.values(wx).some(x=>x.flag)?(rank.length?'변경 후보는 '+rank.map(n=>'2/'+(21+n)).join(' 또는 ')+'입니다. 위에서 날짜를 눌러 변경하세요.':'비교 가능한 다른 날이 없습니다. 장거리 취소를 고려하세요.'):'아래 수치를 참고하고 공식 경보를 우선하세요.';
+   panel.innerHTML='<b>'+tip+'</b><p>일본 시각 '+stamp+' 조회 · 새로고침하려면 다시 누르세요.</p>'+tableSnow(['날짜','최대 누적 눈','최대 돌풍','최저 시정','참고'],[2,3,4].map(n=>{
+     const x=wx[n];return ['2/'+(n+21),...(x?[x.snow.toFixed(1)+' cm',x.gust.toFixed(1)+' m/s',x.vis+' m',x.flag?'변경 검토':'경보 확인']:['—','—','—',wxRange(n)?'자료 부족':'범위 밖'])];
+   }))+'<details><summary>지점별 예보와 이동 판단</summary>'+Object.entries(wx).map(([n,x])=>tableSnow(['2/'+(+n+21),'누적 눈','최대 돌풍','최저 시정'],x.detail)).join('')+'</details>자료가 없거나 통제·시야 확인이 안 되면 출발을 보류하세요. '+snLink('https://open-meteo.com/','Open-Meteo');
+ }catch{stamp='error';wx={};panel.textContent='예보 수신 실패 또는 자료 부족. 아래 일본 기상청과 교통정보를 직접 확인하세요.';$sn('snHow').open=true}
+ finally{clearTimeout(timer);btn.disabled=false;renderSnow()}
+}
+function bindSnow(){
+ $sn('snWeather').onclick=getWeather;
+ $sn('snReset').onclick=()=>switchSnow(3,'short',true);
+ $sn('snDays').onclick=e=>{const b=e.target.closest('button');if(b)switchSnow(+b.dataset.snDay,indoor?'short':mode)};
+ $sn('snModes').onclick=e=>{const b=e.target.closest('button');if(b)switchSnow(0,b.dataset.snMode)};
+ $sn('goDay').onclick=()=>document.querySelector('.day-tab-btn[data-day="3"]').click();
+ $sn('jumpSim').onclick=()=>{$sn('simChecks').open=true};
+ $sn('jumpHours').onclick=()=>{$sn('openChecks').open=true};
+ if(location.hash==='#simChecks'||location.hash==='#openChecks')$sn(location.hash.slice(1)).open=true;
+}
+
+function presetFor(k){
+ return meals.map((m,i)=>{
+    const viable=m.options.map((o,j)=>j).filter(j=>!reason(i,j));
+    if(k==='budget')return viable.reduce((a,b)=>m.options[a].price<=m.options[b].price?a:b);
+    if(k==='cooked')return viable.find(j=>!m.options[j].mixed)??viable[0];
+    const pick=k==='lesswait'?(indoor&&(i===4||i===5)?0:foodPresets.lesswait[i]):0;
+    return viable.includes(pick)?pick:viable[0];
+ });
+}
+
+const tableSnow=(heads,rows)=>'<div class="snScroll" tabindex="0"><table><thead><tr>'+heads.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const foodLimits=[
+ [[600,1020,'10:00~18:30 · 식사 주문 17:00'],[660,870,'11:00~15:00 · 주문 14:30']],
+ [[690,1230,'평일 11:30~21:00 · 주문 20:30'],[660,1440,'11:00~24:00']],
+ [[660,975,'11:00~17:00 · 주문 16:15','r20'],[660,1320,'11:00~22:00 · 무휴','rest21']],
+ [[660,1380,'11:00~23:00'],[990,1320,'저녁 16:30~23:00 · 주문 22:00']],
+ [[660,900,'11:00~15:00 · 월 휴무 · 소진 시 마감','jun'],[660,870,'11:00~14:30 · 화요일 및 임시휴무','ko']],
+ [[660,1200,'11:00~20:30 · 주문 20:00 · 화 휴무','ten'],[480,1590,'08:00~익일 03:00 · 주문 02:30']],
+ [[690,900,'11:30~15:00 점심 · 21:00 폐점','rest60'],[660,1230,'11:00~21:00 · 주문 20:30']],
+ [[660,1320,'11:00~23:00 · 음식 주문 22:00','rest70'],[660,1230,'11:00~21:00 · 주문 20:30 · 현장 발권'],[660,1380,'11:00~23:00']],
+ [[450,900,'금 07:30~15:30 · 주문 15:00 · 수 휴무','oh3'],[660,1020,'11:00~17:00 · 목 휴무 · 소진 시 마감','r81'],[480,1320,'08:00~22:30 · 점심 10:00부터']]
+];
+function mealLimit(i,j){
+ if(indoor&&i===4)return j?foodLimits[1][1]:foodLimits[3][0];
+ if(indoor&&i===5)return j?foodLimits[7][0]:foodLimits[7][2];
+ return foodLimits[i][j];
+}
+const checks=[
+ [['times','타임즈 신치토세','통상 09~19시 · 연중무휴 · 국내선 1층 접수, 셔틀 약 15분'],['park','시로이코이비토','통상 10~19시 · 유료 구역 16:30 접수 마감'],['hotel','스트림 호텔','4박 기준 · 프런트에서 제휴 주차와 연속 주차 요금 확인'],['garage','코코노 주차장','24시간 · 하이루프 한도 5.30 × 1.95 × 2.05m · 알파드 실제 제원 확인'],['tv','오도리·TV 타워','공원은 야외 · 타워 09~22시, 입장 21:50까지'],['red3','구 도청사','선택 외관 · 내부 통상 08:45~21시, 점검일 제외']],
+ [['tengu','텐구산 왕복','겨울 공지 11/28~3/28 · 09~20시, 상행 19:48까지 · 강풍 운휴 가능'],['op','타임즈 사카이마치 제6','24시간 · 길이 5m, 폭 1.9m, 높이 2.1m, 무게 2.5t 한도. 차량 제원·만차 확인'],['box','오르골당 본관','통상 09~18시'],['glass2','기타이치 유리 3호관','통상 08:45~18시 · 구역별 변동 가능'],['https://otaru.gr.jp/','운하·아사쿠사바시','야외 산책 · 결빙 시 구간 축소, 유람선 미포함'],['https://www.google.com/maps/search/?api=1&query=すすきの交差点+ニッカ看板','닛카 전광판 앞','야외 교차로 · 전광판 점등 시간 미확인']],
+ [['sa','이와미자와 SA 하행','조기 휴식·화장실 위주 · 겨울 매점은 09시부터'],['mild','세븐스타 나무','야외 · 미제설 도로와 농지 진입 금지, 지정 주차만'],['mildf','마일드세븐 언덕','대체 후보 · 사유지 출입 금지, 제설 여부 확인'],['tree3','크리스마스트리 나무','겨울 공지 11/28~3/14 · 매일 09~16시 앞 도로 차량 통제. 비바우시 쪽에서 현장 안내 준수'],['tak','탁신관','이번 전시 10/31~3/28 휴관일 없음 · 10~16시, 입장 15:45까지'],['shiroP','시로가네 관광센터','폭포 선택 시 · 통상 09~16시, 11:30~12:30 휴식 가능 · 악천후 휴무'],['trans2','흰수염 폭포','야외 선택 · 제설·주차 확인, 미끄러우면 생략'],['zoo','아사히야마 동물원','겨울 공지 11/11~4/7 · 해당 3일 모두 10:30~15:30 · 입장 15시 마감. 펭귄 산책 별도 확인']],
+ [['pyr','모에레누마 공원 P2','겨울 공지 · P1·P4 폐쇄. 중앙 P2 이용 · 피라미드 09~17시, 월 휴관'],['sled','썰매 대여','미확정 · 확인한 대여 공지는 전 시즌 기준. 이번 시즌은 당일 확인'],['beer','맥주 박물관','자유견학 통상 11~18시 · 17:30 입장 마감, 약 15~30분'],['rest60','비어가든 주차장','이용객 5시간 무료 · 계산 시 인증. 아리오 식사 시 조건 확인'],['s3','히츠지가오카 전망대','통상 09~17시 · 입장 16:45까지, 연중무휴'],['sheep','스노파크','겨울 공지 1/8~3/7 · 10~15시, 접수 14:45까지 · 적설에 따라 변경'],['moiwa','모이와산 왕복','겨울 공지 12~3월 · 11~22시, 로프웨이 상행 21:30까지. 산정까지 환승·기상 확인']],
+ [['np','니조시장 주차장','24시간 · 주차면이 적어 대체 주차 시간 확보'],['nijo','니조시장','점포별 영업 · 09시 산책, 식당은 아래 개별 시간 적용'],['clock2','시계탑','외관만 관람 · 입장 시간 미적용'],['gas','에어카고 SS','금 08~17:30 · 둘째·넷째 일요일 휴무 · 지정 주유소 우선'],['times','타임즈 반납','09~19시 · 계약 반납 시각 우선. 셔틀 대기와 국제선 도보 별도'],['air3','신치토세 대한항공','국제선 3층 · 출발 2시간 30분 전~1시간 전. 16:50편 가정 시 14:20~15:50'],['royce','로이스 초콜릿 월드','선택 · 매장 08~19시, 공장 08:30~17:30 · 수속 여유가 있을 때만'],['dora3','도라에몽 스카이파크','폐점 · 2025년 7월 14일 영업 종료, 지도와 동선에서 제외']]
+];
+function snHours(){
+ const row=(k,name,v)=>'<div class="snRecord"><div>'+snLink(k,name)+'</div><div>'+v+'</div></div>';
+ let s='<p>2026.12.12 조사 · 일본 현지 시각. ‘겨울 공지’는 방문일이 발표된 운영 기간에 포함됨을 뜻합니다. 그 밖의 영업은 통상 시간과 요일 기준입니다. 임시휴무·품절·강풍 운휴와 5인 좌석은 당일 다시 확인하세요. '+snLink('hol','2/23 일본 공휴일')+'</p>';
+ for(const d of order){
+  s+='<h4>'+when(d)+' · '+daily(d)+'</h4>';
+  if(indoor&&d===3)s+=row('https://cocono-susukino.jp/','코코노 실내','점포별 단축 영업 확인 · 장거리 코스 제외');
+  else s+=checks[d-1].map(x=>row(...x)).join('');
+  for(const i of mealOrder().filter(i=>foodDay(i)===d)){
+    s+='<b>'+foodKind(i)+' '+foodTime(i)+'</b>';
+    meals[i].options.forEach((o,j)=>{
+      const [a,b,str,src]=mealLimit(i,j),m=mins(foodTime(i)),why=reason(i,j);
+      s+=row(sources[src]||o.url,(j===foodChosen[i]?'✓ ':'')+o.name,(why||m<a||m>=b?'<b class="snBad">'+(why||'시간 변경 필요')+'</b> · ':'')+str);
+    });
+  }
+  const shopIds=[['daiso','three','tanuki','daiichi','potr'],['seria','toy','outlet','mont','bic','gu','uniqlo','poke','second','bigdai','daiichi'],indoor?['daiso','tanuki']:['suru','yodo'],['suru','don','daiso','tanuki','daiichi'],[]][d-1];
+  if(shopIds.length)s+='<b>선택 쇼핑 · 한 코스씩</b>'+shopIds.map(id=>{
+    const o=nightById[id];return row(({potr:'pot2',don:'don3'})[id]||o.source,o.name,o.hours+(id==='suru'?' · 게임·모형 등 일부 22시 마감':''))
+  }).join('');
+ }
+ return s+'<p>인천 출입국, 항공편의 실제 운항과 계약상 반납 시각은 항공권·예약서에서 확인하세요. 식당과 쇼핑몰의 2027년 2월 임시휴무는 모두 확정되지 않았습니다.</p>';
+}
+function snRisks(r,old){
+ const a=[],mark=(flag,txt)=>{if(flag)a.push(txt)};
+ mark(r.park>=990,'파크 유료 입장 마감');mark(r.shop1>1260,'첫날 21시 쇼핑 축소');
+ mark(r.e2>735,'오타루 점심 30분 이상 지연');mark(r.d2>1000,'먼 쇼핑 생략');mark(r.shop2>1260,'마트 마감 주의');
+ if(r.zoo!==null){if(!old&&mode==='falls')mark(r.leave>715,'폭포 생략 권장');mark(r.zoo>=900,'동물원 입장 불가');mark(r.zoo<900&&r.zoo>855,'동물원 75분 미만');mark(r.d3>1230,'복귀 후 휴식 권장');mark(r.shop3>=1320,'완구·가전 마감 주의')}
+ mark(r.beer>=1050,'박물관 입장 마감');mark(r.sheep>=885,'눈놀이 접수 마감');mark(r.sheep>=1005,'전망대 마감');mark(r.up>1290,'모이와산 상행 재확인');mark(r.d4>1130,'19시 식사 지연');mark(r.shop4>1220,'마지막 밤 쇼핑 축소');
+ mark(r.air>=950,'탑승수속 마감 경과');mark(r.air<950&&r.air>860,'공항 14:20 목표 초과');
+ for(let i=0;i<9;i++){
+  const j=old?[0,0,0,1,1,0,0,0,0][i]:foodChosen[i], [a,b]=old?foodLimits[i][j]:mealLimit(i,j);mark(r['e'+i]<a||r['e'+i]>=b,(old?frozen.meals[i].options[j]:chosenPlace(i)).name+' 주문 시간 주의');
+ }
+ return a.length?a.join(' · '):'주요 마감 전 도착';
+}
+let simIdx=0;
+function renderAudit(){
+ const before=sims.map((_,i)=>simulate(i,true)),after=sims.map((_,i)=>simulate(i));
+ const show=(t,end,goal=end)=>t===null?'실내':'<b class="'+(t>=end?'snBad':t>goal?'':'snGood')+'">'+tm(t)+'</b>';
+ const date=d=>when(d).split(' ')[0];
+ const count=after.filter(t=>t.record.zoo!==null&&t.record.zoo<900).length;
+ const direct=simulate(5).record;
+ const early=direct.air-direct.out+540;
+ $sn('snSim').innerHTML=`<div class="snLog"><b>${indoor?'비에이 장거리 운전을 취소했습니다.':'현재 코스로 동물원 15시 전 도착　'+count+'/6회'}</b>${indoor?'실내 대체안은 동물원 도착 계산에서 제외합니다.':'기존 전체 코스는 겨울 보통 조건에서도 약 15시 도착이라 여유가 없습니다. 날씨가 비슷하면 24일을 우선하고 25일을 다음 후보로 두세요. 23일은 공휴일이고 화요일 정기휴무도 겹칩니다.'}</div>
+ <p>같은 조건을 기존안과 현재 선택에 각각 적용했습니다. 매일 아침부터 분 단위로 이동·주차·입장·식사·휴식을 더했습니다. 숫자는 예상 도착 시각이며 각 경우의 발생 확률을 뜻하지 않습니다.</p>
+ <h4>동물원 정문과 귀국 공항</h4>${tableSnow(['상황','기존 정문','변경 정문','기존 국제선','변경 국제선'],sims.map(([name],i)=>[name,show(before[i].record.zoo,900,855),show(after[i].record.zoo,900,855),show(before[i].record.air,950,860),show(after[i].record.air,950,860)]))}
+ <p>동물원은 14:15 도착 목표, 15:00 입장 마감입니다. 국제선은 14:20 도착 목표, 15:50 수속 마감으로 잡았습니다. 빨간색은 마감에 걸립니다. 16:50 출발 기준이며 항공권 시각이 다르면 조정하세요.</p>
+ <p><b>귀국일 복합 지연 시</b>　시내 관광과 점심을 빼고 09시 출차하면 같은 주행·반납 조건에서 국제선에 약 ${tm(early)} 도착합니다. 도로가 열려 있을 때만 가능한 가정입니다. 통제 예보 때는 전날 렌터카 업체와 항공사에 변경 가능 여부를 확인하세요.</p>
+ <h4>지금 선택한 각 날짜의 주요 도착 시각</h4>${tableSnow(['상황',...order.map(d=>date(d)+' '+['','파크 입장','호텔 복귀',indoor?'휴식':'호텔 복귀','스노파크','반납점'][d])],sims.map(([name],i)=>{
+ const r=after[i].record;return [name,...order.map(d=>['',show(r.park,990),show(r.d2,1065,1000),indoor?'실내':show(r.d3,1320,1230),show(r.sheep,885),tm(r.ret)][d])]}))}
+ <label>상세 계산　<select id="snSelect">${sims.map(([s],i)=>'<option value="'+i+'" '+(i===simIdx?'selected':'')+'>'+s+'</option>').join('')}</select></label>
+ <div id="snIt"></div><details><summary>시간 계산 기준과 공식 소요시간</summary>
+ ${tableSnow(['가정','차량 배수','도보 배수','주차 분','식당 대기 분','편도 승차 대기 분','추가 휴식 분','공항 지연 분'],sims)}
+ <p>기존안은 기존 기본 식당·쇼핑과 전체 관광지 기준입니다. 공휴일에는 주차마다 5분, 식사마다 10분, 텐구산 12분을 더했습니다. 변경안에서 준페이와 하나마루는 추가 대기 15분을 시험했습니다. 가족 휴식은 관람·식사 등 주요 휴식 지점마다 적용했습니다. 공항 지연은 첫날 도착과 귀국일 반납 절차에 각각 반영합니다.</p>
+ <p>예정 시각보다 이르면 개장·식사까지 기다립니다. 지연 시에는 당겨서 만회하지 않고 다음 일정으로 넘깁니다. 마감 이후 도착은 실패로 기록하며, 동물원 입장이 불가능하면 관람을 생략합니다. 다른 시설의 마감 뒤 시간은 무리하게 전부 진행한다고 가정한 계산값입니다. 통제나 운휴는 시간으로 환산할 수 없으므로 이동 중단 또는 변경이 우선입니다.</p>
+ <p>공식 평시 안내를 출발점으로 사용했습니다. ${snLink('sat','삿포로 IC~비에이 약 150분')} · ${snLink('bz','비에이~동물원 약 40분')} · ${snLink('trans2','비에이역~폭포 약 30분')} · ${snLink('trans5','삿포로 남 IC~텐구산 약 55분')} · ${snLink('pdetail','시내~공항 약 60분')} · ${snLink('sa2','아사히카와~삿포로 약 120분')}. 호텔과 주차장까지의 이동 및 겨울 가산은 추정값입니다. Google 지도 실시간 소요시간은 출발 전에 대조하세요.</p></details>`;
+ function detail(){
+   const sel=after[simIdx],r=sel.record;
+   $sn('snIt').innerHTML='<p><b>변경안 점검</b>　'+snRisks(r,false)+'</p><p><b>기존안 점검</b>　'+snRisks(before[simIdx].record,true)+'</p>'+order.map(d=>'<div class="snLog"><b>'+when(d)+' · '+daily(d)+'</b>'+sel.notes[d].map(([t,s])=>'<span><time>'+tm(t)+'</time> '+s+'</span>').join('')+'</div>').join('');
+ }
+ $sn('snSelect').onchange=e=>{simIdx=+e.target.value;detail()};detail();
+ $sn('snHours').innerHTML=snHours();
+}
+
+
     window.addEventListener("DOMContentLoaded", () => {
-      restoreFood();
+      loadSnow();restoreFood();applySnow();bindSnow();currentMealsJpy=mealSum()+foodExtra;
       updateSimulator();
       renderTimeline();
       setupFood();
